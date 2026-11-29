@@ -1,0 +1,503 @@
+# 现场日志关键时窗逐行原文 (`launcher.log` | 总行数: 883 行 | 脱敏规则: Windows 用户名替换为 <USER_REDACTED>)
+
+## [1] 启动与运行身份锚点 (Boot & Identity Anchors)
+L00001: 
+L00002: ════════ 2026-11-29 14:06:30 ════════
+L00003: 14:06:30.841 [Guardian] Early file log ready before WebView2 precheck
+L00004: 14:06:30.861 [FontCatalog] Gate E catalog ready assets=16 roles=32 source=D:\game\crazyflash\CrazyFlashNight\launcher\web\generated\font-catalog.json
+L00005: 14:06:30.864 [PerfTrace] writing D:\game\crazyflash\CrazyFlashNight\logs\perf-latest.jsonl
+L00006: 14:06:31.115 [KeyboardHook] Install OK
+L00007: 14:06:31.145 [PerfTrace] writing D:\game\crazyflash\CrazyFlashNight\logs\perf-latest.jsonl
+L00008: 14:06:31.145 [Guardian] Project root: D:\game\crazyflash\CrazyFlashNight
+L00009: 14:06:31.148 [GpuPref] mode=off
+L00010: 14:06:31.153 [DPI] Awareness init: success=True method=manifest-or-existing-awareness detail=SetProcessDpiAwarenessContext returned ERROR_ACCESS_DENIED; treating as already set
+L00011: 14:06:31.153 [DPI] Compatibility override: source=none path=D:\game\crazyflash\CrazyFlashNight\runtime\CRAZYFLASHER7MercenaryEmpire.Core.exe appOverride=False risky=False reason= raw=
+L00012: 14:06:31.157 [DPI] GuardianForm hwnd=0x60C14 dpi=120x120 monitor=0x10001
+L00013: 14:06:31.158 [SteamCheck] Valid git repository: 27 pack file(s)
+L00014: 14:06:31.158 [SteamCheck] Dev repository detected, skipping ownership check
+L00015: 14:06:31.159 [FlashTrust] Already trusted (not leased): C:\Users\<USER_REDACTED>\AppData\Roaming\Macromedia\Flash Player\#Security\FlashPlayerTrust\cf7me.cfg
+L00016: 14:06:31.160 [FlashTrust] Already trusted (not leased): C:\Windows\SysWOW64\Macromed\Flash\FlashPlayerTrust\cf7me.cfg
+L00017: 14:06:31.160 [FlashTrust] Already trusted (not leased): C:\Windows\System32\Macromed\Flash\FlashPlayerTrust\cf7me.cfg
+L00018: 14:06:31.160 [Guardian] Flash: D:\game\crazyflash\CrazyFlashNight\Adobe Flash Player 20.exe
+L00019: 14:06:31.160 [Guardian] SWF: D:\game\crazyflash\CrazyFlashNight\CRAZYFLASHER7MercenaryEmpire.swf
+L00020: 14:06:31.178 [MusicCatalog] Discovery: 159 tracks, 20 albums
+L00021: 14:06:31.199 [XmlSocket] Listening on port 1924 (IPv4 127.0.0.1 + IPv6 ::1)
+L00022: 14:06:31.199 [Guardian] Legacy HTTP privileged automation disabled; Agent Runtime owns the control plane
+L00023: 14:06:31.212 [HTTP] Listening on port 1192
+L00024: 14:06:31.280 [V8Runtime] Loaded: D:\game\crazyflash\CrazyFlashNight\launcher\scripts\dist\hit-number-bundle.js
+L00025: 14:06:31.326 event=bullet_visual_catalog_loaded sha256=E0BB717162F973BFE5BDDFBE8DB958AF7E2F131E7D5103DF5F62F64FA8911236 styles=15
+L00026: 14:06:31.394 event=combat_fx_catalog_loaded sha256=C85C1AD815F1ABA071B6B7554250569C6F1F18B4D77BD5BE313F1EDBD1B594DB styles=48 lighting=9DF7AEEB1EAB1C1FF07CA653FB596737F022FB0FBF4D3AE23BEA30EB8B70B739
+L00027: 14:06:31.396 event=world_shake_catalog_loaded sha256=605F84BF85D1A2E598B11F258BBEC3F86A6D6B09F48116BC09014E1E3EB8A533 profiles=7 bullets=31 effects=1
+L00028: 14:06:31.398 event=ray_lighting_catalog_loaded sha256=AD7257DE610F59D36B489E74013EA579B066EFA90F2CF414E46D72743EB2A4EC
+L00029: 14:06:31.422 [GameInput] init OK
+L00030: 14:06:31.422 [V8Runtime] GameInput initialized
+L00031: 14:06:31.422 [WebView2] Runtime found: 154.0.4258.53
+L00032: 14:06:31.468 [WebOverlay] hidden warmup bounds applied: reason=ctor_warmup form={X=480,Y=259,Width=1600,Height=900} client=1600x900
+L00033: 14:06:31.470 [WebOverlay] WebView2 perf options: lowEffects=False noCssAnimations=False noVisualizers=False frameRateLimit=60 disableGpu=False args=--disable-features=ThirdPartyStoragePartitioning
+L00034: 14:06:31.507 [DesktopCursor] ctor handle=0x90AEE assetDir=D:\game\crazyflash\CrazyFlashNight\launcher\web\assets\cursor\native assetCount=6
+L00035: 14:06:31.507 [Cursor] native overlay enabled (DesktopCursorOverlay — Phase 1 desktop ULW)
+... (中段关键状态与加载锚点摘录) ...
+L00080: 14:06:32.372 [Bootstrap] WebView2 perf options: disableGpu=false
+L00091: 14:06:32.693 [Bootstrap] WebView2 engine ready
+L00102: 14:06:32.958 [Bootstrap] JS→C#: {"cmd":"list","type":"bootstrap"}
+L00114: 14:06:32.977 [Bootstrap] JS→C#: {"cmd":"ready","type":"bootstrap"}
+L00126: 14:06:33.066 [Bootstrap] JS→C#: {"cmd":"fontpack_status","type":"bootstrap"}
+L00127: 14:06:33.067 [Bootstrap] JS→C#: {"cmd":"flash_storage_status","type":"bootstrap"}
+L00129: 14:06:33.070 [Bootstrap] WebView2 navigation completed success=True status=Unknown
+L00176: 14:06:34.899 [Bootstrap] JS→C#: {"cmd":"log","text":"质数幻方种子库验讫 · SHA-256 OK seeds 8/8\n进入握手阶段 boot · 批次 f2\n信道就绪 · 发起握手 boot · 批次 f3","type":"bootstrap"}
+L00198: 14:06:35.511 [Bootstrap] JS→C#: {"cmd":"character_create_open","mode":"new","openRequestId":"cc-open-mx1fs15x-1-774eqfsa2c5x","type":"bootstrap"}
+L00208: 14:06:35.595 [LogBatch] onLoad=[type Function]&messages=[Bootstrap] handshake OK savePath=cf7_d77f0c35a06c46fabd4f6976808c attemptId=08b6dc23cae144b285d3c9b0252ed7fb protocol=2 decision=empty&frame=18
+L00210: 14:06:35.627 [LogBatch] onLoad=[type Function]&messages=[BootstrapAS] handshake hs=Success|[BootstrapAS] firing preload|[SaveManager.preload] savePath=cf7_d77f0c35a06c46fabd4f6976808c|[SaveManager.preload] launcher decision=empty source=undefined|[BootstrapAS] sending ready ack|[Bootstrap] sent bootstrap_ready attemptId=08b6dc23cae144b285d3c9b0252ed7fb ok=true|[BootstrapAS] bootstrap complete, jumping boot_check&frame=19
+L00223: 14:06:36.642 event=world_lighting_hold scene=1 hasGrade=False
+L00226: 14:06:36.906 [Bootstrap] JS→C#: {"cmd":"log","text":"AVM1 沙箱嵌入… Embedding\n等待游戏连接… WaitingGameReady · socket=1924\n连接就绪 · 矩阵同步 Ready\n双向握手通过\n预载核心资源…\n发送就绪回执\n正在载入游戏数据\n任务数据加载完毕\n任务文本加载完毕","type":"bootstrap"}
+L00250: 14:06:38.910 [Bootstrap] JS→C#: {"cmd":"log","text":"主角称号配置加载完毕 boot · 批次 f45\n材料数据加载完毕 boot · 批次 f45\n情报数据加载完毕 boot · 批次 f45\n材料档案目录加载完毕\n竞技场掉落规则加载完毕\n合成表数据加载完毕\n敌人属性数据加载完毕\n关卡信息加载完毕\n物品数据加载完毕","type":"bootstrap"}
+L00261: 14:06:39.438 [LogBatch] onLoad=[type Function]&messages=[SaveManager.preload] idempotent skip (protocol 2 already consumed)&frame=92
+L00264: 14:06:39.454 [LogBatch] onLoad=[type Function]&messages=[SaveManager.preload] idempotent skip (protocol 2 already consumed)&frame=93
+L00265: 14:06:39.484 [LogBatch] onLoad=[type Function]&messages=[Bootstrap] sent bootstrap_ready attemptId=08b6dc23cae144b285d3c9b0252ed7fb ok=true&frame=94
+L00271: 14:06:40.053 [LogBatch] onLoad=[type Function]&messages=[Bootstrap] sent bootstrap_reveal_ready attemptId=08b6dc23cae144b285d3c9b0252ed7fb ok=true&frame=110
+L00398: 14:07:22.012 [Bootstrap] JS→C#: {"cmd":"character_create_submit","openRequestId":"cc-open-mx1fs15x-1-774eqfsa2c5x","attemptId":"08b6dc23cae144b285d3c9b0252ed7fb","slotKey":"cf7_d77f0c35a06c46fabd4f6976808c","displayNameCustomized":false,"draft":{"characterName":"清水結衣1129平衡测试","gender":"female","height":165,"faceIdentifier":"女变装-基本脸型","hairIdentifier":"发型-女式-中性遮发眼头","upperIdentifier":"米色高腰背心","lowerIdentifier":"棕色带腿包短裤","footwearIdentifier":"棕色圆头皮鞋","difficulty":"balanced"},"type":"bootstrap"}
+L00404: 14:07:22.042 [LogBatch] onLoad=[type Function]&messages=[SaveManager.saveAll] 角色=清水結衣1129平衡测试 等级=1 金钱=0 savePath=cf7_d77f0c35a06c46fabd4f6976808c|[SaveManager.saveAll] flush=true version=3.0 tasks_to_do.len=0|[SaveManager] shadow gate: ok=true socket=true&frame=1370
+... (省略中间 76 条同类状态锚点) ...
+L00598: 14:08:00.059 [XmlSocket:JSON] {"payload":{"version":1,"requestId":"tr:1","revision":2,"phase":"cover","imageId":"King","tip":"将军在委员会中担任临时最高委员，而其他六名委员则分别由后勤部、总参谋部、政治部、宪兵部、生产兵团和军宣部推举。","targetScene":1,"actionPending":false},"task":"scene_transition"}
+L00601: 14:08:00.596 [XmlSocket:JSON] {"payload":{"version":1,"requestId":"tr:1","revision":2,"phase":"cover","imageId":"King","tip":"将军在委员会中担任临时最高委员，而其他六名委员则分别由后勤部、总参谋部、政治部、宪兵部、生产兵团和军宣部推举。","targetScene":1,"actionPending":false},"task":"scene_transition"}
+L00603: 14:08:01.121 [XmlSocket:JSON] {"payload":{"version":1,"requestId":"tr:1","revision":2,"phase":"cover","imageId":"King","tip":"将军在委员会中担任临时最高委员，而其他六名委员则分别由后勤部、总参谋部、政治部、宪兵部、生产兵团和军宣部推举。","targetScene":1,"actionPending":false},"task":"scene_transition"}
+L00606: 14:08:01.628 [XmlSocket:JSON] {"payload":{"version":1,"requestId":"tr:1","revision":2,"phase":"cover","imageId":"King","tip":"将军在委员会中担任临时最高委员，而其他六名委员则分别由后勤部、总参谋部、政治部、宪兵部、生产兵团和军宣部推举。","targetScene":1,"actionPending":false},"task":"scene_transition"}
+L00608: 14:08:02.155 [XmlSocket:JSON] {"payload":{"version":1,"requestId":"tr:1","revision":2,"phase":"cover","imageId":"King","tip":"将军在委员会中担任临时最高委员，而其他六名委员则分别由后勤部、总参谋部、政治部、宪兵部、生产兵团和军宣部推举。","targetScene":1,"actionPending":false},"task":"scene_transition"}
+L00611: 14:08:02.696 [XmlSocket:JSON] {"payload":{"version":1,"requestId":"tr:1","revision":2,"phase":"cover","imageId":"King","tip":"将军在委员会中担任临时最高委员，而其他六名委员则分别由后勤部、总参谋部、政治部、宪兵部、生产兵团和军宣部推举。","targetScene":1,"actionPending":false},"task":"scene_transition"}
+L00613: 14:08:03.219 [XmlSocket:JSON] {"payload":{"version":1,"requestId":"tr:1","revision":2,"phase":"cover","imageId":"King","tip":"将军在委员会中担任临时最高委员，而其他六名委员则分别由后勤部、总参谋部、政治部、宪兵部、生产兵团和军宣部推举。","targetScene":1,"actionPending":false},"task":"scene_transition"}
+L00616: 14:08:03.728 [XmlSocket:JSON] {"payload":{"version":1,"requestId":"tr:1","revision":2,"phase":"cover","imageId":"King","tip":"将军在委员会中担任临时最高委员，而其他六名委员则分别由后勤部、总参谋部、政治部、宪兵部、生产兵团和军宣部推举。","targetScene":1,"actionPending":false},"task":"scene_transition"}
+L00618: 14:08:04.263 [XmlSocket:JSON] {"payload":{"version":1,"requestId":"tr:1","revision":2,"phase":"cover","imageId":"King","tip":"将军在委员会中担任临时最高委员，而其他六名委员则分别由后勤部、总参谋部、政治部、宪兵部、生产兵团和军宣部推举。","targetScene":1,"actionPending":false},"task":"scene_transition"}
+L00621: 14:08:04.787 [XmlSocket:JSON] {"payload":{"version":1,"requestId":"tr:1","revision":2,"phase":"cover","imageId":"King","tip":"将军在委员会中担任临时最高委员，而其他六名委员则分别由后勤部、总参谋部、政治部、宪兵部、生产兵团和军宣部推举。","targetScene":1,"actionPending":false},"task":"scene_transition"}
+L00623: 14:08:05.295 [XmlSocket:JSON] {"payload":{"version":1,"requestId":"tr:1","revision":2,"phase":"cover","imageId":"King","tip":"将军在委员会中担任临时最高委员，而其他六名委员则分别由后勤部、总参谋部、政治部、宪兵部、生产兵团和军宣部推举。","targetScene":1,"actionPending":false},"task":"scene_transition"}
+L00626: 14:08:05.823 [XmlSocket:JSON] {"payload":{"version":1,"requestId":"tr:1","revision":2,"phase":"cover","imageId":"King","tip":"将军在委员会中担任临时最高委员，而其他六名委员则分别由后勤部、总参谋部、政治部、宪兵部、生产兵团和军宣部推举。","targetScene":1,"actionPending":false},"task":"scene_transition"}
+L00628: 14:08:06.349 [XmlSocket:JSON] {"payload":{"version":1,"requestId":"tr:1","revision":2,"phase":"cover","imageId":"King","tip":"将军在委员会中担任临时最高委员，而其他六名委员则分别由后勤部、总参谋部、政治部、宪兵部、生产兵团和军宣部推举。","targetScene":1,"actionPending":false},"task":"scene_transition"}
+L00631: 14:08:06.859 [XmlSocket:JSON] {"payload":{"version":1,"requestId":"tr:1","revision":2,"phase":"cover","imageId":"King","tip":"将军在委员会中担任临时最高委员，而其他六名委员则分别由后勤部、总参谋部、政治部、宪兵部、生产兵团和军宣部推举。","targetScene":1,"actionPending":false},"task":"scene_transition"}
+L00634: 14:08:07.042 [LaunchFlow] Ready -> Error (frontdoor_scene_timeout)
+L00635: 14:08:07.042 [FrontdoorBgm] enter reason=error_to_frontdoor:frontdoor_scene_timeout
+L00638: 14:08:07.143 [StartupFailure] code=CF7-LAUNCH-FLOW-ERROR reason=launchflow_error:frontdoor_scene_timeout packageOk=True zip=diagnostic-cf7_d77f0c35a06c46fabd4f6976808c-20261129-140807.zip
+L00639: 14:08:07.143 [LaunchFlow] TransitionToError killed Flash pid=13848 (zombie close)
+L00646: 14:08:07.171 event=scene_transition_begin id=tr:1 image=King
+L00647: 14:08:07.174 [Bootstrap] JS→C#: {"cmd":"log","text":"敌对故障注入 · 链路中断 frontdoor_scene_timeout","type":"bootstrap"}
+L00656: 14:08:35.592 [Guardian] OnFormClosing state=Error reason=UserClosing → DoExit (legacy hard exit) qpc=172234892970 qpcHz=10000000
+L00677: 14:08:39.999 [DPI] Awareness init: success=True method=manifest-or-existing-awareness detail=SetProcessDpiAwarenessContext returned ERROR_ACCESS_DENIED; treating as already set
+L00749: 14:08:41.090 [Bootstrap] WebView2 perf options: disableGpu=false
+L00760: 14:08:41.282 [Bootstrap] WebView2 engine ready
+L00773: 14:08:41.529 [Bootstrap] JS→C#: {"cmd":"list","type":"bootstrap"}
+L00784: 14:08:41.545 [Bootstrap] JS→C#: {"cmd":"ready","type":"bootstrap"}
+L00791: 14:08:41.575 [Bootstrap] WebView2 navigation completed success=True status=Unknown
+L00798: 14:08:41.673 [Bootstrap] JS→C#: {"cmd":"fontpack_status","type":"bootstrap"}
+L00799: 14:08:41.675 [Bootstrap] JS→C#: {"cmd":"flash_storage_status","type":"bootstrap"}
+L00843: 14:08:43.603 [Bootstrap] JS→C#: {"cmd":"log","text":"质数幻方种子库验讫 · SHA-256 OK seeds 8/8\n进入握手阶段 boot · 批次 f2\n信道就绪 · 发起握手 boot · 批次 f3","type":"bootstrap"}
+
+## [2] 尾部非指针原文 (L00534..L00883)
+L00534: 14:07:46.717 [XmlSocket:JSON] (len=744) {"payload":{"slDiag":"0011|5:false:0|0||shakeConfig,shakeGrant,shakeVersion,styles,sceneLightsDigest,digest,sceneLightsV...
+L00535: 14:07:46.822 event=r1_passive_focus_audit mode=Disabled flashFocused=False root=0x60C14 focus=0x0 flash=0x412D2 queried=True enabled=False stage=runtime sourceThreadFocus=0x0 rootThreadFocus=0x0
+L00536: 14:07:47.023 [XmlSocket:JSON] {"payload":{"version":1,"requestId":"tr:1","revision":2,"phase":"cover","imageId":"King","tip":"将军在委员会中担任临时最高委员，而其他六名委员则分别由后勤部、总参谋部、政治部、宪兵部、生产兵团和军宣部推举。","targetScene":1,"actionPending":false},"task":"scene_transition"}
+L00537: 14:07:47.225 [XmlSocket:JSON] (len=744) {"payload":{"slDiag":"0011|5:false:0|0||shakeConfig,shakeGrant,shakeVersion,styles,sceneLightsDigest,digest,sceneLightsV...
+L00538: 14:07:47.530 [XmlSocket:JSON] {"payload":{"version":1,"requestId":"tr:1","revision":2,"phase":"cover","imageId":"King","tip":"将军在委员会中担任临时最高委员，而其他六名委员则分别由后勤部、总参谋部、政治部、宪兵部、生产兵团和军宣部推举。","targetScene":1,"actionPending":false},"task":"scene_transition"}
+L00539: 14:07:47.730 [XmlSocket:JSON] (len=744) {"payload":{"slDiag":"0011|5:false:0|0||shakeConfig,shakeGrant,shakeVersion,styles,sceneLightsDigest,digest,sceneLightsV...
+L00540: 14:07:47.849 event=r1_passive_focus_audit mode=Disabled flashFocused=False root=0x60C14 focus=0x0 flash=0x412D2 queried=True enabled=False stage=runtime sourceThreadFocus=0x0 rootThreadFocus=0x0
+L00541: 14:07:48.056 [XmlSocket:JSON] {"payload":{"version":1,"requestId":"tr:1","revision":2,"phase":"cover","imageId":"King","tip":"将军在委员会中担任临时最高委员，而其他六名委员则分别由后勤部、总参谋部、政治部、宪兵部、生产兵团和军宣部推举。","targetScene":1,"actionPending":false},"task":"scene_transition"}
+L00542: 14:07:48.258 [XmlSocket:JSON] (len=744) {"payload":{"slDiag":"0011|5:false:0|0||shakeConfig,shakeGrant,shakeVersion,styles,sceneLightsDigest,digest,sceneLightsV...
+L00543: 14:07:48.582 [XmlSocket:JSON] {"payload":{"version":1,"requestId":"tr:1","revision":2,"phase":"cover","imageId":"King","tip":"将军在委员会中担任临时最高委员，而其他六名委员则分别由后勤部、总参谋部、政治部、宪兵部、生产兵团和军宣部推举。","targetScene":1,"actionPending":false},"task":"scene_transition"}
+L00544: 14:07:48.798 [XmlSocket:JSON] (len=744) {"payload":{"slDiag":"0011|5:false:0|0||shakeConfig,shakeGrant,shakeVersion,styles,sceneLightsDigest,digest,sceneLightsV...
+L00545: 14:07:48.888 event=r1_passive_focus_audit mode=Disabled flashFocused=False root=0x60C14 focus=0x0 flash=0x412D2 queried=True enabled=False stage=runtime sourceThreadFocus=0x0 rootThreadFocus=0x0
+L00546: 14:07:49.089 [XmlSocket:JSON] {"payload":{"version":1,"requestId":"tr:1","revision":2,"phase":"cover","imageId":"King","tip":"将军在委员会中担任临时最高委员，而其他六名委员则分别由后勤部、总参谋部、政治部、宪兵部、生产兵团和军宣部推举。","targetScene":1,"actionPending":false},"task":"scene_transition"}
+L00547: 14:07:49.320 [XmlSocket:JSON] (len=744) {"payload":{"slDiag":"0011|5:false:0|0||shakeConfig,shakeGrant,shakeVersion,styles,sceneLightsDigest,digest,sceneLightsV...
+L00548: 14:07:49.597 [XmlSocket:JSON] {"payload":{"version":1,"requestId":"tr:1","revision":2,"phase":"cover","imageId":"King","tip":"将军在委员会中担任临时最高委员，而其他六名委员则分别由后勤部、总参谋部、政治部、宪兵部、生产兵团和军宣部推举。","targetScene":1,"actionPending":false},"task":"scene_transition"}
+L00549: 14:07:49.831 [XmlSocket:JSON] (len=744) {"payload":{"slDiag":"0011|5:false:0|0||shakeConfig,shakeGrant,shakeVersion,styles,sceneLightsDigest,digest,sceneLightsV...
+L00550: 14:07:49.917 event=r1_passive_focus_audit mode=Disabled flashFocused=False root=0x60C14 focus=0x0 flash=0x412D2 queried=True enabled=False stage=runtime sourceThreadFocus=0x0 rootThreadFocus=0x0
+L00551: 14:07:50.123 [XmlSocket:JSON] {"payload":{"version":1,"requestId":"tr:1","revision":2,"phase":"cover","imageId":"King","tip":"将军在委员会中担任临时最高委员，而其他六名委员则分别由后勤部、总参谋部、政治部、宪兵部、生产兵团和军宣部推举。","targetScene":1,"actionPending":false},"task":"scene_transition"}
+L00552: 14:07:50.356 [XmlSocket:JSON] (len=744) {"payload":{"slDiag":"0011|5:false:0|0||shakeConfig,shakeGrant,shakeVersion,styles,sceneLightsDigest,digest,sceneLightsV...
+L00553: 14:07:50.628 [XmlSocket:JSON] {"payload":{"version":1,"requestId":"tr:1","revision":2,"phase":"cover","imageId":"King","tip":"将军在委员会中担任临时最高委员，而其他六名委员则分别由后勤部、总参谋部、政治部、宪兵部、生产兵团和军宣部推举。","targetScene":1,"actionPending":false},"task":"scene_transition"}
+L00554: 14:07:50.859 [XmlSocket:JSON] (len=744) {"payload":{"slDiag":"0011|5:false:0|0||shakeConfig,shakeGrant,shakeVersion,styles,sceneLightsDigest,digest,sceneLightsV...
+L00555: 14:07:50.941 event=r1_passive_focus_audit mode=Disabled flashFocused=False root=0x60C14 focus=0x0 flash=0x412D2 queried=True enabled=False stage=runtime sourceThreadFocus=0x0 rootThreadFocus=0x0
+L00556: 14:07:51.152 [XmlSocket:JSON] {"payload":{"version":1,"requestId":"tr:1","revision":2,"phase":"cover","imageId":"King","tip":"将军在委员会中担任临时最高委员，而其他六名委员则分别由后勤部、总参谋部、政治部、宪兵部、生产兵团和军宣部推举。","targetScene":1,"actionPending":false},"task":"scene_transition"}
+L00557: 14:07:51.383 [XmlSocket:JSON] (len=744) {"payload":{"slDiag":"0011|5:false:0|0||shakeConfig,shakeGrant,shakeVersion,styles,sceneLightsDigest,digest,sceneLightsV...
+L00558: 14:07:51.666 [XmlSocket:JSON] {"payload":{"version":1,"requestId":"tr:1","revision":2,"phase":"cover","imageId":"King","tip":"将军在委员会中担任临时最高委员，而其他六名委员则分别由后勤部、总参谋部、政治部、宪兵部、生产兵团和军宣部推举。","targetScene":1,"actionPending":false},"task":"scene_transition"}
+L00559: 14:07:51.890 [XmlSocket:JSON] (len=744) {"payload":{"slDiag":"0011|5:false:0|0||shakeConfig,shakeGrant,shakeVersion,styles,sceneLightsDigest,digest,sceneLightsV...
+L00560: 14:07:51.974 event=r1_passive_focus_audit mode=Disabled flashFocused=False root=0x60C14 focus=0x0 flash=0x412D2 queried=True enabled=False stage=runtime sourceThreadFocus=0x0 rootThreadFocus=0x0
+L00561: 14:07:52.196 [XmlSocket:JSON] {"payload":{"version":1,"requestId":"tr:1","revision":2,"phase":"cover","imageId":"King","tip":"将军在委员会中担任临时最高委员，而其他六名委员则分别由后勤部、总参谋部、政治部、宪兵部、生产兵团和军宣部推举。","targetScene":1,"actionPending":false},"task":"scene_transition"}
+L00562: 14:07:52.397 [XmlSocket:JSON] (len=744) {"payload":{"slDiag":"0011|5:false:0|0||shakeConfig,shakeGrant,shakeVersion,styles,sceneLightsDigest,digest,sceneLightsV...
+L00563: 14:07:52.719 [XmlSocket:JSON] {"payload":{"version":1,"requestId":"tr:1","revision":2,"phase":"cover","imageId":"King","tip":"将军在委员会中担任临时最高委员，而其他六名委员则分别由后勤部、总参谋部、政治部、宪兵部、生产兵团和军宣部推举。","targetScene":1,"actionPending":false},"task":"scene_transition"}
+L00564: 14:07:52.921 [XmlSocket:JSON] (len=744) {"payload":{"slDiag":"0011|5:false:0|0||shakeConfig,shakeGrant,shakeVersion,styles,sceneLightsDigest,digest,sceneLightsV...
+L00565: 14:07:53.005 event=r1_passive_focus_audit mode=Disabled flashFocused=False root=0x60C14 focus=0x0 flash=0x412D2 queried=True enabled=False stage=runtime sourceThreadFocus=0x0 rootThreadFocus=0x0
+L00566: 14:07:53.262 [XmlSocket:JSON] {"payload":{"version":1,"requestId":"tr:1","revision":2,"phase":"cover","imageId":"King","tip":"将军在委员会中担任临时最高委员，而其他六名委员则分别由后勤部、总参谋部、政治部、宪兵部、生产兵团和军宣部推举。","targetScene":1,"actionPending":false},"task":"scene_transition"}
+L00567: 14:07:53.463 [XmlSocket:JSON] (len=744) {"payload":{"slDiag":"0011|5:false:0|0||shakeConfig,shakeGrant,shakeVersion,styles,sceneLightsDigest,digest,sceneLightsV...
+L00568: 14:07:53.790 [XmlSocket:JSON] {"payload":{"version":1,"requestId":"tr:1","revision":2,"phase":"cover","imageId":"King","tip":"将军在委员会中担任临时最高委员，而其他六名委员则分别由后勤部、总参谋部、政治部、宪兵部、生产兵团和军宣部推举。","targetScene":1,"actionPending":false},"task":"scene_transition"}
+L00569: 14:07:53.989 [XmlSocket:JSON] (len=744) {"payload":{"slDiag":"0011|5:false:0|0||shakeConfig,shakeGrant,shakeVersion,styles,sceneLightsDigest,digest,sceneLightsV...
+L00570: 14:07:54.045 event=r1_passive_focus_audit mode=Disabled flashFocused=False root=0x60C14 focus=0x0 flash=0x412D2 queried=True enabled=False stage=runtime sourceThreadFocus=0x0 rootThreadFocus=0x0
+L00571: 14:07:54.330 [XmlSocket:JSON] {"payload":{"version":1,"requestId":"tr:1","revision":2,"phase":"cover","imageId":"King","tip":"将军在委员会中担任临时最高委员，而其他六名委员则分别由后勤部、总参谋部、政治部、宪兵部、生产兵团和军宣部推举。","targetScene":1,"actionPending":false},"task":"scene_transition"}
+L00572: 14:07:54.517 [XmlSocket:JSON] (len=744) {"payload":{"slDiag":"0011|5:false:0|0||shakeConfig,shakeGrant,shakeVersion,styles,sceneLightsDigest,digest,sceneLightsV...
+L00573: 14:07:54.855 [XmlSocket:JSON] {"payload":{"version":1,"requestId":"tr:1","revision":2,"phase":"cover","imageId":"King","tip":"将军在委员会中担任临时最高委员，而其他六名委员则分别由后勤部、总参谋部、政治部、宪兵部、生产兵团和军宣部推举。","targetScene":1,"actionPending":false},"task":"scene_transition"}
+L00574: 14:07:55.024 [XmlSocket:JSON] (len=744) {"payload":{"slDiag":"0011|5:false:0|0||shakeConfig,shakeGrant,shakeVersion,styles,sceneLightsDigest,digest,sceneLightsV...
+L00575: 14:07:55.067 event=r1_passive_focus_audit mode=Disabled flashFocused=False root=0x60C14 focus=0x0 flash=0x412D2 queried=True enabled=False stage=runtime sourceThreadFocus=0x0 rootThreadFocus=0x0
+L00576: 14:07:55.394 [XmlSocket:JSON] {"payload":{"version":1,"requestId":"tr:1","revision":2,"phase":"cover","imageId":"King","tip":"将军在委员会中担任临时最高委员，而其他六名委员则分别由后勤部、总参谋部、政治部、宪兵部、生产兵团和军宣部推举。","targetScene":1,"actionPending":false},"task":"scene_transition"}
+L00577: 14:07:55.549 [XmlSocket:JSON] (len=744) {"payload":{"slDiag":"0011|5:false:0|0||shakeConfig,shakeGrant,shakeVersion,styles,sceneLightsDigest,digest,sceneLightsV...
+L00578: 14:07:55.915 [XmlSocket:JSON] {"payload":{"version":1,"requestId":"tr:1","revision":2,"phase":"cover","imageId":"King","tip":"将军在委员会中担任临时最高委员，而其他六名委员则分别由后勤部、总参谋部、政治部、宪兵部、生产兵团和军宣部推举。","targetScene":1,"actionPending":false},"task":"scene_transition"}
+L00579: 14:07:56.054 [XmlSocket:JSON] (len=744) {"payload":{"slDiag":"0011|5:false:0|0||shakeConfig,shakeGrant,shakeVersion,styles,sceneLightsDigest,digest,sceneLightsV...
+L00580: 14:07:56.097 event=r1_passive_focus_audit mode=Disabled flashFocused=False root=0x60C14 focus=0x0 flash=0x412D2 queried=True enabled=False stage=runtime sourceThreadFocus=0x0 rootThreadFocus=0x0
+L00581: 14:07:56.421 [XmlSocket:JSON] {"payload":{"version":1,"requestId":"tr:1","revision":2,"phase":"cover","imageId":"King","tip":"将军在委员会中担任临时最高委员，而其他六名委员则分别由后勤部、总参谋部、政治部、宪兵部、生产兵团和军宣部推举。","targetScene":1,"actionPending":false},"task":"scene_transition"}
+L00582: 14:07:56.562 [XmlSocket:JSON] (len=744) {"payload":{"slDiag":"0011|5:false:0|0||shakeConfig,shakeGrant,shakeVersion,styles,sceneLightsDigest,digest,sceneLightsV...
+L00583: 14:07:56.930 [XmlSocket:JSON] {"payload":{"version":1,"requestId":"tr:1","revision":2,"phase":"cover","imageId":"King","tip":"将军在委员会中担任临时最高委员，而其他六名委员则分别由后勤部、总参谋部、政治部、宪兵部、生产兵团和军宣部推举。","targetScene":1,"actionPending":false},"task":"scene_transition"}
+L00584: 14:07:57.086 [XmlSocket:JSON] (len=744) {"payload":{"slDiag":"0011|5:false:0|0||shakeConfig,shakeGrant,shakeVersion,styles,sceneLightsDigest,digest,sceneLightsV...
+L00585: 14:07:57.130 event=r1_passive_focus_audit mode=Disabled flashFocused=False root=0x60C14 focus=0x0 flash=0x412D2 queried=True enabled=False stage=runtime sourceThreadFocus=0x0 rootThreadFocus=0x0
+L00586: 14:07:57.456 [XmlSocket:JSON] {"payload":{"version":1,"requestId":"tr:1","revision":2,"phase":"cover","imageId":"King","tip":"将军在委员会中担任临时最高委员，而其他六名委员则分别由后勤部、总参谋部、政治部、宪兵部、生产兵团和军宣部推举。","targetScene":1,"actionPending":false},"task":"scene_transition"}
+L00587: 14:07:57.594 [XmlSocket:JSON] (len=744) {"payload":{"slDiag":"0011|5:false:0|0||shakeConfig,shakeGrant,shakeVersion,styles,sceneLightsDigest,digest,sceneLightsV...
+L00588: 14:07:57.983 [XmlSocket:JSON] {"payload":{"version":1,"requestId":"tr:1","revision":2,"phase":"cover","imageId":"King","tip":"将军在委员会中担任临时最高委员，而其他六名委员则分别由后勤部、总参谋部、政治部、宪兵部、生产兵团和军宣部推举。","targetScene":1,"actionPending":false},"task":"scene_transition"}
+L00589: 14:07:58.122 [XmlSocket:JSON] (len=744) {"payload":{"slDiag":"0011|5:false:0|0||shakeConfig,shakeGrant,shakeVersion,styles,sceneLightsDigest,digest,sceneLightsV...
+L00590: 14:07:58.167 event=r1_passive_focus_audit mode=Disabled flashFocused=False root=0x60C14 focus=0x0 flash=0x412D2 queried=True enabled=False stage=runtime sourceThreadFocus=0x0 rootThreadFocus=0x0
+L00591: 14:07:58.490 [XmlSocket:JSON] {"payload":{"version":1,"requestId":"tr:1","revision":2,"phase":"cover","imageId":"King","tip":"将军在委员会中担任临时最高委员，而其他六名委员则分别由后勤部、总参谋部、政治部、宪兵部、生产兵团和军宣部推举。","targetScene":1,"actionPending":false},"task":"scene_transition"}
+L00592: 14:07:58.629 [XmlSocket:JSON] (len=744) {"payload":{"slDiag":"0011|5:false:0|0||shakeConfig,shakeGrant,shakeVersion,styles,sceneLightsDigest,digest,sceneLightsV...
+L00593: 14:07:59.017 [XmlSocket:JSON] {"payload":{"version":1,"requestId":"tr:1","revision":2,"phase":"cover","imageId":"King","tip":"将军在委员会中担任临时最高委员，而其他六名委员则分别由后勤部、总参谋部、政治部、宪兵部、生产兵团和军宣部推举。","targetScene":1,"actionPending":false},"task":"scene_transition"}
+L00594: 14:07:59.157 [XmlSocket:JSON] (len=744) {"payload":{"slDiag":"0011|5:false:0|0||shakeConfig,shakeGrant,shakeVersion,styles,sceneLightsDigest,digest,sceneLightsV...
+L00595: 14:07:59.195 event=r1_passive_focus_audit mode=Disabled flashFocused=False root=0x60C14 focus=0x0 flash=0x412D2 queried=True enabled=False stage=runtime sourceThreadFocus=0x0 rootThreadFocus=0x0
+L00596: 14:07:59.527 [XmlSocket:JSON] {"payload":{"version":1,"requestId":"tr:1","revision":2,"phase":"cover","imageId":"King","tip":"将军在委员会中担任临时最高委员，而其他六名委员则分别由后勤部、总参谋部、政治部、宪兵部、生产兵团和军宣部推举。","targetScene":1,"actionPending":false},"task":"scene_transition"}
+L00597: 14:07:59.683 [XmlSocket:JSON] (len=744) {"payload":{"slDiag":"0011|5:false:0|0||shakeConfig,shakeGrant,shakeVersion,styles,sceneLightsDigest,digest,sceneLightsV...
+L00598: 14:08:00.059 [XmlSocket:JSON] {"payload":{"version":1,"requestId":"tr:1","revision":2,"phase":"cover","imageId":"King","tip":"将军在委员会中担任临时最高委员，而其他六名委员则分别由后勤部、总参谋部、政治部、宪兵部、生产兵团和军宣部推举。","targetScene":1,"actionPending":false},"task":"scene_transition"}
+L00599: 14:08:00.193 [XmlSocket:JSON] (len=744) {"payload":{"slDiag":"0011|5:false:0|0||shakeConfig,shakeGrant,shakeVersion,styles,sceneLightsDigest,digest,sceneLightsV...
+L00600: 14:08:00.223 event=r1_passive_focus_audit mode=Disabled flashFocused=False root=0x60C14 focus=0x0 flash=0x412D2 queried=True enabled=False stage=runtime sourceThreadFocus=0x0 rootThreadFocus=0x0
+L00601: 14:08:00.596 [XmlSocket:JSON] {"payload":{"version":1,"requestId":"tr:1","revision":2,"phase":"cover","imageId":"King","tip":"将军在委员会中担任临时最高委员，而其他六名委员则分别由后勤部、总参谋部、政治部、宪兵部、生产兵团和军宣部推举。","targetScene":1,"actionPending":false},"task":"scene_transition"}
+L00602: 14:08:00.722 [XmlSocket:JSON] (len=744) {"payload":{"slDiag":"0011|5:false:0|0||shakeConfig,shakeGrant,shakeVersion,styles,sceneLightsDigest,digest,sceneLightsV...
+L00603: 14:08:01.121 [XmlSocket:JSON] {"payload":{"version":1,"requestId":"tr:1","revision":2,"phase":"cover","imageId":"King","tip":"将军在委员会中担任临时最高委员，而其他六名委员则分别由后勤部、总参谋部、政治部、宪兵部、生产兵团和军宣部推举。","targetScene":1,"actionPending":false},"task":"scene_transition"}
+L00604: 14:08:01.229 [XmlSocket:JSON] (len=744) {"payload":{"slDiag":"0011|5:false:0|0||shakeConfig,shakeGrant,shakeVersion,styles,sceneLightsDigest,digest,sceneLightsV...
+L00605: 14:08:01.259 event=r1_passive_focus_audit mode=Disabled flashFocused=False root=0x60C14 focus=0x0 flash=0x412D2 queried=True enabled=False stage=runtime sourceThreadFocus=0x0 rootThreadFocus=0x0
+L00606: 14:08:01.628 [XmlSocket:JSON] {"payload":{"version":1,"requestId":"tr:1","revision":2,"phase":"cover","imageId":"King","tip":"将军在委员会中担任临时最高委员，而其他六名委员则分别由后勤部、总参谋部、政治部、宪兵部、生产兵团和军宣部推举。","targetScene":1,"actionPending":false},"task":"scene_transition"}
+L00607: 14:08:01.754 [XmlSocket:JSON] (len=744) {"payload":{"slDiag":"0011|5:false:0|0||shakeConfig,shakeGrant,shakeVersion,styles,sceneLightsDigest,digest,sceneLightsV...
+L00608: 14:08:02.155 [XmlSocket:JSON] {"payload":{"version":1,"requestId":"tr:1","revision":2,"phase":"cover","imageId":"King","tip":"将军在委员会中担任临时最高委员，而其他六名委员则分别由后勤部、总参谋部、政治部、宪兵部、生产兵团和军宣部推举。","targetScene":1,"actionPending":false},"task":"scene_transition"}
+L00609: 14:08:02.262 [XmlSocket:JSON] (len=744) {"payload":{"slDiag":"0011|5:false:0|0||shakeConfig,shakeGrant,shakeVersion,styles,sceneLightsDigest,digest,sceneLightsV...
+L00610: 14:08:02.285 event=r1_passive_focus_audit mode=Disabled flashFocused=False root=0x60C14 focus=0x0 flash=0x412D2 queried=True enabled=False stage=runtime sourceThreadFocus=0x0 rootThreadFocus=0x0
+L00611: 14:08:02.696 [XmlSocket:JSON] {"payload":{"version":1,"requestId":"tr:1","revision":2,"phase":"cover","imageId":"King","tip":"将军在委员会中担任临时最高委员，而其他六名委员则分别由后勤部、总参谋部、政治部、宪兵部、生产兵团和军宣部推举。","targetScene":1,"actionPending":false},"task":"scene_transition"}
+L00612: 14:08:02.789 [XmlSocket:JSON] (len=744) {"payload":{"slDiag":"0011|5:false:0|0||shakeConfig,shakeGrant,shakeVersion,styles,sceneLightsDigest,digest,sceneLightsV...
+L00613: 14:08:03.219 [XmlSocket:JSON] {"payload":{"version":1,"requestId":"tr:1","revision":2,"phase":"cover","imageId":"King","tip":"将军在委员会中担任临时最高委员，而其他六名委员则分别由后勤部、总参谋部、政治部、宪兵部、生产兵团和军宣部推举。","targetScene":1,"actionPending":false},"task":"scene_transition"}
+L00614: 14:08:03.296 [XmlSocket:JSON] (len=744) {"payload":{"slDiag":"0011|5:false:0|0||shakeConfig,shakeGrant,shakeVersion,styles,sceneLightsDigest,digest,sceneLightsV...
+L00615: 14:08:03.324 event=r1_passive_focus_audit mode=Disabled flashFocused=False root=0x60C14 focus=0x0 flash=0x412D2 queried=True enabled=False stage=runtime sourceThreadFocus=0x0 rootThreadFocus=0x0
+L00616: 14:08:03.728 [XmlSocket:JSON] {"payload":{"version":1,"requestId":"tr:1","revision":2,"phase":"cover","imageId":"King","tip":"将军在委员会中担任临时最高委员，而其他六名委员则分别由后勤部、总参谋部、政治部、宪兵部、生产兵团和军宣部推举。","targetScene":1,"actionPending":false},"task":"scene_transition"}
+L00617: 14:08:03.821 [XmlSocket:JSON] (len=744) {"payload":{"slDiag":"0011|5:false:0|0||shakeConfig,shakeGrant,shakeVersion,styles,sceneLightsDigest,digest,sceneLightsV...
+L00618: 14:08:04.263 [XmlSocket:JSON] {"payload":{"version":1,"requestId":"tr:1","revision":2,"phase":"cover","imageId":"King","tip":"将军在委员会中担任临时最高委员，而其他六名委员则分别由后勤部、总参谋部、政治部、宪兵部、生产兵团和军宣部推举。","targetScene":1,"actionPending":false},"task":"scene_transition"}
+L00619: 14:08:04.324 [XmlSocket:JSON] (len=744) {"payload":{"slDiag":"0011|5:false:0|0||shakeConfig,shakeGrant,shakeVersion,styles,sceneLightsDigest,digest,sceneLightsV...
+L00620: 14:08:04.349 event=r1_passive_focus_audit mode=Disabled flashFocused=False root=0x60C14 focus=0x0 flash=0x412D2 queried=True enabled=False stage=runtime sourceThreadFocus=0x0 rootThreadFocus=0x0
+L00621: 14:08:04.787 [XmlSocket:JSON] {"payload":{"version":1,"requestId":"tr:1","revision":2,"phase":"cover","imageId":"King","tip":"将军在委员会中担任临时最高委员，而其他六名委员则分别由后勤部、总参谋部、政治部、宪兵部、生产兵团和军宣部推举。","targetScene":1,"actionPending":false},"task":"scene_transition"}
+L00622: 14:08:04.849 [XmlSocket:JSON] (len=744) {"payload":{"slDiag":"0011|5:false:0|0||shakeConfig,shakeGrant,shakeVersion,styles,sceneLightsDigest,digest,sceneLightsV...
+L00623: 14:08:05.295 [XmlSocket:JSON] {"payload":{"version":1,"requestId":"tr:1","revision":2,"phase":"cover","imageId":"King","tip":"将军在委员会中担任临时最高委员，而其他六名委员则分别由后勤部、总参谋部、政治部、宪兵部、生产兵团和军宣部推举。","targetScene":1,"actionPending":false},"task":"scene_transition"}
+L00624: 14:08:05.358 [XmlSocket:JSON] (len=744) {"payload":{"slDiag":"0011|5:false:0|0||shakeConfig,shakeGrant,shakeVersion,styles,sceneLightsDigest,digest,sceneLightsV...
+L00625: 14:08:05.387 event=r1_passive_focus_audit mode=Disabled flashFocused=False root=0x60C14 focus=0x0 flash=0x412D2 queried=True enabled=False stage=runtime sourceThreadFocus=0x0 rootThreadFocus=0x0
+L00626: 14:08:05.823 [XmlSocket:JSON] {"payload":{"version":1,"requestId":"tr:1","revision":2,"phase":"cover","imageId":"King","tip":"将军在委员会中担任临时最高委员，而其他六名委员则分别由后勤部、总参谋部、政治部、宪兵部、生产兵团和军宣部推举。","targetScene":1,"actionPending":false},"task":"scene_transition"}
+L00627: 14:08:05.886 [XmlSocket:JSON] (len=744) {"payload":{"slDiag":"0011|5:false:0|0||shakeConfig,shakeGrant,shakeVersion,styles,sceneLightsDigest,digest,sceneLightsV...
+L00628: 14:08:06.349 [XmlSocket:JSON] {"payload":{"version":1,"requestId":"tr:1","revision":2,"phase":"cover","imageId":"King","tip":"将军在委员会中担任临时最高委员，而其他六名委员则分别由后勤部、总参谋部、政治部、宪兵部、生产兵团和军宣部推举。","targetScene":1,"actionPending":false},"task":"scene_transition"}
+L00629: 14:08:06.395 [XmlSocket:JSON] (len=744) {"payload":{"slDiag":"0011|5:false:0|0||shakeConfig,shakeGrant,shakeVersion,styles,sceneLightsDigest,digest,sceneLightsV...
+L00630: 14:08:06.409 event=r1_passive_focus_audit mode=Disabled flashFocused=False root=0x60C14 focus=0x0 flash=0x412D2 queried=True enabled=False stage=runtime sourceThreadFocus=0x0 rootThreadFocus=0x0
+L00631: 14:08:06.859 [XmlSocket:JSON] {"payload":{"version":1,"requestId":"tr:1","revision":2,"phase":"cover","imageId":"King","tip":"将军在委员会中担任临时最高委员，而其他六名委员则分别由后勤部、总参谋部、政治部、宪兵部、生产兵团和军宣部推举。","targetScene":1,"actionPending":false},"task":"scene_transition"}
+L00632: 14:08:06.920 [XmlSocket:JSON] (len=744) {"payload":{"slDiag":"0011|5:false:0|0||shakeConfig,shakeGrant,shakeVersion,styles,sceneLightsDigest,digest,sceneLightsV...
+L00633: 14:08:07.042 [LaunchFlow] frontdoor scene watchdog fired after 45000ms; failing closed
+L00634: 14:08:07.042 [LaunchFlow] Ready -> Error (frontdoor_scene_timeout)
+L00635: 14:08:07.042 [FrontdoorBgm] enter reason=error_to_frontdoor:frontdoor_scene_timeout
+L00636: 14:08:07.048 [SolFileLocator] hit swf_drop_drive: C:\Users\<USER_REDACTED>\AppData\Roaming\Macromedia\Flash Player\#SharedObjects\WP7GDJTB\localhost/game/crazyflash/CrazyFlashNight/CRAZYFLASHER7MercenaryEmpire.swf\cf7_d77f0c35a06c46fabd4f6976808c.sol
+L00637: 14:08:07.143 [Diagnostic] packed diagnostic-cf7_d77f0c35a06c46fabd4f6976808c-20261129-140807.zip size=1923691 warnings=0
+L00638: 14:08:07.143 [StartupFailure] code=CF7-LAUNCH-FLOW-ERROR reason=launchflow_error:frontdoor_scene_timeout packageOk=True zip=diagnostic-cf7_d77f0c35a06c46fabd4f6976808c-20261129-140807.zip
+L00639: 14:08:07.143 [LaunchFlow] TransitionToError killed Flash pid=13848 (zombie close)
+L00640: 14:08:07.155 [XmlSocket] Client disconnected
+L00641: 14:08:07.158 [Activation] gained gapMs=25453
+L00642: 14:08:07.158 event=r1_passive_focus_audit mode=Disabled flashFocused=False root=0x60C14 focus=0x0 flash=0x412D2 queried=False enabled=False stage=runtime sourceThreadFocus=0x0 rootThreadFocus=0x0
+L00643: 14:08:07.164 [WindowManager] Flash source lost or changed owner, watchdog stopped+disposed
+L00644: 14:08:07.167 [Guardian] Flash Player exited, code=-1, uptime=94.2s
+L00645: 14:08:07.167 [LaunchFlow] OnFlashExitedExternal pid=13848
+L00646: 14:08:07.171 event=scene_transition_begin id=tr:1 image=King
+L00647: 14:08:07.174 [Bootstrap] JS→C#: {"cmd":"log","text":"敌对故障注入 · 链路中断 frontdoor_scene_timeout","type":"bootstrap"}
+L00648: 14:08:07.174 [WebLog] 敌对故障注入 · 链路中断 frontdoor_scene_timeout
+L00649: 14:08:07.192 event=world_pointer_bridge STOP session=16536328162028340423 returned=0 targetExited=1 unhooked=0 propertyOwned=1 consumedSeq=0 completedSeq=0 stale=0 invalid=0 cancelAck=0 drained=0 hostSession=16536328162028340423 brokerPid=25364
+L00650: 14:08:07.193 event=world_pointer_bridge_exit session=16536328162028340423 brokerPid=25364 exitCode=0 stdoutObserved=1 readyLineObserved=1
+L00651: 14:08:07.193 event=world_pointer_close session=16536328162028340423 confirmed=True
+L00652: 14:08:09.181 [RagTerminal] post /api/integration/unbind failed: 由于目标计算机积极拒绝，无法连接。 (127.0.0.1:7077)
+L00653: 14:08:09.181 [RagTerminal] unbind best-effort failed (ignored)
+L00654: 14:08:12.449 [Activation] lost fg=0x1D0FE4 pid=16268 class=CabinetWClass title="logs"
+L00655: 14:08:33.063 [Activation] gained gapMs=20609
+L00656: 14:08:35.592 [Guardian] OnFormClosing state=Error reason=UserClosing → DoExit (legacy hard exit) qpc=172234892970 qpcHz=10000000
+L00657: 14:08:35.592 event=character_build_shutdown_fence result=pass reason=no_binding
+L00658: 14:08:37.123 [RagTerminal] post /api/integration/shutdown failed: A task was canceled.
+L00659: 14:08:37.154 [AudioV2] coordinator shutdown
+L00660: 14:08:38.135 [KeyboardHook] Disposed
+L00661: 14:08:38.136 [AudioV2] coordinator shutdown
+L00662: 14:08:38.165 [WebOverlay] Disposed
+L00663: 14:08:38.169 [Activation] lost fg=0x1D0FE4 pid=16268 class=CabinetWClass title="logs"
+L00664: 14:08:38.186 [Guardian] Shutting down...
+L00665: 14:08:38.187 [AudioV2] coordinator shutdown
+L00666: 14:08:38.188 [XmlSocket] Stopped
+L00667: 14:08:38.188 [HTTP] Stopped
+L00668: 
+L00669: ════════ 2026-11-29 14:08:39 ════════
+L00670: 14:08:39.679 [Guardian] Early file log ready before WebView2 precheck
+L00671: 14:08:39.693 [FontCatalog] Gate E catalog ready assets=16 roles=32 source=D:\game\crazyflash\CrazyFlashNight\launcher\web\generated\font-catalog.json
+L00672: 14:08:39.694 [PerfTrace] writing D:\game\crazyflash\CrazyFlashNight\logs\perf-latest.jsonl
+L00673: 14:08:39.977 [KeyboardHook] Install OK
+L00674: 14:08:39.992 [PerfTrace] writing D:\game\crazyflash\CrazyFlashNight\logs\perf-latest.jsonl
+L00675: 14:08:39.992 [Guardian] Project root: D:\game\crazyflash\CrazyFlashNight
+L00676: 14:08:39.994 [GpuPref] mode=off
+L00677: 14:08:39.999 [DPI] Awareness init: success=True method=manifest-or-existing-awareness detail=SetProcessDpiAwarenessContext returned ERROR_ACCESS_DENIED; treating as already set
+L00678: 14:08:39.999 [DPI] Compatibility override: source=none path=D:\game\crazyflash\CrazyFlashNight\runtime\CRAZYFLASHER7MercenaryEmpire.Core.exe appOverride=False risky=False reason= raw=
+L00679: 14:08:40.003 [DPI] GuardianForm hwnd=0x512A2 dpi=120x120 monitor=0x10001
+L00680: 14:08:40.004 [SteamCheck] Valid git repository: 27 pack file(s)
+L00681: 14:08:40.004 [SteamCheck] Dev repository detected, skipping ownership check
+L00682: 14:08:40.005 [FlashTrust] Already trusted (not leased): C:\Users\<USER_REDACTED>\AppData\Roaming\Macromedia\Flash Player\#Security\FlashPlayerTrust\cf7me.cfg
+L00683: 14:08:40.005 [FlashTrust] Already trusted (not leased): C:\Windows\SysWOW64\Macromed\Flash\FlashPlayerTrust\cf7me.cfg
+L00684: 14:08:40.005 [FlashTrust] Already trusted (not leased): C:\Windows\System32\Macromed\Flash\FlashPlayerTrust\cf7me.cfg
+L00685: 14:08:40.005 [Guardian] Flash: D:\game\crazyflash\CrazyFlashNight\Adobe Flash Player 20.exe
+L00686: 14:08:40.005 [Guardian] SWF: D:\game\crazyflash\CrazyFlashNight\CRAZYFLASHER7MercenaryEmpire.swf
+L00687: 14:08:40.018 [MusicCatalog] Discovery: 159 tracks, 20 albums
+L00688: 14:08:40.026 [XmlSocket] Listening on port 1924 (IPv4 127.0.0.1 + IPv6 ::1)
+L00689: 14:08:40.027 [Guardian] Legacy HTTP privileged automation disabled; Agent Runtime owns the control plane
+L00690: 14:08:40.033 [HTTP] Listening on port 1192
+L00691: 14:08:40.062 [V8Runtime] Loaded: D:\game\crazyflash\CrazyFlashNight\launcher\scripts\dist\hit-number-bundle.js
+L00692: 14:08:40.089 event=bullet_visual_catalog_loaded sha256=E0BB717162F973BFE5BDDFBE8DB958AF7E2F131E7D5103DF5F62F64FA8911236 styles=15
+L00693: 14:08:40.153 event=combat_fx_catalog_loaded sha256=C85C1AD815F1ABA071B6B7554250569C6F1F18B4D77BD5BE313F1EDBD1B594DB styles=48 lighting=9DF7AEEB1EAB1C1FF07CA653FB596737F022FB0FBF4D3AE23BEA30EB8B70B739
+L00694: 14:08:40.155 event=world_shake_catalog_loaded sha256=605F84BF85D1A2E598B11F258BBEC3F86A6D6B09F48116BC09014E1E3EB8A533 profiles=7 bullets=31 effects=1
+L00695: 14:08:40.157 event=ray_lighting_catalog_loaded sha256=AD7257DE610F59D36B489E74013EA579B066EFA90F2CF414E46D72743EB2A4EC
+L00696: 14:08:40.178 [GameInput] init OK
+L00697: 14:08:40.178 [V8Runtime] GameInput initialized
+L00698: 14:08:40.178 [WebView2] Runtime found: 154.0.4258.53
+L00699: 14:08:40.221 [WebOverlay] hidden warmup bounds applied: reason=ctor_warmup form={X=480,Y=259,Width=1600,Height=900} client=1600x900
+L00700: 14:08:40.224 [WebOverlay] WebView2 perf options: lowEffects=False noCssAnimations=False noVisualizers=False frameRateLimit=60 disableGpu=False args=--disable-features=ThirdPartyStoragePartitioning
+L00701: 14:08:40.248 [DesktopCursor] ctor handle=0x100F96 assetDir=D:\game\crazyflash\CrazyFlashNight\launcher\web\assets\cursor\native assetCount=6
+L00702: 14:08:40.248 [Cursor] native overlay enabled (DesktopCursorOverlay — Phase 1 desktop ULW)
+L00703: 14:08:40.531 [FontCatalog] native face=source-han-sans-cn-medium-500 source=permanent/runtime path=D:\game\crazyflash\CrazyFlashNight\fonts\permanent\runtime\source-han-sans-cn-medium.otf
+L00704: 14:08:40.568 [NativeHud] enabled (Phase 5.7: native notch + right context parity)
+L00705: 14:08:40.570 [NativeHudPrewarm] complete in 5 ms (background)
+L00706: 14:08:40.578 event=world_presentation_catalog sha256=0A126ED82B6A021BDC9853E9B590E19D5DCAA903AE2D53E24A6DC80CD734324E path=D:\game\crazyflash\CrazyFlashNight\data\environment\presentation_presets.v1.json
+L00707: 14:08:40.596 [LutLab] dev bridge registered (lutlab.grabFrame/bakeXml, vhost cf7-lutlab, entry-frame pregrab)
+L00708: 14:08:40.598 [Gomoku] Engine found: D:\game\crazyflash\CrazyFlashNight\tools\rapfi\pbrain-rapfi-windows-avx2.exe
+L00709: 14:08:40.598 event=reward_root_admission_policy enabled=true
+L00710: 14:08:40.836 [PetCatalogLoader] loaded: pets=114 categories=9
+L00711: 14:08:40.880 [VersionGate] OK reason=marker_current
+L00712: 14:08:40.884 [AutoRepair] slot=bookrun_0b9b1b2b7dc80e0d1b68b944 clean, skip
+L00713: 14:08:40.885 [AutoRepair] slot=bookrun_14404d2088e1dcfcff54d063 clean, skip
+L00714: 14:08:40.885 [AutoRepair] slot=bookrun_3c772487b3d0c91d75582ca3 clean, skip
+L00715: 14:08:40.885 [AutoRepair] slot=bookrun_6266e1cf90aa020385551f9c clean, skip
+L00716: 14:08:40.885 [AutoRepair] slot=bookrun_735f5f6edee47a6cd51b8f69 clean, skip
+L00717: 14:08:40.885 [AutoRepair] slot=bookrun_84c82bdc5d143000147fbf14 clean, skip
+L00718: 14:08:40.885 [AutoRepair] slot=bookrun_d214a3444b620abd28204443 clean, skip
+L00719: 14:08:40.885 [AutoRepair] slot=bookrun_d74a33ddc1197384d6b669f1 clean, skip
+L00720: 14:08:40.885 [AutoRepair] slot=bookrun_db9a5852f3be6abb59942ed8 clean, skip
+L00721: 14:08:40.885 [AutoRepair] slot=bookrun_e2229fafd5059e44a67df021 clean, skip
+L00722: 14:08:40.885 [AutoRepair] slot=bookrun_e978d5ef4c9595cb41f35c2b clean, skip
+L00723: 14:08:40.980 [AutoRepair] slot=cf7_52a47ed9771d4e11ae5af15fae04 clean, skip
+L00724: 14:08:40.980 [AutoRepair] slot=cf7_5a9c3d7266644af595f975a9fc1c clean, skip
+L00725: 14:08:40.980 [AutoRepair] slot=cf7_6f3b0456f2b24fe19a37f6b8b30f clean, skip
+L00726: 14:08:40.980 [AutoRepair] slot=cf7_98fdc28750d1499499cdb0c0fb36 clean, skip
+L00727: 14:08:40.980 [AutoRepair] slot=cf7_b49d96b2500b4408a473a695c169 clean, skip
+L00728: 14:08:40.980 [AutoRepair] slot=cf7_b621df25bdaa4a9bb57abc7fec5a clean, skip
+L00729: 14:08:40.980 [AutoRepair] slot=cf7_bbc1af87d015473ead87d9f08901 clean, skip
+L00730: 14:08:40.980 [AutoRepair] slot=cf7_c5d781b57051480a88fa77ebf4f3 clean, skip
+L00731: 14:08:40.980 [AutoRepair] slot=cf7_d77f0c35a06c46fabd4f6976808c clean, skip
+L00732: 14:08:40.981 [AutoRepair] slot=cf7_e986d10c76324449b6f056ecf8ed clean, skip
+L00733: 14:08:40.981 [AutoRepair] slot=crazyflasher7_saves clean, skip
+L00734: 14:08:40.981 [AutoRepair] slot=crazyflasher7_saves2 clean, skip
+L00735: 14:08:40.981 [AutoRepair] done: slots=23 corrupted=0 fffd_total=0 applied=0 drops=0 kept_for_manual=0
+L00736: 14:08:40.995 [SteamCheck] Valid git repository: 27 pack file(s)
+L00737: 14:08:40.997 [Guardian] Wrote D:\game\crazyflash\CrazyFlashNight\launcher_ports.json
+L00738: 14:08:40.997 [Guardian] Bus ready: HTTP=1192 Socket=1924
+L00739: 14:08:40.998 [FrontdoorBgm] enter reason=launcher_start
+L00740: 14:08:40.999 [UIFreezeProbe] started interval=1000ms
+L00741: 14:08:40.999 [LaunchFlow] bootstrap_handshake registered (async)
+L00742: 14:08:40.999 [LaunchFlow] bootstrap_ready registered
+L00743: 14:08:40.999 [LaunchFlow] bootstrap_reveal_ready registered
+L00744: 14:08:40.999 [LaunchFlow] character_create_response registered
+L00745: 14:08:41.001 [FontPack] progress sink registered
+L00746: 14:08:41.047 event=r1_passive_focus_audit mode=Disabled flashFocused=False root=0x512A2 focus=0x0 flash=0x0 queried=False enabled=False stage=bootstrap sourceThreadFocus=0x0 rootThreadFocus=0x0
+L00747: 14:08:41.087 [AgentRuntime] production composition started; qualification and capabilities are host-derived
+L00748: 14:08:41.087 [Guardian] Bootstrap ready. Waiting for user to select slot...
+L00749: 14:08:41.090 [Bootstrap] WebView2 perf options: disableGpu=false
+L00750: 14:08:41.092 [Guardian] _flashPanel handle force-created (Visible=False)
+L00751: 14:08:41.095 [Activation] gained gapMs=-1
+L00752: 14:08:41.103 [Cursor] WH_MOUSE_LL hook installed
+L00753: 14:08:41.122 [WebView2] fixed runtime version=154.0.4258.53 cabSha256=EC12B2DB6423D127FB8E1935D34E2E68ABC70FE8ECB1F6162BA1C1CCC2825F6D browser=C:\Users\<USER_REDACTED>\AppData\Local\CF7Launcher\WebView2\Fixed\154.0.4258.53-EC12B2DB6423D127FB8E1935D34E2E68ABC70FE8ECB1F6162BA1C1CCC2825F6D\engine\msedgewebview2.exe
+L00754: 14:08:41.125 [WebOverlay] controller bounds sync: reason=core_ready_pre_nav bounds={X=0,Y=0,Width=1600,Height=900} zoom=1 controller={X=0,Y=0,Width=1600,Height=900} zoom=1 raster=1 mode=UseRawPixels visible=False
+L00755: 14:08:41.127 [WebView2Policy] host=WebOverlayForm developerMode=False zoom=False pinch=False accelerators=False devTools=False contextMenus=False autofill=False passwordAutosave=False
+L00757: 14:08:41.279 [WebView2] fixed runtime version=154.0.4258.53 cabSha256=EC12B2DB6423D127FB8E1935D34E2E68ABC70FE8ECB1F6162BA1C1CCC2825F6D browser=C:\Users\<USER_REDACTED>\AppData\Local\CF7Launcher\WebView2\Fixed\154.0.4258.53-EC12B2DB6423D127FB8E1935D34E2E68ABC70FE8ECB1F6162BA1C1CCC2825F6D\engine\msedgewebview2.exe
+L00758: 14:08:41.279 [WebView2Policy] host=BootstrapPanel developerMode=False zoom=False pinch=False accelerators=False devTools=False contextMenus=False autofill=False passwordAutosave=False
+L00759: 14:08:41.281 [FontCatalog] Web resource handler registered owner=BootstrapPanel
+L00760: 14:08:41.282 [Bootstrap] WebView2 engine ready
+L00761: 14:08:41.290 [WebOverlay] cf7-lutlab → D:\game\crazyflash\CrazyFlashNight\tmp\lut-lab (init_webview2)
+L00762: 14:08:41.290 [FontCatalog] Web resource handler registered owner=WebOverlayForm
+L00763: 14:08:41.292 [WebOverlay] cfn-assets.local → D:\game\crazyflash\CrazyFlashNight\flashswf (init_webview2)
+L00764: 14:08:41.297 [WebOverlay] Hot-reload watcher disabled (config webOverlayHotReload=false)
+L00765: 14:08:41.298 [WebOverlay] WebView2 engine ready, waiting for JS ready... trigger=init
+L00766: 14:08:41.326 [WebView2] fixed runtime version=154.0.4258.53 cabSha256=EC12B2DB6423D127FB8E1935D34E2E68ABC70FE8ECB1F6162BA1C1CCC2825F6D browser=C:\Users\<USER_REDACTED>\AppData\Local\CF7Launcher\WebView2\Fixed\154.0.4258.53-EC12B2DB6423D127FB8E1935D34E2E68ABC70FE8ECB1F6162BA1C1CCC2825F6D\engine\msedgewebview2.exe
+L00767: 14:08:41.341 [FontCatalog] web font owner=BootstrapPanel file=jetbrains-mono.woff2 source=permanent/runtime
+L00768: 14:08:41.376 [FontCatalog] web font owner=WebOverlayForm file=lxgw-wenkai-screen.ttf source=temporary/cache
+L00769: 14:08:41.379 [GpuPref] WebView2 WebGL renderer: ANGLE (NVIDIA, NVIDIA GeForce RTX 2080 Ti (0x00001E04) Direct3D11 vs_5_0 ps_5_0, D3D11) | vendor: Google Inc. (NVIDIA)
+L00770: 14:08:41.394 [FontCatalog] web font owner=WebOverlayForm file=maoken-yingbi-kaishu.ttf source=temporary/cache
+L00771: 14:08:41.395 [FontCatalog] web font owner=WebOverlayForm file=jetbrains-mono.woff2 source=permanent/runtime
+L00772: 14:08:41.406 [HelpSurface] prepare ready gen=0
+L00773: 14:08:41.529 [Bootstrap] JS→C#: {"cmd":"list","type":"bootstrap"}
+L00774: 14:08:41.535 [LegacyPresetSlotSeeder] skip slot=crazyflasher7_saves reason=shadow_present
+L00775: 14:08:41.535 [LegacyPresetSlotSeeder] skip slot=crazyflasher7_saves1 reason=tombstoned
+L00776: 14:08:41.536 [LegacyPresetSlotSeeder] skip slot=crazyflasher7_saves2 reason=shadow_present
+L00777: 14:08:41.536 [LegacyPresetSlotSeeder] skip slot=crazyflasher7_saves3 reason=tombstoned
+L00778: 14:08:41.536 [LegacyPresetSlotSeeder] skip slot=crazyflasher7_saves4 reason=tombstoned
+L00779: 14:08:41.536 [LegacyPresetSlotSeeder] skip slot=crazyflasher7_saves5 reason=tombstoned
+L00780: 14:08:41.538 [LegacyPresetSlotSeeder] probe slot=crazyflasher7_saves6 wire=empty kind=Empty source=n/a
+L00781: 14:08:41.538 [LegacyPresetSlotSeeder] probe slot=crazyflasher7_saves7 wire=empty kind=Empty source=n/a
+L00782: 14:08:41.539 [LegacyPresetSlotSeeder] probe slot=crazyflasher7_saves8 wire=empty kind=Empty source=n/a
+L00783: 14:08:41.539 [LegacyPresetSlotSeeder] probe slot=crazyflasher7_saves9 wire=empty kind=Empty source=n/a
+L00784: 14:08:41.545 [Bootstrap] JS→C#: {"cmd":"ready","type":"bootstrap"}
+L00785: 14:08:41.546 [Prewarm] triggered attemptId=e8af28bdf1d441a28ccc916dfce82bad
+L00786: 14:08:41.546 [WindowManager] EmbedState reset
+L00787: 14:08:41.547 [LaunchFlow] Idle -> Spawning
+L00788: 14:08:41.557 [FlashStorage] child TEMP/TMP=C:\Users\<USER_REDACTED>\AppData\Roaming\CF7FlashNight\flash-temp environment={"processTemp":"C:\\Users\\<USER_REDACTED>\\AppData\\Local\\Temp","processTmp":"C:\\Users\\<USER_REDACTED>\\AppData\\Local\\Temp","effectiveHostTemp":"C:\\Users\\<USER_REDACTED>\\AppData\\Local\\Temp\\","roamingAppData":"C:\\Users\\<USER_REDACTED>\\AppData\\Roaming","sharedObjectsRoot":"C:\\Users\\<USER_REDACTED>\\AppData\\Roaming\\Macromedia\\Flash Player\\#SharedObjects","plannedFlashTemp":"C:\\Users\\<USER_REDACTED>\\AppData\\Roaming\\CF7FlashNight\\flash-temp","storagePathRoot":"C:\\","networkPath":false,"storageAvailableBytes":1298106302464,"localStorageQuota":{"ok":true,"limitKb":-2.0,"unlimited":true,"limitBytes":null,"usedBytes":955320,"usedFiles":48,"source":"local_settings","status":"ok","needsAttention":false,"settingsPath":"C:\\Users\\<USER_REDACTED>\\AppData\\Roaming\\Macromedia\\Flash Player\\macromedia.com\\support\\flashplayer\\sys\\#local\\settings.sol","sharedObjectsRoot":"C:\\Users\\<USER_REDACTED>\\AppData\\Roaming\\Macromedia\\Flash Player\\#SharedObjects"},"preparedFlashTemp":"C:\\Users\\<USER_REDACTED>\\AppData\\Roaming\\CF7FlashNight\\flash-temp"}
+L00789: 14:08:41.563 [Guardian] Flash Player started, PID=26168 showWithoutActivating=True
+L00790: 14:08:41.563 [LaunchFlow] Spawning -> WaitingConnect
+L00791: 14:08:41.575 [Bootstrap] WebView2 navigation completed success=True status=Unknown
+L00792: 14:08:41.658 [DPI] WebOverlay.viewportMetrics bounds={X=480,Y=259,Width=1600,Height=900} css=1280x720 dpr=1.25 scale=1.25x1.25 dpi=120x120 dpiResolved=True monitor=0x10001 metrics=True reason=load_before_ready
+L00793: 14:08:41.668 [WebView2] fixed runtime version=154.0.4258.53 cabSha256=EC12B2DB6423D127FB8E1935D34E2E68ABC70FE8ECB1F6162BA1C1CCC2825F6D browser=C:\Users\<USER_REDACTED>\AppData\Local\CF7Launcher\WebView2\Fixed\154.0.4258.53-EC12B2DB6423D127FB8E1935D34E2E68ABC70FE8ECB1F6162BA1C1CCC2825F6D\engine\msedgewebview2.exe
+L00794: 14:08:41.670 [WebOverlay] JS side ready → activating web channel
+L00795: 14:08:41.671 [WebOverlay] perf mode applied: ready lowEffects=False noCssAnimations=False noVisualizers=False frameRateLimit=60
+L00796: 14:08:41.672 [WebOverlay] controller bounds sync: reason=ready_hidden_native bounds={X=0,Y=0,Width=1600,Height=900} zoom=1 controller={X=0,Y=0,Width=1600,Height=900} zoom=1 raster=1.25 mode=UseRawPixels visible=False
+L00797: 14:08:41.672 [WebOverlay] hidden warmup bounds applied: reason=ready_hidden_native form={X=480,Y=259,Width=1600,Height=900} client=1600x900
+L00798: 14:08:41.673 [Bootstrap] JS→C#: {"cmd":"fontpack_status","type":"bootstrap"}
+L00799: 14:08:41.675 [Bootstrap] JS→C#: {"cmd":"flash_storage_status","type":"bootstrap"}
+L00800: 14:08:41.675 [FontPack] status entry: cache=D:\game\crazyflash\CrazyFlashNight\fonts\temporary\cache permanent=D:\game\crazyflash\CrazyFlashNight\fonts\permanent\runtime
+L00801: 14:08:41.680 [FontPack] status check jetbrains-mono.woff2: installed=True verification=pinned-web-structure-only path=D:\game\crazyflash\CrazyFlashNight\fonts\permanent\runtime\jetbrains-mono.woff2
+L00802: 14:08:41.737 [FontPack] status check lxgw-wenkai-screen.ttf: installed=True verification=runtime-parser-verified path=D:\game\crazyflash\CrazyFlashNight\fonts\temporary\cache\lxgw-wenkai-screen.ttf
+L00803: 14:08:41.741 [HelpSurface] prepare ready gen=0
+L00804: 14:08:41.741 [CompositionHelp] ready; normal game backend
+L00805: 14:08:41.748 [FontPack] status check maoken-yingbi-kaishu.ttf: installed=True verification=runtime-parser-verified path=D:\game\crazyflash\CrazyFlashNight\fonts\temporary\cache\maoken-yingbi-kaishu.ttf
+L00806: 14:08:41.764 [FontPack] status check klee-one-regular.ttf: installed=True verification=runtime-parser-verified path=D:\game\crazyflash\CrazyFlashNight\fonts\temporary\cache\klee-one-regular.ttf
+L00807: 14:08:41.764 [FontPack] status check ma-shan-zheng-regular.ttf: installed=False verification=not-installed path=(none)
+L00808: 14:08:41.772 [FontPack] status check zhi-mang-xing-regular.ttf: installed=True verification=runtime-parser-verified path=D:\game\crazyflash\CrazyFlashNight\fonts\temporary\cache\zhi-mang-xing-regular.ttf
+L00809: 14:08:41.792 [FontPack] status check jason-handwriting-7.ttf: installed=True verification=runtime-parser-verified path=D:\game\crazyflash\CrazyFlashNight\fonts\temporary\cache\jason-handwriting-7.ttf
+L00810: 14:08:41.811 [FontPack] status check jason-handwriting-1.ttf: installed=True verification=runtime-parser-verified path=D:\game\crazyflash\CrazyFlashNight\fonts\temporary\cache\jason-handwriting-1.ttf
+L00811: 14:08:41.827 [FontPack] status check jason-handwriting-8.ttf: installed=True verification=runtime-parser-verified path=D:\game\crazyflash\CrazyFlashNight\fonts\temporary\cache\jason-handwriting-8.ttf
+L00812: 14:08:41.838 [FontPack] status check jason-handwriting-2.ttf: installed=True verification=runtime-parser-verified path=D:\game\crazyflash\CrazyFlashNight\fonts\temporary\cache\jason-handwriting-2.ttf
+L00813: 14:08:41.855 [FontPack] status check jason-handwriting-9.ttf: installed=True verification=runtime-parser-verified path=D:\game\crazyflash\CrazyFlashNight\fonts\temporary\cache\jason-handwriting-9.ttf
+L00814: 14:08:41.866 [FontPack] status check liu-jian-mao-cao-regular.ttf: installed=True verification=runtime-parser-verified path=D:\game\crazyflash\CrazyFlashNight\fonts\temporary\cache\liu-jian-mao-cao-regular.ttf
+L00815: 14:08:41.867 [WebView2] fixed runtime version=154.0.4258.53 cabSha256=EC12B2DB6423D127FB8E1935D34E2E68ABC70FE8ECB1F6162BA1C1CCC2825F6D browser=C:\Users\<USER_REDACTED>\AppData\Local\CF7Launcher\WebView2\Fixed\154.0.4258.53-EC12B2DB6423D127FB8E1935D34E2E68ABC70FE8ECB1F6162BA1C1CCC2825F6D\engine\msedgewebview2.exe
+L00816: 14:08:41.892 [FontPack] status check source-han-serif-cn-regular.otf: installed=True verification=runtime-parser-native-verified path=D:\game\crazyflash\CrazyFlashNight\fonts\permanent\runtime\source-han-serif-cn-regular.otf
+L00817: 14:08:41.892 [FontPack] status check source-han-serif-cn-heavy.otf: installed=False verification=not-installed path=(none)
+L00818: 14:08:41.912 [FontPack] status check source-han-sans-cn-medium.otf: installed=True verification=runtime-parser-native-verified path=D:\game\crazyflash\CrazyFlashNight\fonts\permanent\runtime\source-han-sans-cn-medium.otf
+L00819: 14:08:41.912 [FontPack] status check chill-g-sans.otf: installed=False verification=not-installed path=(none)
+L00820: 14:08:41.965 [WindowManager] Flash reparented to hidden host hwnd=0x71288
+L00821: 14:08:41.967 [IntelligenceSurface] prepare ready gen=0
+L00822: 14:08:41.967 [CompositionIntelligence] ready; normal game backend
+L00823: 14:08:41.968 event=r1_passive_focus_audit mode=Disabled flashFocused=False root=0x512A2 focus=0xA0AEE flash=0x71288 queried=True enabled=False stage=bootstrap sourceThreadFocus=0xA0AEE rootThreadFocus=0xA0AEE stimulus=early_reparent_before
+L00824: 14:08:41.968 event=r1_passive_focus_audit mode=Disabled flashFocused=False root=0x512A2 focus=0xA0AEE flash=0x71288 queried=True enabled=False stage=bootstrap sourceThreadFocus=0xA0AEE rootThreadFocus=0xA0AEE stimulus=early_reparent_after
+L00825: 14:08:41.968 event=passive_bootstrap_focus stage=early_reparent flash=0x71288 before=False attempted=False after=False valid=True
+L00826: 14:08:41.983 event=world_pointer_bridge_start session=12274672139736816753 hostPid=7932 source=0x71288 sourcePid=26168 sourceTid=596 owner=0x512A2 ownerPid=7932 sourceRoot=0x512A2 observationOnly=1 phase=before_create brokerPath="D:\game\crazyflash\CrazyFlashNight\runtime\FlashInputBroker.exe"
+L00827: 14:08:41.985 event=world_pointer_bridge_created session=12274672139736816753 elapsedMs=1.640 brokerPid=6816
+L00828: 14:08:42.016 event=world_pointer_bridge READY imports=121 version=5 session=12274672139736816753 hostSession=12274672139736816753 brokerPid=6816
+L00829: 14:08:42.016 event=world_pointer_bridge_ready_wait_complete session=12274672139736816753 elapsedMs=28.633 brokerPid=6816
+L00830: 14:08:42.017 event=world_pointer_bridge_ready brokerPid=6816 READY imports=121 version=5 session=12274672139736816753
+L00831: 14:08:42.071 [FrontdoorBgm] acquired requestId=host.frontdoor.c73ec3f0a7344ea8aec8dc66c1598799
+L00832: 14:08:42.236 [XmlSocket] Client connected (NoDelay=true)
+L00833: 14:08:42.318 event=world_shake_grant grant=0 gen=1
+L00834: 14:08:42.318 [LaunchFlow] WaitingConnect -> WaitingHandshake
+L00835: 14:08:42.320 [XmlSocket:JSON] {"callId":0,"payload":{"attemptId":"attempt_712","hello":"from_flash","settingsProtocolVersions":[1,2],"settingsReceiptSchema":1,"settingsCanonicalSchema":1},"task":"bootstrap_handshake"}
+L00836: 14:08:42.320 [LogBatch] onLoad=[type Function]&messages=[InputCommandRuntimeConfigLoader] [INFO] 加载运行时配置: file:///D:/game/crazyflash/CrazyFlashNight/data/config/InputCommandRuntimeConfig.xml|[BootstrapAS] handshake stage entered, _bootstrap=true server=true|[InputCommandRuntimeConfigLoader] [DEBUG] DFA.DefaultTimeout = 5|[InputCommandRuntimeConfigLoader] [DEBUG] DFA.DefaultFrameWindow = 15|[InputCommandRuntimeConfigLoader] [DEBUG] DFA.TimeoutBase = 3|[InputCommandRuntimeConfigLoader] [DEBUG] DFA.TimeoutFactor = 2|[InputCommandRuntimeConfigLoader] [DEBUG] HistoryBuffer.EventCapacity = 64|[InputCommandRuntimeConfigLoader] [DEBUG] HistoryBuffer.FrameCapacity = 30|[InputCommandRuntimeConfigLoader] [DEBUG] Sampler.DoubleTapWindow = 12|[InputCommandRuntimeConfigLoader] [DEBUG] Buffer.Tolerance = 5|[InputCommandRuntimeConfigLoader] [INFO] 已应用配置到 CommandDFA 静态字段|[InputCommandRuntimeConfigLoader] [INFO] 运行时配置加载并应用成功|[InputCommandListXMLLoader] [INFO] 加载 list.xml: file:///D:/game/crazyflash/CrazyFlashNight/data/inputCommand/list.xml&frame=2
+L00837: 14:08:42.322 [LaunchFlow] WaitingHandshake -> PrewarmHandshakeHeld
+L00838: 14:08:42.322 [Prewarm] handshake held, awaiting slot attemptId=e8af28bdf1d441a28ccc916dfce82bad
+L00839: 14:08:42.957 event=r1_passive_focus_audit mode=Disabled flashFocused=False root=0x512A2 focus=0xA0AEE flash=0x71288 queried=True enabled=False stage=bootstrap sourceThreadFocus=0xA0AEE rootThreadFocus=0xA0AEE
+L00840: 14:08:43.125 [XmlSocket:JSON] task=other cmd=other callId=other success=unknown payload=redacted len=164 authorityFieldCount=1 unknownAuthorityFieldCount=1 unknownAuthorityRefs=sha256_014bfb78d90b1902c56eeba3
+L00841: 14:08:43.408 [LogBatch] onLoad=[type Function]&messages=[BootstrapAS] socket ready, firing handshake|[InputCommandListXMLLoader] [INFO] 解析到 5 个 CommandSet|[InputCommandListXMLLoader] [INFO] 加载 CommandSet [1/5]: barehand|[InputCommandSetXMLLoader] [INFO] 开始加载: file:///D:/game/crazyflash/CrazyFlashNight/data/inputCommand/barehand.xml&frame=3
+L00842: 14:08:43.559 [LogBatch] onLoad=[type Function]&messages=[InputCommandSetXMLLoader] [INFO] 加载成功，耗时: 856ms|[InputCommandSetXMLLoader] [DEBUG] 解析 CommandSet: barehand (空手)|[InputCommandSetXMLLoader] [DEBUG]   命令: 波动拳 = ↘A|[InputCommandSetXMLLoader] [DEBUG]   命令: 诛杀步 = Shift+→|[InputCommandSetXMLLoader] [DEBUG]   命令: 后撤步 = Shift+←|[InputCommandSetXMLLoader] [DEBUG]   命令: 燃烧指节 = ↗A|[InputCommandSetXMLLoader] [DEBUG]   命令: 能量喷泉 = Shift+↓A|[InputCommandSetXMLLoader] [DEBUG]   命令: 连环踢 = ↑A|[InputCommandSetXMLLoader] [DEBUG]   命令: 回旋踢 = ↓A|[InputCommandSetXMLLoader] [INFO] 解析完成: 7 个命令|[InputCommandListXMLLoader] [INFO] 加载 CommandSet [2/5]: lightWeapon|[InputCommandSetXMLLoader] [INFO] 开始加载: file:///D:/game/crazyflash/CrazyFlashNight/data/inputCommand/light_weapon.xml&frame=4
+L00843: 14:08:43.603 [Bootstrap] JS→C#: {"cmd":"log","text":"质数幻方种子库验讫 · SHA-256 OK seeds 8/8\n进入握手阶段 boot · 批次 f2\n信道就绪 · 发起握手 boot · 批次 f3","type":"bootstrap"}
+L00844: 14:08:43.604 [WebLog] 质数幻方种子库验讫 · SHA-256 OK seeds 8/8
+L00845: 进入握手阶段 boot · 批次 f2
+L00846: 信道就绪 · 发起握手 boot · 批次 f3
+L00847: 14:08:43.671 [LogBatch] onLoad=[type Function]&messages=[InputCommandSetXMLLoader] [INFO] 加载成功，耗时: 262ms|[InputCommandSetXMLLoader] [DEBUG] 解析 CommandSet: lightWeapon (轻武器)|[InputCommandSetXMLLoader] [DEBUG]   命令: 剑气释放 = ↘A|[InputCommandSetXMLLoader] [DEBUG]   命令: 双剑气 = ↘A|[InputCommandSetXMLLoader] [DEBUG]   命令: 疾影剑气 = ↘A|[InputCommandSetXMLLoader] [DEBUG]   命令: 贯穿突刺 = →→|[InputCommandSetXMLLoader] [DEBUG]   命令: 疾影突进 = →→|[InputCommandSetXMLLoader] [DEBUG]   命令: 蓄力重劈 = Shift+↓A|[InputCommandSetXMLLoader] [DEBUG]   命令: 百万突刺 = Shift+→A|[InputCommandSetXMLLoader] [DEBUG]   命令: 百裂刺 = Shift+→A|[InputCommandSetXMLLoader] [DEBUG]   命令: 幻影剑舞 = Shift+↑→A|[InputCommandSetXMLLoader] [DEBUG]   命令: 疾影剑舞 = Shift+↑→A|[InputCommandSetXMLLoader] [DEBUG]   命令: 狂暴切割 = Shift+↑→A|[InputCommandSetXMLLoader] [DEBUG]   命令: 月光斩 = ↑A|[InputCommandSetXMLLoader] [DEBUG]   命令: 疾影上挑 = ↑A|[InputCommandSetXMLLoader] [DEBUG]   命令: 外斩劈裂 = ↑A|[InputCommandSetXMLLoader] [DEBUG]   命令: 次元斩 = ↓C|[InputCommandSetXMLLoader] [DEBUG]   命令: 粉碎切割 = ↑C|[InputCommandSetXMLLoader] [DEBUG]   命令: 双旋轮切 = ↑C|[InputCommandSetXMLLoader] [DEBUG]   命令: 猎影十字 = ↙A|[InputCommandSetXMLLoader] [DEBUG]   命令: 交叉斩 = ↙A|[InputCommandSetXMLLoader] [DEBUG]   命令: 十六夜月华 = ↖A|[InputCommandSetXMLLoader] [DEBUG]   命令: 双龙连斩 = ↖A|[InputCommandSetXMLLoader] [DEBUG]   命令: 迅捷连斩 = ↖A|[InputCommandSetXMLLoader] [DEBUG]   命令: 见切 = Shift+←|[InputCommandSetXMLLoader] [INFO] 解析完成: 23 个命令|[InputCommandListXMLLoader] [INFO] 加载 CommandSet [3/5]: heavyWeapon|[InputCommandSetXMLLoader] [INFO] 开始加载: file:///D:/game/crazyflash/CrazyFlashNight/data/inputCommand/heavy_weapon.xml&frame=5
+L00848: 14:08:43.747 [LogBatch] onLoad=[type Function]&messages=[InputCommandSetXMLLoader] [INFO] 加载成功，耗时: 168ms|[InputCommandSetXMLLoader] [DEBUG] 解析 CommandSet: heavyWeapon (重武器)|[InputCommandSetXMLLoader] [DEBUG]   命令: 飞沙走石 = ↘A|[InputCommandSetXMLLoader] [DEBUG]   命令: 贯穿突刺 = →→|[InputCommandSetXMLLoader] [DEBUG]   命令: 飞跃砸击 = →→|[InputCommandSetXMLLoader] [DEBUG]   命令: 蓄力重劈 = Shift+↓A|[InputCommandSetXMLLoader] [DEBUG]   命令: 百万突刺 = Shift+→A|[InputCommandSetXMLLoader] [DEBUG]   命令: 迷踪连刺 = Shift+→A|[InputCommandSetXMLLoader] [DEBUG]   命令: 回旋刃 = Shift+→A|[InputCommandSetXMLLoader] [DEBUG]   命令: 幻影剑舞 = Shift+↑→A|[InputCommandSetXMLLoader] [DEBUG]   命令: 全垒打 = ↑A|[InputCommandSetXMLLoader] [DEBUG]   命令: 无双击 = ↑A|[InputCommandSetXMLLoader] [DEBUG]   命令: 追地祀 = ↓C|[InputCommandSetXMLLoader] [DEBUG]   命令: 粉碎切割 = ↑C|[InputCommandSetXMLLoader] [DEBUG]   命令: 狂乱龙卷 = ↑C|[InputCommandSetXMLLoader] [DEBUG]   命令: 疾空旋风破 = ↑C|[InputCommandSetXMLLoader] [DEBUG]   命令: 空坠强袭 = ↙A|[InputCommandSetXMLLoader] [DEBUG]   命令: 十六夜月华 = ↖A|[InputCommandSetXMLLoader] [DEBUG]   命令: 见切 = Shift+←|[InputCommandSetXMLLoader] [INFO] 解析完成: 17 个命令|[InputCommandListXMLLoader] [INFO] 加载 CommandSet [4/5]: heavyWeapon|[InputCommandSetXMLLoader] [INFO] 开始加载: file:///D:/game/crazyflash/CrazyFlashNight/data/inputCommand/cold_arms_weapon.xml&frame=6
+L00849: 14:08:43.781 [XmlSocket:D] Received DFA module=0 jsonLen=1012
+L00850: 14:08:43.783 [LogBatch] onLoad=[type Function]&messages=[InputCommandSetXMLLoader] [INFO] 加载成功，耗时: 106ms|[InputCommandSetXMLLoader] [DEBUG] 解析 CommandSet: lightWeapon (冷兵器)|[InputCommandSetXMLLoader] [DEBUG]   命令: 剑气释放 = ↘A|[InputCommandSetXMLLoader] [DEBUG]   命令: 双剑气 = ↘A|[InputCommandSetXMLLoader] [DEBUG]   命令: 疾影剑气 = ↘A|[InputCommandSetXMLLoader] [DEBUG]   命令: 飞沙走石 = ↘A|[InputCommandSetXMLLoader] [DEBUG]   命令: 贯穿突刺 = →→|[InputCommandSetXMLLoader] [DEBUG]   命令: 疾影突进 = →→|[InputCommandSetXMLLoader] [DEBUG]   命令: 飞跃砸击 = →→|[InputCommandSetXMLLoader] [DEBUG]   命令: 蓄力重劈 = Shift+↓A|[InputCommandSetXMLLoader] [DEBUG]   命令: 百万突刺 = Shift+→A|[InputCommandSetXMLLoader] [DEBUG]   命令: 百裂刺 = Shift+→A|[InputCommandSetXMLLoader] [DEBUG]   命令: 迷踪连刺 = Shift+→A|[InputCommandSetXMLLoader] [DEBUG]   命令: 回旋刃 = Shift+→A|[InputCommandSetXMLLoader] [DEBUG]   命令: 幻影剑舞 = Shift+↑→A|[InputCommandSetXMLLoader] [DEBUG]   命令: 疾影剑舞 = Shift+↑→A|[InputCommandSetXMLLoader] [DEBUG]   命令: 狂暴切割 = Shift+↑→A|[InputCommandSetXMLLoader] [DEBUG]   命令: 月光斩 = ↑A|[InputCommandSetXMLLoader] [DEBUG]   命令: 疾影上挑 = ↑A|[InputCommandSetXMLLoader] [DEBUG]   命令: 外斩劈裂 = ↑A|[InputCommandSetXMLLoader] [DEBUG]   命令: 全垒打 = ↑A|[InputCommandSetXMLLoader] [DEBUG]   命令: 无双击 = ↑A|[InputCommandSetXMLLoader] [DEBUG]   命令: 次元斩 = ↓C|[InputCommandSetXMLLoader] [DEBUG]   命令: 追地祀 = ↓C|[InputCommandSetXMLLoader] [DEBUG]   命令: 粉碎切割 = ↑C|[InputCommandSetXMLLoader] [DEBUG]   命令: 狂乱龙卷 = ↑C|[InputCommandSetXMLLoader] [DEBUG]   命令: 双旋轮切 = ↑C|[InputCommandSetXMLLoader] [DEBUG]   命令: 疾空旋风破 = ↑C|[InputCommandSetXMLLoader] [DEBUG]   命令: 猎影十字 = ↙A|[InputCommandSetXMLLoader] [DEBUG]   命令: 交叉斩 = ↙A|[InputCommandSetXMLLoader] [DEBUG]   命令: 空坠强袭 = ↙A|[InputCommandSetXMLLoader] [DEBUG]   命令: 十六夜月华 = ↖A|[InputCommandSetXMLLoader] [DEBUG]   命令: 双龙连斩 = ↖A|[InputCommandSetXMLLoader] [DEBUG]   命令: 迅捷连斩 = ↖A|[InputCommandSetXMLLoader] [DEBUG]   命令: 见切 = Shift+←|[InputCommandSetXMLLoader] [DEBUG]   命令: 疾影后撤 = Shift+←|[InputCommandSetXMLLoader] [DEBUG]   命令: 交叠 = Shift+←|[InputCommandSetXMLLoader] [DEBUG]   命令: 重架 = Shift+←|[InputCommandSetXMLLoader] [DEBUG]   命令: 微风拂柳 = Shift+←|[InputCommandSetXMLLoader] [INFO] 解析完成: 37 个命令|[InputCommandListXMLLoader] [INFO] 加载 CommandSet [5/5]: playerColdSkill|[InputCommandSetXMLLoader] [INFO] 开始加载: file:///D:/game/crazyflash/CrazyFlashNight/data/inputCommand/player_cold_skill.xml&frame=7
+L00851: 14:08:43.784 [GameInput] loadModule: id=0 jsonLen=1012
+L00852: [GameInput] loadModule OK: id=0 alpha=19 states=13 names=8
+L00853: 14:08:43.784 [V8Runtime] GameInput module loaded: 0
+L00854: 14:08:43.784 [XmlSocket:D] Received DFA module=1 jsonLen=2140
+L00855: 14:08:43.784 [GameInput] loadModule: id=1 jsonLen=2140
+L00856: [GameInput] loadModule OK: id=1 alpha=19 states=26 names=29
+L00857: 14:08:43.784 [V8Runtime] GameInput module loaded: 1
+L00858: 14:08:43.784 [XmlSocket:D] Received DFA module=2 jsonLen=2318
+L00859: 14:08:43.784 [GameInput] loadModule: id=2 jsonLen=2318
+L00860: [GameInput] loadModule OK: id=2 alpha=19 states=26 names=43
+L00861: 14:08:43.784 [V8Runtime] GameInput module loaded: 2
+L00862: 14:08:43.807 [LogBatch] onLoad=[type Function]&messages=[InputCommandSetXMLLoader] [INFO] 加载成功，耗时: 71ms|[InputCommandSetXMLLoader] [DEBUG] 解析 CommandSet: playerColdSkill (冷兵器主动技能)|[InputCommandSetXMLLoader] [DEBUG]   命令: 迅斩 = ↑B|[InputCommandSetXMLLoader] [DEBUG]   命令: 瞬步斩 = →B|[InputCommandSetXMLLoader] [DEBUG]   命令: 凶斩 = ↓B|[InputCommandSetXMLLoader] [DEBUG]   命令: 火舞旋风 = ↘B|[InputCommandSetXMLLoader] [DEBUG]   命令: 拔刀术 = Shift+→B|[InputCommandSetXMLLoader] [INFO] 解析完成: 5 个命令|[InputCommandListXMLLoader] [INFO] 所有 CommandSet 加载完成|[搓招] 模组构建完成 → Launcher 同步OK&frame=8
+L00863: 14:08:43.991 event=r1_passive_focus_audit mode=Disabled flashFocused=False root=0x512A2 focus=0xA0AEE flash=0x71288 queried=True enabled=False stage=bootstrap sourceThreadFocus=0xA0AEE rootThreadFocus=0xA0AEE
+L00864: 14:08:44.293 [DPI] WebOverlay.SyncPosition bounds={X=70,Y=29,Width=2419,Height=1361} css=1280x720 dpr=1.25 scale=1.89x1.89 dpi=120x120 dpiResolved=True monitor=0x10001 metrics=True reason=anchor_resize:immediate
+L00865: 14:08:44.305 [DPI] WebOverlay.viewportMetrics bounds={X=70,Y=29,Width=2419,Height=1361} css=1024x576 dpr=1.563 scale=2.362x2.363 dpi=120x120 dpiResolved=True monitor=0x10001 metrics=True reason=owner_move:immediate
+L00866: 14:08:44.306 [DPI] WebOverlay.viewportMetrics bounds={X=70,Y=29,Width=2419,Height=1361} css=1549x872 dpr=1.563 scale=1.562x1.561 dpi=120x120 dpiResolved=True monitor=0x10001 metrics=True reason=anchor_resize:immediate
+L00867: 14:08:44.896 [Activation] lost fg=0x10186 pid=6884 class=ForegroundStaging title=""
+L00868: 14:08:44.900 event=r1_passive_focus_audit mode=Disabled flashFocused=False root=0x512A2 focus=0x0 flash=0x71288 queried=True enabled=False stage=bootstrap sourceThreadFocus=0x0 rootThreadFocus=0x0
+L00869: 14:08:45.917 event=r1_passive_focus_audit mode=Disabled flashFocused=False root=0x512A2 focus=0x0 flash=0x71288 queried=True enabled=False stage=bootstrap sourceThreadFocus=0x0 rootThreadFocus=0x0
+L00870: 14:08:46.941 event=r1_passive_focus_audit mode=Disabled flashFocused=False root=0x512A2 focus=0x0 flash=0x71288 queried=True enabled=False stage=bootstrap sourceThreadFocus=0x0 rootThreadFocus=0x0
+L00871: 14:08:47.973 event=r1_passive_focus_audit mode=Disabled flashFocused=False root=0x512A2 focus=0x0 flash=0x71288 queried=True enabled=False stage=bootstrap sourceThreadFocus=0x0 rootThreadFocus=0x0
+L00872: 14:08:49.005 event=r1_passive_focus_audit mode=Disabled flashFocused=False root=0x512A2 focus=0x0 flash=0x71288 queried=True enabled=False stage=bootstrap sourceThreadFocus=0x0 rootThreadFocus=0x0
+L00873: 14:08:50.039 event=r1_passive_focus_audit mode=Disabled flashFocused=False root=0x512A2 focus=0x0 flash=0x71288 queried=True enabled=False stage=bootstrap sourceThreadFocus=0x0 rootThreadFocus=0x0
+L00874: 14:08:51.069 event=r1_passive_focus_audit mode=Disabled flashFocused=False root=0x512A2 focus=0x0 flash=0x71288 queried=True enabled=False stage=bootstrap sourceThreadFocus=0x0 rootThreadFocus=0x0
+L00875: 14:08:52.099 event=r1_passive_focus_audit mode=Disabled flashFocused=False root=0x512A2 focus=0x0 flash=0x71288 queried=True enabled=False stage=bootstrap sourceThreadFocus=0x0 rootThreadFocus=0x0
+L00876: 14:08:53.128 event=r1_passive_focus_audit mode=Disabled flashFocused=False root=0x512A2 focus=0x0 flash=0x71288 queried=True enabled=False stage=bootstrap sourceThreadFocus=0x0 rootThreadFocus=0x0
+L00877: 14:08:54.128 event=r1_passive_focus_audit mode=Disabled flashFocused=False root=0x512A2 focus=0x0 flash=0x71288 queried=True enabled=False stage=bootstrap sourceThreadFocus=0x0 rootThreadFocus=0x0
+L00878: 14:08:55.149 event=r1_passive_focus_audit mode=Disabled flashFocused=False root=0x512A2 focus=0x0 flash=0x71288 queried=True enabled=False stage=bootstrap sourceThreadFocus=0x0 rootThreadFocus=0x0
+L00879: 14:08:56.187 event=r1_passive_focus_audit mode=Disabled flashFocused=False root=0x512A2 focus=0x0 flash=0x71288 queried=True enabled=False stage=bootstrap sourceThreadFocus=0x0 rootThreadFocus=0x0
+L00880: 14:08:57.207 event=r1_passive_focus_audit mode=Disabled flashFocused=False root=0x512A2 focus=0x0 flash=0x71288 queried=True enabled=False stage=bootstrap sourceThreadFocus=0x0 rootThreadFocus=0x0
+L00881: 14:08:58.237 event=r1_passive_focus_audit mode=Disabled flashFocused=False root=0x512A2 focus=0x0 flash=0x71288 queried=True enabled=False stage=bootstrap sourceThreadFocus=0x0 rootThreadFocus=0x0
+L00882: 14:08:59.277 event=r1_passive_focus_audit mode=Disabled flashFocused=False root=0x512A2 focus=0x0 flash=0x71288 queried=True enabled=False stage=bootstrap sourceThreadFocus=0x0 rootThreadFocus=0x0
+L00883: 14:09:00.302 event=r1_passive_focus_audit mode=Disabled flashFocused=False root=0x512A2 focus=0x0 flash=0x71288 queried=True enabled=False stage=bootstrap sourceThreadFocus=0x0 rootThreadFocus=0x0
+
+## [3] 文件末尾最后 60 行逐行未折叠原文 (L00824..L00883)
+L00824: 14:08:41.968 event=r1_passive_focus_audit mode=Disabled flashFocused=False root=0x512A2 focus=0xA0AEE flash=0x71288 queried=True enabled=False stage=bootstrap sourceThreadFocus=0xA0AEE rootThreadFocus=0xA0AEE stimulus=early_reparent_after
+L00825: 14:08:41.968 event=passive_bootstrap_focus stage=early_reparent flash=0x71288 before=False attempted=False after=False valid=True
+L00826: 14:08:41.983 event=world_pointer_bridge_start session=12274672139736816753 hostPid=7932 source=0x71288 sourcePid=26168 sourceTid=596 owner=0x512A2 ownerPid=7932 sourceRoot=0x512A2 observationOnly=1 phase=before_create brokerPath="D:\game\crazyflash\CrazyFlashNight\runtime\FlashInputBroker.exe"
+L00827: 14:08:41.985 event=world_pointer_bridge_created session=12274672139736816753 elapsedMs=1.640 brokerPid=6816
+L00828: 14:08:42.016 event=world_pointer_bridge READY imports=121 version=5 session=12274672139736816753 hostSession=12274672139736816753 brokerPid=6816
+L00829: 14:08:42.016 event=world_pointer_bridge_ready_wait_complete session=12274672139736816753 elapsedMs=28.633 brokerPid=6816
+L00830: 14:08:42.017 event=world_pointer_bridge_ready brokerPid=6816 READY imports=121 version=5 session=12274672139736816753
+L00831: 14:08:42.071 [FrontdoorBgm] acquired requestId=host.frontdoor.c73ec3f0a7344ea8aec8dc66c1598799
+L00832: 14:08:42.236 [XmlSocket] Client connected (NoDelay=true)
+L00833: 14:08:42.318 event=world_shake_grant grant=0 gen=1
+L00834: 14:08:42.318 [LaunchFlow] WaitingConnect -> WaitingHandshake
+L00835: 14:08:42.320 [XmlSocket:JSON] {"callId":0,"payload":{"attemptId":"attempt_712","hello":"from_flash","settingsProtocolVersions":[1,2],"settingsReceiptSchema":1,"settingsCanonicalSchema":1},"task":"bootstrap_handshake"}
+L00836: 14:08:42.320 [LogBatch] onLoad=[type Function]&messages=[InputCommandRuntimeConfigLoader] [INFO] 加载运行时配置: file:///D:/game/crazyflash/CrazyFlashNight/data/config/InputCommandRuntimeConfig.xml|[BootstrapAS] handshake stage entered, _bootstrap=true server=true|[InputCommandRuntimeConfigLoader] [DEBUG] DFA.DefaultTimeout = 5|[InputCommandRuntimeConfigLoader] [DEBUG] DFA.DefaultFrameWindow = 15|[InputCommandRuntimeConfigLoader] [DEBUG] DFA.TimeoutBase = 3|[InputCommandRuntimeConfigLoader] [DEBUG] DFA.TimeoutFactor = 2|[InputCommandRuntimeConfigLoader] [DEBUG] HistoryBuffer.EventCapacity = 64|[InputCommandRuntimeConfigLoader] [DEBUG] HistoryBuffer.FrameCapacity = 30|[InputCommandRuntimeConfigLoader] [DEBUG] Sampler.DoubleTapWindow = 12|[InputCommandRuntimeConfigLoader] [DEBUG] Buffer.Tolerance = 5|[InputCommandRuntimeConfigLoader] [INFO] 已应用配置到 CommandDFA 静态字段|[InputCommandRuntimeConfigLoader] [INFO] 运行时配置加载并应用成功|[InputCommandListXMLLoader] [INFO] 加载 list.xml: file:///D:/game/crazyflash/CrazyFlashNight/data/inputCommand/list.xml&frame=2
+L00837: 14:08:42.322 [LaunchFlow] WaitingHandshake -> PrewarmHandshakeHeld
+L00838: 14:08:42.322 [Prewarm] handshake held, awaiting slot attemptId=e8af28bdf1d441a28ccc916dfce82bad
+L00839: 14:08:42.957 event=r1_passive_focus_audit mode=Disabled flashFocused=False root=0x512A2 focus=0xA0AEE flash=0x71288 queried=True enabled=False stage=bootstrap sourceThreadFocus=0xA0AEE rootThreadFocus=0xA0AEE
+L00840: 14:08:43.125 [XmlSocket:JSON] task=other cmd=other callId=other success=unknown payload=redacted len=164 authorityFieldCount=1 unknownAuthorityFieldCount=1 unknownAuthorityRefs=sha256_014bfb78d90b1902c56eeba3
+L00841: 14:08:43.408 [LogBatch] onLoad=[type Function]&messages=[BootstrapAS] socket ready, firing handshake|[InputCommandListXMLLoader] [INFO] 解析到 5 个 CommandSet|[InputCommandListXMLLoader] [INFO] 加载 CommandSet [1/5]: barehand|[InputCommandSetXMLLoader] [INFO] 开始加载: file:///D:/game/crazyflash/CrazyFlashNight/data/inputCommand/barehand.xml&frame=3
+L00842: 14:08:43.559 [LogBatch] onLoad=[type Function]&messages=[InputCommandSetXMLLoader] [INFO] 加载成功，耗时: 856ms|[InputCommandSetXMLLoader] [DEBUG] 解析 CommandSet: barehand (空手)|[InputCommandSetXMLLoader] [DEBUG]   命令: 波动拳 = ↘A|[InputCommandSetXMLLoader] [DEBUG]   命令: 诛杀步 = Shift+→|[InputCommandSetXMLLoader] [DEBUG]   命令: 后撤步 = Shift+←|[InputCommandSetXMLLoader] [DEBUG]   命令: 燃烧指节 = ↗A|[InputCommandSetXMLLoader] [DEBUG]   命令: 能量喷泉 = Shift+↓A|[InputCommandSetXMLLoader] [DEBUG]   命令: 连环踢 = ↑A|[InputCommandSetXMLLoader] [DEBUG]   命令: 回旋踢 = ↓A|[InputCommandSetXMLLoader] [INFO] 解析完成: 7 个命令|[InputCommandListXMLLoader] [INFO] 加载 CommandSet [2/5]: lightWeapon|[InputCommandSetXMLLoader] [INFO] 开始加载: file:///D:/game/crazyflash/CrazyFlashNight/data/inputCommand/light_weapon.xml&frame=4
+L00843: 14:08:43.603 [Bootstrap] JS→C#: {"cmd":"log","text":"质数幻方种子库验讫 · SHA-256 OK seeds 8/8\n进入握手阶段 boot · 批次 f2\n信道就绪 · 发起握手 boot · 批次 f3","type":"bootstrap"}
+L00844: 14:08:43.604 [WebLog] 质数幻方种子库验讫 · SHA-256 OK seeds 8/8
+L00845: 进入握手阶段 boot · 批次 f2
+L00846: 信道就绪 · 发起握手 boot · 批次 f3
+L00847: 14:08:43.671 [LogBatch] onLoad=[type Function]&messages=[InputCommandSetXMLLoader] [INFO] 加载成功，耗时: 262ms|[InputCommandSetXMLLoader] [DEBUG] 解析 CommandSet: lightWeapon (轻武器)|[InputCommandSetXMLLoader] [DEBUG]   命令: 剑气释放 = ↘A|[InputCommandSetXMLLoader] [DEBUG]   命令: 双剑气 = ↘A|[InputCommandSetXMLLoader] [DEBUG]   命令: 疾影剑气 = ↘A|[InputCommandSetXMLLoader] [DEBUG]   命令: 贯穿突刺 = →→|[InputCommandSetXMLLoader] [DEBUG]   命令: 疾影突进 = →→|[InputCommandSetXMLLoader] [DEBUG]   命令: 蓄力重劈 = Shift+↓A|[InputCommandSetXMLLoader] [DEBUG]   命令: 百万突刺 = Shift+→A|[InputCommandSetXMLLoader] [DEBUG]   命令: 百裂刺 = Shift+→A|[InputCommandSetXMLLoader] [DEBUG]   命令: 幻影剑舞 = Shift+↑→A|[InputCommandSetXMLLoader] [DEBUG]   命令: 疾影剑舞 = Shift+↑→A|[InputCommandSetXMLLoader] [DEBUG]   命令: 狂暴切割 = Shift+↑→A|[InputCommandSetXMLLoader] [DEBUG]   命令: 月光斩 = ↑A|[InputCommandSetXMLLoader] [DEBUG]   命令: 疾影上挑 = ↑A|[InputCommandSetXMLLoader] [DEBUG]   命令: 外斩劈裂 = ↑A|[InputCommandSetXMLLoader] [DEBUG]   命令: 次元斩 = ↓C|[InputCommandSetXMLLoader] [DEBUG]   命令: 粉碎切割 = ↑C|[InputCommandSetXMLLoader] [DEBUG]   命令: 双旋轮切 = ↑C|[InputCommandSetXMLLoader] [DEBUG]   命令: 猎影十字 = ↙A|[InputCommandSetXMLLoader] [DEBUG]   命令: 交叉斩 = ↙A|[InputCommandSetXMLLoader] [DEBUG]   命令: 十六夜月华 = ↖A|[InputCommandSetXMLLoader] [DEBUG]   命令: 双龙连斩 = ↖A|[InputCommandSetXMLLoader] [DEBUG]   命令: 迅捷连斩 = ↖A|[InputCommandSetXMLLoader] [DEBUG]   命令: 见切 = Shift+←|[InputCommandSetXMLLoader] [INFO] 解析完成: 23 个命令|[InputCommandListXMLLoader] [INFO] 加载 CommandSet [3/5]: heavyWeapon|[InputCommandSetXMLLoader] [INFO] 开始加载: file:///D:/game/crazyflash/CrazyFlashNight/data/inputCommand/heavy_weapon.xml&frame=5
+L00848: 14:08:43.747 [LogBatch] onLoad=[type Function]&messages=[InputCommandSetXMLLoader] [INFO] 加载成功，耗时: 168ms|[InputCommandSetXMLLoader] [DEBUG] 解析 CommandSet: heavyWeapon (重武器)|[InputCommandSetXMLLoader] [DEBUG]   命令: 飞沙走石 = ↘A|[InputCommandSetXMLLoader] [DEBUG]   命令: 贯穿突刺 = →→|[InputCommandSetXMLLoader] [DEBUG]   命令: 飞跃砸击 = →→|[InputCommandSetXMLLoader] [DEBUG]   命令: 蓄力重劈 = Shift+↓A|[InputCommandSetXMLLoader] [DEBUG]   命令: 百万突刺 = Shift+→A|[InputCommandSetXMLLoader] [DEBUG]   命令: 迷踪连刺 = Shift+→A|[InputCommandSetXMLLoader] [DEBUG]   命令: 回旋刃 = Shift+→A|[InputCommandSetXMLLoader] [DEBUG]   命令: 幻影剑舞 = Shift+↑→A|[InputCommandSetXMLLoader] [DEBUG]   命令: 全垒打 = ↑A|[InputCommandSetXMLLoader] [DEBUG]   命令: 无双击 = ↑A|[InputCommandSetXMLLoader] [DEBUG]   命令: 追地祀 = ↓C|[InputCommandSetXMLLoader] [DEBUG]   命令: 粉碎切割 = ↑C|[InputCommandSetXMLLoader] [DEBUG]   命令: 狂乱龙卷 = ↑C|[InputCommandSetXMLLoader] [DEBUG]   命令: 疾空旋风破 = ↑C|[InputCommandSetXMLLoader] [DEBUG]   命令: 空坠强袭 = ↙A|[InputCommandSetXMLLoader] [DEBUG]   命令: 十六夜月华 = ↖A|[InputCommandSetXMLLoader] [DEBUG]   命令: 见切 = Shift+←|[InputCommandSetXMLLoader] [INFO] 解析完成: 17 个命令|[InputCommandListXMLLoader] [INFO] 加载 CommandSet [4/5]: heavyWeapon|[InputCommandSetXMLLoader] [INFO] 开始加载: file:///D:/game/crazyflash/CrazyFlashNight/data/inputCommand/cold_arms_weapon.xml&frame=6
+L00849: 14:08:43.781 [XmlSocket:D] Received DFA module=0 jsonLen=1012
+L00850: 14:08:43.783 [LogBatch] onLoad=[type Function]&messages=[InputCommandSetXMLLoader] [INFO] 加载成功，耗时: 106ms|[InputCommandSetXMLLoader] [DEBUG] 解析 CommandSet: lightWeapon (冷兵器)|[InputCommandSetXMLLoader] [DEBUG]   命令: 剑气释放 = ↘A|[InputCommandSetXMLLoader] [DEBUG]   命令: 双剑气 = ↘A|[InputCommandSetXMLLoader] [DEBUG]   命令: 疾影剑气 = ↘A|[InputCommandSetXMLLoader] [DEBUG]   命令: 飞沙走石 = ↘A|[InputCommandSetXMLLoader] [DEBUG]   命令: 贯穿突刺 = →→|[InputCommandSetXMLLoader] [DEBUG]   命令: 疾影突进 = →→|[InputCommandSetXMLLoader] [DEBUG]   命令: 飞跃砸击 = →→|[InputCommandSetXMLLoader] [DEBUG]   命令: 蓄力重劈 = Shift+↓A|[InputCommandSetXMLLoader] [DEBUG]   命令: 百万突刺 = Shift+→A|[InputCommandSetXMLLoader] [DEBUG]   命令: 百裂刺 = Shift+→A|[InputCommandSetXMLLoader] [DEBUG]   命令: 迷踪连刺 = Shift+→A|[InputCommandSetXMLLoader] [DEBUG]   命令: 回旋刃 = Shift+→A|[InputCommandSetXMLLoader] [DEBUG]   命令: 幻影剑舞 = Shift+↑→A|[InputCommandSetXMLLoader] [DEBUG]   命令: 疾影剑舞 = Shift+↑→A|[InputCommandSetXMLLoader] [DEBUG]   命令: 狂暴切割 = Shift+↑→A|[InputCommandSetXMLLoader] [DEBUG]   命令: 月光斩 = ↑A|[InputCommandSetXMLLoader] [DEBUG]   命令: 疾影上挑 = ↑A|[InputCommandSetXMLLoader] [DEBUG]   命令: 外斩劈裂 = ↑A|[InputCommandSetXMLLoader] [DEBUG]   命令: 全垒打 = ↑A|[InputCommandSetXMLLoader] [DEBUG]   命令: 无双击 = ↑A|[InputCommandSetXMLLoader] [DEBUG]   命令: 次元斩 = ↓C|[InputCommandSetXMLLoader] [DEBUG]   命令: 追地祀 = ↓C|[InputCommandSetXMLLoader] [DEBUG]   命令: 粉碎切割 = ↑C|[InputCommandSetXMLLoader] [DEBUG]   命令: 狂乱龙卷 = ↑C|[InputCommandSetXMLLoader] [DEBUG]   命令: 双旋轮切 = ↑C|[InputCommandSetXMLLoader] [DEBUG]   命令: 疾空旋风破 = ↑C|[InputCommandSetXMLLoader] [DEBUG]   命令: 猎影十字 = ↙A|[InputCommandSetXMLLoader] [DEBUG]   命令: 交叉斩 = ↙A|[InputCommandSetXMLLoader] [DEBUG]   命令: 空坠强袭 = ↙A|[InputCommandSetXMLLoader] [DEBUG]   命令: 十六夜月华 = ↖A|[InputCommandSetXMLLoader] [DEBUG]   命令: 双龙连斩 = ↖A|[InputCommandSetXMLLoader] [DEBUG]   命令: 迅捷连斩 = ↖A|[InputCommandSetXMLLoader] [DEBUG]   命令: 见切 = Shift+←|[InputCommandSetXMLLoader] [DEBUG]   命令: 疾影后撤 = Shift+←|[InputCommandSetXMLLoader] [DEBUG]   命令: 交叠 = Shift+←|[InputCommandSetXMLLoader] [DEBUG]   命令: 重架 = Shift+←|[InputCommandSetXMLLoader] [DEBUG]   命令: 微风拂柳 = Shift+←|[InputCommandSetXMLLoader] [INFO] 解析完成: 37 个命令|[InputCommandListXMLLoader] [INFO] 加载 CommandSet [5/5]: playerColdSkill|[InputCommandSetXMLLoader] [INFO] 开始加载: file:///D:/game/crazyflash/CrazyFlashNight/data/inputCommand/player_cold_skill.xml&frame=7
+L00851: 14:08:43.784 [GameInput] loadModule: id=0 jsonLen=1012
+L00852: [GameInput] loadModule OK: id=0 alpha=19 states=13 names=8
+L00853: 14:08:43.784 [V8Runtime] GameInput module loaded: 0
+L00854: 14:08:43.784 [XmlSocket:D] Received DFA module=1 jsonLen=2140
+L00855: 14:08:43.784 [GameInput] loadModule: id=1 jsonLen=2140
+L00856: [GameInput] loadModule OK: id=1 alpha=19 states=26 names=29
+L00857: 14:08:43.784 [V8Runtime] GameInput module loaded: 1
+L00858: 14:08:43.784 [XmlSocket:D] Received DFA module=2 jsonLen=2318
+L00859: 14:08:43.784 [GameInput] loadModule: id=2 jsonLen=2318
+L00860: [GameInput] loadModule OK: id=2 alpha=19 states=26 names=43
+L00861: 14:08:43.784 [V8Runtime] GameInput module loaded: 2
+L00862: 14:08:43.807 [LogBatch] onLoad=[type Function]&messages=[InputCommandSetXMLLoader] [INFO] 加载成功，耗时: 71ms|[InputCommandSetXMLLoader] [DEBUG] 解析 CommandSet: playerColdSkill (冷兵器主动技能)|[InputCommandSetXMLLoader] [DEBUG]   命令: 迅斩 = ↑B|[InputCommandSetXMLLoader] [DEBUG]   命令: 瞬步斩 = →B|[InputCommandSetXMLLoader] [DEBUG]   命令: 凶斩 = ↓B|[InputCommandSetXMLLoader] [DEBUG]   命令: 火舞旋风 = ↘B|[InputCommandSetXMLLoader] [DEBUG]   命令: 拔刀术 = Shift+→B|[InputCommandSetXMLLoader] [INFO] 解析完成: 5 个命令|[InputCommandListXMLLoader] [INFO] 所有 CommandSet 加载完成|[搓招] 模组构建完成 → Launcher 同步OK&frame=8
+L00863: 14:08:43.991 event=r1_passive_focus_audit mode=Disabled flashFocused=False root=0x512A2 focus=0xA0AEE flash=0x71288 queried=True enabled=False stage=bootstrap sourceThreadFocus=0xA0AEE rootThreadFocus=0xA0AEE
+L00864: 14:08:44.293 [DPI] WebOverlay.SyncPosition bounds={X=70,Y=29,Width=2419,Height=1361} css=1280x720 dpr=1.25 scale=1.89x1.89 dpi=120x120 dpiResolved=True monitor=0x10001 metrics=True reason=anchor_resize:immediate
+L00865: 14:08:44.305 [DPI] WebOverlay.viewportMetrics bounds={X=70,Y=29,Width=2419,Height=1361} css=1024x576 dpr=1.563 scale=2.362x2.363 dpi=120x120 dpiResolved=True monitor=0x10001 metrics=True reason=owner_move:immediate
+L00866: 14:08:44.306 [DPI] WebOverlay.viewportMetrics bounds={X=70,Y=29,Width=2419,Height=1361} css=1549x872 dpr=1.563 scale=1.562x1.561 dpi=120x120 dpiResolved=True monitor=0x10001 metrics=True reason=anchor_resize:immediate
+L00867: 14:08:44.896 [Activation] lost fg=0x10186 pid=6884 class=ForegroundStaging title=""
+L00868: 14:08:44.900 event=r1_passive_focus_audit mode=Disabled flashFocused=False root=0x512A2 focus=0x0 flash=0x71288 queried=True enabled=False stage=bootstrap sourceThreadFocus=0x0 rootThreadFocus=0x0
+L00869: 14:08:45.917 event=r1_passive_focus_audit mode=Disabled flashFocused=False root=0x512A2 focus=0x0 flash=0x71288 queried=True enabled=False stage=bootstrap sourceThreadFocus=0x0 rootThreadFocus=0x0
+L00870: 14:08:46.941 event=r1_passive_focus_audit mode=Disabled flashFocused=False root=0x512A2 focus=0x0 flash=0x71288 queried=True enabled=False stage=bootstrap sourceThreadFocus=0x0 rootThreadFocus=0x0
+L00871: 14:08:47.973 event=r1_passive_focus_audit mode=Disabled flashFocused=False root=0x512A2 focus=0x0 flash=0x71288 queried=True enabled=False stage=bootstrap sourceThreadFocus=0x0 rootThreadFocus=0x0
+L00872: 14:08:49.005 event=r1_passive_focus_audit mode=Disabled flashFocused=False root=0x512A2 focus=0x0 flash=0x71288 queried=True enabled=False stage=bootstrap sourceThreadFocus=0x0 rootThreadFocus=0x0
+L00873: 14:08:50.039 event=r1_passive_focus_audit mode=Disabled flashFocused=False root=0x512A2 focus=0x0 flash=0x71288 queried=True enabled=False stage=bootstrap sourceThreadFocus=0x0 rootThreadFocus=0x0
+L00874: 14:08:51.069 event=r1_passive_focus_audit mode=Disabled flashFocused=False root=0x512A2 focus=0x0 flash=0x71288 queried=True enabled=False stage=bootstrap sourceThreadFocus=0x0 rootThreadFocus=0x0
+L00875: 14:08:52.099 event=r1_passive_focus_audit mode=Disabled flashFocused=False root=0x512A2 focus=0x0 flash=0x71288 queried=True enabled=False stage=bootstrap sourceThreadFocus=0x0 rootThreadFocus=0x0
+L00876: 14:08:53.128 event=r1_passive_focus_audit mode=Disabled flashFocused=False root=0x512A2 focus=0x0 flash=0x71288 queried=True enabled=False stage=bootstrap sourceThreadFocus=0x0 rootThreadFocus=0x0
+L00877: 14:08:54.128 event=r1_passive_focus_audit mode=Disabled flashFocused=False root=0x512A2 focus=0x0 flash=0x71288 queried=True enabled=False stage=bootstrap sourceThreadFocus=0x0 rootThreadFocus=0x0
+L00878: 14:08:55.149 event=r1_passive_focus_audit mode=Disabled flashFocused=False root=0x512A2 focus=0x0 flash=0x71288 queried=True enabled=False stage=bootstrap sourceThreadFocus=0x0 rootThreadFocus=0x0
+L00879: 14:08:56.187 event=r1_passive_focus_audit mode=Disabled flashFocused=False root=0x512A2 focus=0x0 flash=0x71288 queried=True enabled=False stage=bootstrap sourceThreadFocus=0x0 rootThreadFocus=0x0
+L00880: 14:08:57.207 event=r1_passive_focus_audit mode=Disabled flashFocused=False root=0x512A2 focus=0x0 flash=0x71288 queried=True enabled=False stage=bootstrap sourceThreadFocus=0x0 rootThreadFocus=0x0
+L00881: 14:08:58.237 event=r1_passive_focus_audit mode=Disabled flashFocused=False root=0x512A2 focus=0x0 flash=0x71288 queried=True enabled=False stage=bootstrap sourceThreadFocus=0x0 rootThreadFocus=0x0
+L00882: 14:08:59.277 event=r1_passive_focus_audit mode=Disabled flashFocused=False root=0x512A2 focus=0x0 flash=0x71288 queried=True enabled=False stage=bootstrap sourceThreadFocus=0x0 rootThreadFocus=0x0
+L00883: 14:09:00.302 event=r1_passive_focus_audit mode=Disabled flashFocused=False root=0x512A2 focus=0x0 flash=0x71288 queried=True enabled=False stage=bootstrap sourceThreadFocus=0x0 rootThreadFocus=0x0
