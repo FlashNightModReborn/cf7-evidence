@@ -1,0 +1,19 @@
+{
+  "schema": "cf7-test-evidence-manifest-v1",
+  "issue_number": 353,
+  "file_id": 4441,
+  "original_filename": "runtime+2026.11.30+-+22.29.26.02.mp4",
+  "sender_nick": "星梦丶希尔",
+  "generated_at_utc": "2026-11-30T15:27:45Z",
+  "files": [
+    {
+      "role": "binary_attachment",
+      "name": "runtime+2026.11.30+-+22.29.26.02.mp4",
+      "asset_name": "issue353-file4441-runtime_2026.11.30_-_22.29.26.02.mp4",
+      "size_bytes": 19704545,
+      "sha256": "8d302028d12931e35bd9d301baaa30849366b9e87c5803fdee72081ff0a9148a",
+      "release_download_url": "https://github.com/FlashNightModReborn/cf7-evidence/releases/download/test-evidence-assets/issue353-file4441-runtime_2026.11.30_-_22.29.26.02.mp4",
+      "repo_raw_url": "https://raw.githubusercontent.com/FlashNightModReborn/cf7-evidence/main/test-evidence/issue-353/file-4441-runtime_2026.11.30_-_22.29.26.02.mp4/issue353-file4441-runtime_2026.11.30_-_22.29.26.02.mp4"
+    }
+  ]
+}
