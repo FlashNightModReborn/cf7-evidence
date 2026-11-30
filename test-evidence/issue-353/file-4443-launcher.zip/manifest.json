@@ -1,0 +1,19 @@
+{
+  "schema": "cf7-test-evidence-manifest-v1",
+  "issue_number": 353,
+  "file_id": 4443,
+  "original_filename": "launcher.zip",
+  "sender_nick": "星梦丶希尔",
+  "generated_at_utc": "2026-11-30T15:27:54Z",
+  "files": [
+    {
+      "role": "binary_attachment",
+      "name": "launcher.zip",
+      "asset_name": "issue353-file4443-launcher.zip",
+      "size_bytes": 19111,
+      "sha256": "8297acef05a5192539f0f99defeda9bad2dcacab50d616a48e08780c47b89dd8",
+      "release_download_url": "https://github.com/FlashNightModReborn/cf7-evidence/releases/download/test-evidence-assets/issue353-file4443-launcher.zip",
+      "repo_raw_url": "https://raw.githubusercontent.com/FlashNightModReborn/cf7-evidence/main/test-evidence/issue-353/file-4443-launcher.zip/issue353-file4443-launcher.zip"
+    }
+  ]
+}
