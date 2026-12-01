@@ -1,0 +1,19 @@
+{
+  "schema": "cf7-test-evidence-manifest-v1",
+  "issue_number": 390,
+  "file_id": 4538,
+  "original_filename": "media_image_20261201092707523_b7b4.png",
+  "sender_nick": "WiLi",
+  "generated_at_utc": "2026-12-01T12:14:39Z",
+  "files": [
+    {
+      "role": "binary_attachment",
+      "name": "media_image_20261201092707523_b7b4.png",
+      "asset_name": "issue390-file4538-media_image_20261201092707523_b7b4.png",
+      "size_bytes": 552300,
+      "sha256": "ebf836e6ba1857d908e9b9d626f530107b239a3d9491ef4a0dbf259cd83ebcf2",
+      "release_download_url": "",
+      "repo_raw_url": "https://raw.githubusercontent.com/FlashNightModReborn/cf7-evidence/main/test-evidence/issue-390/file-4538-media_image_20261201092707523_b7b4.png/issue390-file4538-media_image_20261201092707523_b7b4.png"
+    }
+  ]
+}
