@@ -4,29 +4,16 @@
   "file_id": 4827,
   "original_filename": "1.svg",
   "sender_nick": "初秋了倾寂寥",
-  "generated_at_utc": "2026-12-02T02:50:27Z",
-  "redaction_policy": "Windows user profile folder replaced with <USER_REDACTED>; line numbers 100% preserved.",
+  "generated_at_utc": "2026-12-02T09:34:10Z",
   "files": [
     {
-      "role": "original_raw_log",
+      "role": "svg_vector_attachment",
       "name": "1.svg",
-      "size_bytes": 2097152,
-      "line_count": 41950,
-      "sha256": "76ab2aaca3e93fa97ab98a435d3954e39b130dab68d36eebfd9cdb95e4cdc2bd"
-    },
-    {
-      "role": "redacted_full_log",
-      "name": "1.svg.redacted.log",
-      "size_bytes": 2097152,
-      "line_count": 41950,
-      "sha256": "76ab2aaca3e93fa97ab98a435d3954e39b130dab68d36eebfd9cdb95e4cdc2bd"
-    },
-    {
-      "role": "fault_window_verbatim",
-      "name": "fault_window_verbatim.txt",
-      "size_bytes": 73616,
-      "line_count": 452,
-      "sha256": "12a829c32e9c35ee0e3d25c52b0959ef0245a4ebe31d05345bd61cedb7d57bb8"
+      "asset_name": "issue399-file4827-1.svg",
+      "size_bytes": 3238076,
+      "sha256": "27fb8680b0f0d1466f5ac2a93a8e95d0c6b794b04fd53c0ead37815dc825edc5",
+      "release_download_url": "https://github.com/FlashNightModReborn/cf7-evidence/releases/download/test-evidence-assets/issue399-file4827-1.svg",
+      "repo_raw_url": "https://raw.githubusercontent.com/FlashNightModReborn/cf7-evidence/main/test-evidence/issue-399/file-4827-1.svg/issue399-file4827-1.svg"
     }
   ]
 }
