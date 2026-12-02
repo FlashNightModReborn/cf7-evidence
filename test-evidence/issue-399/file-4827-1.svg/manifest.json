@@ -4,7 +4,7 @@
   "file_id": 4827,
   "original_filename": "1.svg",
   "sender_nick": "初秋了倾寂寥",
-  "generated_at_utc": "2026-12-02T09:34:10Z",
+  "generated_at_utc": "2026-12-02T09:39:13Z",
   "files": [
     {
       "role": "svg_vector_attachment",
@@ -14,6 +14,13 @@
       "sha256": "27fb8680b0f0d1466f5ac2a93a8e95d0c6b794b04fd53c0ead37815dc825edc5",
       "release_download_url": "https://github.com/FlashNightModReborn/cf7-evidence/releases/download/test-evidence-assets/issue399-file4827-1.svg",
       "repo_raw_url": "https://raw.githubusercontent.com/FlashNightModReborn/cf7-evidence/main/test-evidence/issue-399/file-4827-1.svg/issue399-file4827-1.svg"
+    },
+    {
+      "role": "svg_raster_preview",
+      "name": "preview.png",
+      "size_bytes": 331306,
+      "sha256": "d8bf90c48bdb440477769bb4c27102b85f6fbaec81c03befec368ef50da5f2f9",
+      "repo_raw_url": "https://raw.githubusercontent.com/FlashNightModReborn/cf7-evidence/main/test-evidence/issue-399/file-4827-1.svg/preview.png"
     }
   ]
 }
