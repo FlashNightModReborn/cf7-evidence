@@ -1,0 +1,32 @@
+{
+  "schema": "cf7-test-evidence-manifest-v1",
+  "issue_number": 399,
+  "file_id": 4827,
+  "original_filename": "1.svg",
+  "sender_nick": "初秋了倾寂寥",
+  "generated_at_utc": "2026-12-02T02:50:27Z",
+  "redaction_policy": "Windows user profile folder replaced with <USER_REDACTED>; line numbers 100% preserved.",
+  "files": [
+    {
+      "role": "original_raw_log",
+      "name": "1.svg",
+      "size_bytes": 2097152,
+      "line_count": 41950,
+      "sha256": "76ab2aaca3e93fa97ab98a435d3954e39b130dab68d36eebfd9cdb95e4cdc2bd"
+    },
+    {
+      "role": "redacted_full_log",
+      "name": "1.svg.redacted.log",
+      "size_bytes": 2097152,
+      "line_count": 41950,
+      "sha256": "76ab2aaca3e93fa97ab98a435d3954e39b130dab68d36eebfd9cdb95e4cdc2bd"
+    },
+    {
+      "role": "fault_window_verbatim",
+      "name": "fault_window_verbatim.txt",
+      "size_bytes": 73616,
+      "line_count": 452,
+      "sha256": "12a829c32e9c35ee0e3d25c52b0959ef0245a4ebe31d05345bd61cedb7d57bb8"
+    }
+  ]
+}
