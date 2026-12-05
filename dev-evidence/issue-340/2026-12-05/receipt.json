@@ -1,0 +1,166 @@
+{
+  "sha256": "b32452d750f009353830d139dc13ee29b5fadae08d3a7bd35f79ae5883361e11",
+  "bytes": 1088527,
+  "rebuiltSha256": "b1c3032d3c8c5112c21da003d61f5d219ae5e5cd415d8a5771a1aa3817d050ec",
+  "compiler": "0 个错误, 0 个警告",
+  "tagCount": 444,
+  "identicalNonMetadataTags": 443,
+  "xmpChangedFields": [
+    "DocumentID",
+    "InstanceID",
+    "MetadataDate",
+    "ModifyDate",
+    "OriginalDocumentID",
+    "documentID",
+    "instanceID",
+    "originalDocumentID"
+  ],
+  "suite": {
+    "passed": "1275",
+    "failed": "0",
+    "cases": "46",
+    "phases": "13"
+  },
+  "knockback": {
+    "passed": 7,
+    "failed": 0
+  },
+  "player": "30ba7cf81d10556bb123506693c72f62ba27db1f37a7a2d546e96ac3a8d31b91",
+  "runIDs": {
+    "suite": "e2b5e99cacbc474facdd6bd60cd00535",
+    "knockback": "737bfa5675ef4e92958a57aa16c5bc8c",
+    "sweepAndBarrage": "49cb4fbd45b8435db7a64e47b10f24ac",
+    "directFilm": "0f10721b856a47b88037b7099e80a9af",
+    "ordinaryAndFourPulses": "05e4bc9b565549c7bb5a3a1322da22f7"
+  },
+  "sweeps": {
+    "feint": {
+      "pulses": 34,
+      "hits": 23,
+      "misses": [
+        17,
+        21,
+        25,
+        29,
+        33,
+        37,
+        41,
+        45,
+        49,
+        53,
+        57
+      ],
+      "F34CorrectionDegrees": 18.32,
+      "maximumMuzzleError": 0
+    },
+    "referenceAir": {
+      "pulses": 34,
+      "hits": 30,
+      "misses": [
+        49,
+        53,
+        69,
+        73
+      ],
+      "F34CorrectionDegrees": 13.71,
+      "maximumMuzzleError": 0,
+      "apex": {
+        "height": 258.02,
+        "update": 64,
+        "nextHitUpdate": 65,
+        "intersects": true
+      }
+    },
+    "chargeCross": {
+      "pulses": 34,
+      "hits": 33,
+      "misses": [
+        1
+      ],
+      "F34CorrectionDegrees": -14.52,
+      "maximumMuzzleError": 0
+    },
+    "chargeMirror": {
+      "pulses": 34,
+      "hits": 33,
+      "misses": [
+        1
+      ],
+      "F34CorrectionDegrees": -14.6,
+      "maximumMuzzleError": 0
+    }
+  },
+  "barrages": {
+    "barrage": {
+      "shells": 12,
+      "checkedVisualSamples": 408,
+      "openingFacing": "右",
+      "birthErrorMax": 0.0,
+      "visibleErrorMax": 0.0
+    },
+    "barrageMirror": {
+      "shells": 12,
+      "checkedVisualSamples": 408,
+      "openingFacing": "左",
+      "birthErrorMax": 0.0,
+      "visibleErrorMax": 0.0
+    },
+    "barrageTilt": {
+      "shells": 12,
+      "checkedVisualSamples": 408,
+      "openingFacing": "左",
+      "birthErrorMax": 0.071,
+      "visibleErrorMax": 0.071
+    }
+  },
+  "ordinary": {
+    "shotFrame": 29,
+    "recovery": 44
+  },
+  "direct": {
+    "hitFrames": [
+      35,
+      47,
+      59,
+      71
+    ],
+    "recovery": 106,
+    "muzzleError": 0,
+    "displayLocalRange": 780.83
+  },
+  "onDiskClassSha256": "ec11eef87182ccbc27f8fd5a885ae0eefa12aa8e2703f585c93dd1cd48ce4876",
+  "issue": 340,
+  "gameRepository": "FlashNightModReborn/CrazyFlashNight",
+  "gameCommit": "4bdd6a5dfc04dfa791368cf0b6cf9fbd89c58463",
+  "upstreamParent": "ff0fa1941cac6d94a905d11173b94c2bffebcb1d",
+  "asset": "flashswf/arts/new/Codex老头素材.swf",
+  "verifiedOn": "2026-12-05",
+  "fixture": "独立 Flash Player 20 加载游戏目录的 RSL，按脚本移动具标准 175 cm 男角色受击框的人形测试靶。扫射取生产多边形碰撞和纵深判定。",
+  "priorF34CorrectionDegrees": 140.16,
+  "media": {
+    "barrage-facing.mp4": {
+      "bytes": 2839053,
+      "sha256": "f1c6c2ae95705cdb0abb0c61c929605ac9a410b20dcad73fa047ff10e7f2cb90"
+    },
+    "charge-turn.mp4": {
+      "bytes": 573026,
+      "sha256": "0d9edcf42f485ecb32458b26f5b8426f011f4ccaa3c26101e2fd2c1a8ac266b8"
+    },
+    "close-feint.mp4": {
+      "bytes": 1159388,
+      "sha256": "639d4bbf561dfea7554d367cc48f52f876a43fccdd706dd8164e0457d1b54c2d"
+    },
+    "f34-and-routes.png": {
+      "bytes": 294428,
+      "sha256": "1662f6a98c215c902045f2bd5ba0bf5a3594c209efa89b84023a19d01f17420d"
+    },
+    "heavy-direct.mp4": {
+      "bytes": 298170,
+      "sha256": "8f03a08d064560028dbc9de8ba19a143ce1df82c98100bfe190a974cf8576681"
+    },
+    "overhead-258.mp4": {
+      "bytes": 854276,
+      "sha256": "7ab58d348451c7d76d3da8f90c49a50f241aea1233df370355289e64316896e7"
+    }
+  }
+}
