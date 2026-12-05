@@ -1,0 +1,504 @@
+# 现场日志关键时窗逐行原文 (`bootstrap.log` | 总行数: 33,743 行 | 脱敏规则: Windows 用户名替换为 <USER_REDACTED>)
+
+## [1] 启动与运行身份锚点 (Boot & Identity Anchors)
+L00001: [2026-08-04 09:27:47.102] [bootstrap] [INFO] ==== bootstrap start ====
+L00002: [2026-08-04 09:27:47.102] [bootstrap] [INFO] exeDir = E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\CrazyFlashNight
+L00003: [2026-08-04 09:27:47.102] [bootstrap] [INFO] cmdLine = (empty)
+L00004: [2026-08-04 09:27:47.102] [bootstrap] [INFO] bootstrap pid=28372
+L00005: [2026-08-04 09:27:47.102] [bootstrap] [INFO] [preflight] Core apphost file ok size=261120 mtime=2026-08-04 02:20:24 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\CrazyFlashNight\runtime\CRAZYFLASHER7MercenaryEmpire.Core.exe
+L00006: [2026-08-04 09:27:47.102] [bootstrap] [INFO] [preflight] Core assembly file ok size=3150336 mtime=2026-08-04 02:20:24 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\CrazyFlashNight\runtime\CRAZYFLASHER7MercenaryEmpire.Core.dll
+L00007: [2026-08-04 09:27:47.118] [bootstrap] [INFO] [preflight] Core deps file ok size=15866 mtime=2026-08-04 02:20:24 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\CrazyFlashNight\runtime\CRAZYFLASHER7MercenaryEmpire.Core.deps.json
+L00008: [2026-08-04 09:27:47.118] [bootstrap] [INFO] [preflight] Core runtimeconfig file ok size=554 mtime=2026-08-04 02:20:24 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\CrazyFlashNight\runtime\CRAZYFLASHER7MercenaryEmpire.Core.runtimeconfig.json
+L00009: [2026-08-04 09:27:47.118] [bootstrap] [INFO] [preflight] Runtime manifest file ok size=4088 mtime=2026-08-04 02:20:24 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\CrazyFlashNight\runtime\cf7-runtime-manifest.tsv
+L00010: [2026-08-04 09:27:47.118] [bootstrap] [INFO] [preflight] WebView2 loader file ok size=161864 mtime=2026-08-04 02:20:24 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\CrazyFlashNight\runtime\WebView2Loader.dll
+L00011: [2026-08-04 09:27:47.118] [bootstrap] [INFO] [preflight] WebView2 managed file ok size=649800 mtime=2026-08-04 02:20:24 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\CrazyFlashNight\runtime\Microsoft.Web.WebView2.Core.dll
+L00012: [2026-08-04 09:27:47.118] [bootstrap] [INFO] [preflight] ClearScript V8 native file ok size=22564752 mtime=2026-08-04 02:20:24 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\CrazyFlashNight\runtime\ClearScriptV8.win-x64.dll
+L00013: [2026-08-04 09:27:47.118] [bootstrap] [INFO] [preflight] miniaudio sidecar file ok size=778240 mtime=2026-08-04 02:20:24 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\CrazyFlashNight\runtime\miniaudio.dll
+L00014: [2026-08-04 09:27:47.118] [bootstrap] [INFO] [preflight] sol_parser sidecar file ok size=225280 mtime=2026-08-04 02:20:24 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\CrazyFlashNight\runtime\sol_parser.dll
+L00015: [2026-08-04 09:27:47.118] [bootstrap] [INFO] [preflight] runtime entry file name=cf7-runtime-manifest.tsv size=4088
+L00016: [2026-08-04 09:27:47.118] [bootstrap] [INFO] [preflight] runtime entry file name=ClearScript.Core.dll size=479680
+L00017: [2026-08-04 09:27:47.118] [bootstrap] [INFO] [preflight] runtime entry file name=ClearScript.V8.dll size=332720
+L00018: [2026-08-04 09:27:47.118] [bootstrap] [INFO] [preflight] runtime entry file name=ClearScript.V8.ICUData.dll size=10742920
+L00019: [2026-08-04 09:27:47.118] [bootstrap] [INFO] [preflight] runtime entry file name=ClearScriptV8.win-x64.dll size=22564752
+L00020: [2026-08-04 09:27:47.118] [bootstrap] [INFO] [preflight] runtime entry file name=CRAZYFLASHER7MercenaryEmpire.Core.deps.json size=15866
+L00021: [2026-08-04 09:27:47.118] [bootstrap] [INFO] [preflight] runtime entry file name=CRAZYFLASHER7MercenaryEmpire.Core.dll size=3150336
+L00022: [2026-08-04 09:27:47.118] [bootstrap] [INFO] [preflight] runtime entry file name=CRAZYFLASHER7MercenaryEmpire.Core.exe size=261120
+L00023: [2026-08-04 09:27:47.118] [bootstrap] [INFO] [preflight] runtime entry file name=CRAZYFLASHER7MercenaryEmpire.Core.runtimeconfig.json size=554
+L00024: [2026-08-04 09:27:47.118] [bootstrap] [INFO] [preflight] runtime entry file name=ExCSS.dll size=347136
+L00025: [2026-08-04 09:27:47.118] [bootstrap] [INFO] [preflight] runtime entry file name=HarfBuzzSharp.dll size=122400
+L00026: [2026-08-04 09:27:47.118] [bootstrap] [INFO] [preflight] runtime entry file name=libHarfBuzzSharp.dll size=1816088
+L00027: [2026-08-04 09:27:47.118] [bootstrap] [INFO] [preflight] runtime entry file name=libSkiaSharp.dll size=11628896
+L00028: [2026-08-04 09:27:47.118] [bootstrap] [INFO] [preflight] runtime entry file name=Microsoft.Web.WebView2.Core.dll size=649800
+L00029: [2026-08-04 09:27:47.118] [bootstrap] [INFO] [preflight] runtime entry file name=Microsoft.Web.WebView2.WinForms.dll size=39496
+L00030: [2026-08-04 09:27:47.118] [bootstrap] [INFO] [preflight] runtime entry file name=Microsoft.Web.WebView2.Wpf.dll size=83016
+L00031: [2026-08-04 09:27:47.118] [bootstrap] [INFO] [preflight] runtime entry file name=miniaudio.dll size=778240
+L00032: [2026-08-04 09:27:47.118] [bootstrap] [INFO] [preflight] runtime entry file name=Newtonsoft.Json.dll size=712464
+L00033: [2026-08-04 09:27:47.118] [bootstrap] [INFO] [preflight] runtime entry file name=SharpGen.Runtime.COM.dll size=168960
+L00034: [2026-08-04 09:27:47.118] [bootstrap] [INFO] [preflight] runtime entry file name=SharpGen.Runtime.dll size=79872
+L00035: [2026-08-04 09:27:47.118] [bootstrap] [INFO] [preflight] runtime entry file name=ShimSkiaSharp.dll size=218624
+... (中段关键状态与加载锚点摘录) ...
+L00036: [2026-08-04 09:27:47.118] [bootstrap] [INFO] [preflight] runtime entry file name=SkiaSharp.dll size=489824
+L00037: [2026-08-04 09:27:47.118] [bootstrap] [INFO] [preflight] runtime entry file name=sol_parser.dll size=225280
+L00038: [2026-08-04 09:27:47.118] [bootstrap] [INFO] [preflight] runtime entry file name=Svg.Animation.dll size=124416
+L00039: [2026-08-04 09:27:47.118] [bootstrap] [INFO] [preflight] runtime entry file name=Svg.Custom.dll size=1020416
+L00040: [2026-08-04 09:27:47.118] [bootstrap] [INFO] [preflight] runtime entry file name=Svg.Model.dll size=160768
+L00041: [2026-08-04 09:27:47.118] [bootstrap] [INFO] [preflight] runtime entry file name=Svg.SceneGraph.dll size=1186816
+L00042: [2026-08-04 09:27:47.118] [bootstrap] [INFO] [preflight] runtime entry file name=Svg.Skia.dll size=292864
+L00043: [2026-08-04 09:27:47.118] [bootstrap] [INFO] [preflight] runtime entry file name=THIRD-PARTY-NOTICES.txt size=145974
+L00044: [2026-08-04 09:27:47.118] [bootstrap] [INFO] [preflight] runtime entry file name=Vortice.DirectX.dll size=274944
+L00045: [2026-08-04 09:27:47.118] [bootstrap] [INFO] [preflight] runtime entry file name=Vortice.DXGI.dll size=91136
+L00046: [2026-08-04 09:27:47.118] [bootstrap] [INFO] [preflight] runtime entry file name=Vortice.Mathematics.dll size=125440
+L00047: [2026-08-04 09:27:47.118] [bootstrap] [INFO] [preflight] runtime entry file name=WebView2Loader.dll size=161864
+L00048: [2026-08-04 09:27:47.118] [bootstrap] [INFO] [preflight] runtime inventory complete count=33
+L00049: [2026-08-04 09:27:47.408] [bootstrap] [INFO] [manifest] verification OK files=33 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\CrazyFlashNight\runtime\cf7-runtime-manifest.tsv
+L00050: [2026-08-04 09:27:47.408] [bootstrap] [INFO] [preflight] runtime payload check OK
+L00051: [2026-08-04 09:27:47.408] [bootstrap] [INFO] [preflight] Flash Player file ok size=16408296 mtime=2026-08-04 02:18:44 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\CrazyFlashNight\Adobe Flash Player 20.exe
+L00052: [2026-08-04 09:27:47.408] [bootstrap] [INFO] [preflight] Game SWF file ok size=472599 mtime=2026-08-04 02:18:44 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\CrazyFlashNight\CRAZYFLASHER7MercenaryEmpire.swf
+L00053: [2026-08-04 09:27:47.408] [bootstrap] [INFO] [preflight] bootstrap HTML file ok size=8442 mtime=2026-08-04 02:20:17 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\CrazyFlashNight\launcher\web\bootstrap.html
+L00054: [2026-08-04 09:27:47.408] [bootstrap] [INFO] [preflight] crossdomain policy file ok size=82 mtime=2026-08-04 02:18:46 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\CrazyFlashNight\crossdomain.xml
+L00055: [2026-08-04 09:27:47.408] [bootstrap] [INFO] [preflight] config.toml file ok size=7067 mtime=2026-08-04 02:18:46 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\CrazyFlashNight\config.toml
+... (省略中间 1368 条同类状态锚点) ...
+L01937: [2026-08-06 22:43:59.261] [bootstrap] [INFO] ==== bootstrap exit OK ====
+L01972: [2026-08-06 23:28:52.271] [bootstrap] [INFO] ==== bootstrap start ====
+L01973: [2026-08-06 23:28:52.272] [bootstrap] [INFO] exeDir = E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources
+L01974: [2026-08-06 23:28:52.272] [bootstrap] [INFO] cmdLine = (empty)
+L01975: [2026-08-06 23:28:52.272] [bootstrap] [INFO] bootstrap pid=21700
+L01976: [2026-08-06 23:28:52.272] [bootstrap] [INFO] [preflight] Core apphost file ok size=261120 mtime=2026-08-04 02:20:24 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\runtime\CRAZYFLASHER7MercenaryEmpire.Core.exe
+L01977: [2026-08-06 23:28:52.272] [bootstrap] [INFO] [preflight] Core assembly file ok size=3150336 mtime=2026-08-04 02:20:24 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\runtime\CRAZYFLASHER7MercenaryEmpire.Core.dll
+L01978: [2026-08-06 23:28:52.272] [bootstrap] [INFO] [preflight] Core deps file ok size=15866 mtime=2026-08-04 02:20:24 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\runtime\CRAZYFLASHER7MercenaryEmpire.Core.deps.json
+L01979: [2026-08-06 23:28:52.272] [bootstrap] [INFO] [preflight] Core runtimeconfig file ok size=554 mtime=2026-08-04 02:20:24 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\runtime\CRAZYFLASHER7MercenaryEmpire.Core.runtimeconfig.json
+L01980: [2026-08-06 23:28:52.272] [bootstrap] [INFO] [preflight] Runtime manifest file ok size=4088 mtime=2026-08-04 02:20:24 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\runtime\cf7-runtime-manifest.tsv
+L01981: [2026-08-06 23:28:52.272] [bootstrap] [INFO] [preflight] WebView2 loader file ok size=161864 mtime=2026-08-04 02:20:24 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\runtime\WebView2Loader.dll
+L01982: [2026-08-06 23:28:52.272] [bootstrap] [INFO] [preflight] WebView2 managed file ok size=649800 mtime=2026-08-04 02:20:24 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\runtime\Microsoft.Web.WebView2.Core.dll
+L01983: [2026-08-06 23:28:52.272] [bootstrap] [INFO] [preflight] ClearScript V8 native file ok size=22564752 mtime=2026-08-04 02:20:24 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\runtime\ClearScriptV8.win-x64.dll
+L01984: [2026-08-06 23:28:52.272] [bootstrap] [INFO] [preflight] miniaudio sidecar file ok size=778240 mtime=2026-08-04 02:20:24 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\runtime\miniaudio.dll
+L01985: [2026-08-06 23:28:52.272] [bootstrap] [INFO] [preflight] sol_parser sidecar file ok size=225280 mtime=2026-08-04 02:20:24 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\runtime\sol_parser.dll
+L01986: [2026-08-06 23:28:52.273] [bootstrap] [INFO] [preflight] runtime entry file name=cf7-runtime-manifest.tsv size=4088
+L01987: [2026-08-06 23:28:52.273] [bootstrap] [INFO] [preflight] runtime entry file name=ClearScript.Core.dll size=479680
+L01988: [2026-08-06 23:28:52.273] [bootstrap] [INFO] [preflight] runtime entry file name=ClearScript.V8.dll size=332720
+L01989: [2026-08-06 23:28:52.273] [bootstrap] [INFO] [preflight] runtime entry file name=ClearScript.V8.ICUData.dll size=10742920
+L01990: [2026-08-06 23:28:52.273] [bootstrap] [INFO] [preflight] runtime entry file name=ClearScriptV8.win-x64.dll size=22564752
+L01991: [2026-08-06 23:28:52.273] [bootstrap] [INFO] [preflight] runtime entry file name=CRAZYFLASHER7MercenaryEmpire.Core.deps.json size=15866
+L01992: [2026-08-06 23:28:52.273] [bootstrap] [INFO] [preflight] runtime entry file name=CRAZYFLASHER7MercenaryEmpire.Core.dll size=3150336
+L01993: [2026-08-06 23:28:52.273] [bootstrap] [INFO] [preflight] runtime entry file name=CRAZYFLASHER7MercenaryEmpire.Core.exe size=261120
+L01994: [2026-08-06 23:28:52.273] [bootstrap] [INFO] [preflight] runtime entry file name=CRAZYFLASHER7MercenaryEmpire.Core.runtimeconfig.json size=554
+L01995: [2026-08-06 23:28:52.273] [bootstrap] [INFO] [preflight] runtime entry file name=ExCSS.dll size=347136
+L01996: [2026-08-06 23:28:52.273] [bootstrap] [INFO] [preflight] runtime entry file name=HarfBuzzSharp.dll size=122400
+L01997: [2026-08-06 23:28:52.273] [bootstrap] [INFO] [preflight] runtime entry file name=libHarfBuzzSharp.dll size=1816088
+L01998: [2026-08-06 23:28:52.273] [bootstrap] [INFO] [preflight] runtime entry file name=libSkiaSharp.dll size=11628896
+L01999: [2026-08-06 23:28:52.273] [bootstrap] [INFO] [preflight] runtime entry file name=Microsoft.Web.WebView2.Core.dll size=649800
+L02000: [2026-08-06 23:28:52.273] [bootstrap] [INFO] [preflight] runtime entry file name=Microsoft.Web.WebView2.WinForms.dll size=39496
+
+## [2] 尾部非指针原文 (L33394..L33743)
+L33394: [2026-12-04 10:34:27.881] [bootstrap] [INFO] [preflight] runtime payload check OK
+L33395: [2026-12-04 10:34:27.881] [bootstrap] [INFO] [preflight] Flash Player file ok size=16408296 mtime=2025-11-22 12:23:28 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\Adobe Flash Player 20.exe
+L33396: [2026-12-04 10:34:27.881] [bootstrap] [INFO] [preflight] Game SWF file ok size=207768 mtime=2026-11-22 08:10:05 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\CRAZYFLASHER7MercenaryEmpire.swf
+L33397: [2026-12-04 10:34:27.881] [bootstrap] [INFO] [preflight] bootstrap HTML file ok size=20576 mtime=2026-11-26 00:07:58 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\launcher\web\bootstrap.html
+L33398: [2026-12-04 10:34:27.881] [bootstrap] [INFO] [preflight] crossdomain policy file ok size=82 mtime=2026-08-30 23:01:51 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\crossdomain.xml
+L33399: [2026-12-04 10:34:27.881] [bootstrap] [INFO] [preflight] config.toml file ok size=7345 mtime=2026-11-22 08:09:58 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\config.toml
+L33400: [2026-12-04 10:34:27.881] [bootstrap] [INFO] [preflight] hotkey guard file ok size=7168 mtime=2026-03-27 23:31:04 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\hotkey_guard.exe
+L33401: [2026-12-04 10:34:27.881] [bootstrap] [INFO] [preflight] critical file check OK
+L33402: [2026-12-04 10:34:27.881] [bootstrap] [INFO] [dump] Core crash dump capture enabled: E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\logs\dumps\Core-%p-%t.dmp
+L33403: [2026-12-04 10:34:27.881] [bootstrap] [INFO] launching Core: E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\runtime\CRAZYFLASHER7MercenaryEmpire.Core.exe
+L33404: [2026-12-04 10:34:27.881] [bootstrap] [INFO]   args: --project-root "E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources"
+L33405: [2026-12-04 10:34:27.881] [bootstrap] [INFO]   cwd : E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources
+L33406: [2026-12-04 10:34:27.949] [bootstrap] [INFO] Core launch issued OK
+L33407: [2026-12-04 10:34:28.444] [core-startup] [INFO] core.main_enter projectRoot=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources
+L33408: [2026-12-04 10:34:28.567] [core-startup] [INFO] runtime_bundle_self_check_start mode=formal_runtime
+L33409: [2026-12-04 10:34:28.715] [bootstrap] [INFO] ==== bootstrap start ====
+L33410: [2026-12-04 10:34:28.715] [bootstrap] [INFO] exeDir = E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources
+L33411: [2026-12-04 10:34:28.715] [bootstrap] [INFO] cmdLine = --verify-only
+L33412: [2026-12-04 10:34:28.715] [bootstrap] [INFO] bootstrap pid=2500
+L33413: [2026-12-04 10:34:28.715] [bootstrap] [INFO] [preflight] Core apphost file ok size=261120 mtime=2026-09-27 22:56:07 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\runtime\CRAZYFLASHER7MercenaryEmpire.Core.exe
+L33414: [2026-12-04 10:34:28.715] [bootstrap] [INFO] [preflight] Core assembly file ok size=7764480 mtime=2026-12-04 10:04:34 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\runtime\CRAZYFLASHER7MercenaryEmpire.Core.dll
+L33415: [2026-12-04 10:34:28.715] [bootstrap] [INFO] [preflight] Core deps file ok size=15866 mtime=2026-08-30 23:03:44 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\runtime\CRAZYFLASHER7MercenaryEmpire.Core.deps.json
+L33416: [2026-12-04 10:34:28.715] [bootstrap] [INFO] [preflight] Core runtimeconfig file ok size=554 mtime=2026-08-30 23:03:44 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\runtime\CRAZYFLASHER7MercenaryEmpire.Core.runtimeconfig.json
+L33417: [2026-12-04 10:34:28.715] [bootstrap] [INFO] [preflight] Runtime manifest file ok size=5167 mtime=2026-12-04 10:04:34 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\runtime\cf7-runtime-manifest.tsv
+L33418: [2026-12-04 10:34:28.715] [bootstrap] [INFO] [preflight] WebView2 loader file ok size=161864 mtime=2026-08-30 23:03:44 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\runtime\WebView2Loader.dll
+L33419: [2026-12-04 10:34:28.715] [bootstrap] [INFO] [preflight] WebView2 managed file ok size=649800 mtime=2026-08-30 23:03:44 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\runtime\Microsoft.Web.WebView2.Core.dll
+L33420: [2026-12-04 10:34:28.715] [bootstrap] [INFO] [preflight] ClearScript V8 native file ok size=22564752 mtime=2026-08-30 23:03:44 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\runtime\ClearScriptV8.win-x64.dll
+L33421: [2026-12-04 10:34:28.715] [bootstrap] [INFO] [preflight] miniaudio sidecar file ok size=1122816 mtime=2026-08-30 23:03:44 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\runtime\miniaudio.dll
+L33422: [2026-12-04 10:34:28.715] [bootstrap] [INFO] [preflight] sol_parser sidecar file ok size=225280 mtime=2026-08-30 23:03:44 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\runtime\sol_parser.dll
+L33423: [2026-12-04 10:34:28.715] [bootstrap] [INFO] [preflight] runtime entry file name=cf7-runtime-manifest.tsv size=5167
+L33424: [2026-12-04 10:34:28.715] [bootstrap] [INFO] [preflight] runtime entry file name=ClearScript.Core.dll size=479680
+L33425: [2026-12-04 10:34:28.715] [bootstrap] [INFO] [preflight] runtime entry file name=ClearScript.V8.dll size=332720
+L33426: [2026-12-04 10:34:28.715] [bootstrap] [INFO] [preflight] runtime entry file name=ClearScript.V8.ICUData.dll size=10742920
+L33427: [2026-12-04 10:34:28.715] [bootstrap] [INFO] [preflight] runtime entry file name=ClearScriptV8.win-x64.dll size=22564752
+L33428: [2026-12-04 10:34:28.715] [bootstrap] [INFO] [preflight] runtime entry file name=CRAZYFLASHER7MercenaryEmpire.Core.deps.json size=15866
+L33429: [2026-12-04 10:34:28.715] [bootstrap] [INFO] [preflight] runtime entry file name=CRAZYFLASHER7MercenaryEmpire.Core.dll size=7764480
+L33430: [2026-12-04 10:34:28.715] [bootstrap] [INFO] [preflight] runtime entry file name=CRAZYFLASHER7MercenaryEmpire.Core.exe size=261120
+L33431: [2026-12-04 10:34:28.715] [bootstrap] [INFO] [preflight] runtime entry file name=CRAZYFLASHER7MercenaryEmpire.Core.runtimeconfig.json size=554
+L33432: [2026-12-04 10:34:28.715] [bootstrap] [INFO] [preflight] runtime entry file name=ExCSS.dll size=347136
+L33433: [2026-12-04 10:34:28.715] [bootstrap] [INFO] [preflight] runtime entry file name=FlashCompositorNative.dll size=805888
+L33434: [2026-12-04 10:34:28.715] [bootstrap] [INFO] [preflight] runtime entry file name=FlashInputBridge.dll size=136192
+L33435: [2026-12-04 10:34:28.715] [bootstrap] [INFO] [preflight] runtime entry file name=FlashInputBroker.exe size=178176
+L33436: [2026-12-04 10:34:28.715] [bootstrap] [INFO] [preflight] runtime entry file name=HarfBuzzSharp.dll size=122400
+L33437: [2026-12-04 10:34:28.715] [bootstrap] [INFO] [preflight] runtime entry file name=libHarfBuzzSharp.dll size=1816088
+L33438: [2026-12-04 10:34:28.715] [bootstrap] [INFO] [preflight] runtime entry file name=libSkiaSharp.dll size=11628896
+L33439: [2026-12-04 10:34:28.715] [bootstrap] [INFO] [preflight] runtime entry file name=Microsoft.Web.WebView2.Core.dll size=649800
+L33440: [2026-12-04 10:34:28.715] [bootstrap] [INFO] [preflight] runtime entry file name=Microsoft.Web.WebView2.WinForms.dll size=39496
+L33441: [2026-12-04 10:34:28.715] [bootstrap] [INFO] [preflight] runtime entry file name=Microsoft.Web.WebView2.Wpf.dll size=83016
+L33442: [2026-12-04 10:34:28.715] [bootstrap] [INFO] [preflight] runtime entry file name=miniaudio.dll size=1122816
+L33443: [2026-12-04 10:34:28.715] [bootstrap] [INFO] [preflight] runtime entry file name=Newtonsoft.Json.dll size=712464
+L33444: [2026-12-04 10:34:28.715] [bootstrap] [INFO] [preflight] runtime entry file name=SharpGen.Runtime.COM.dll size=168960
+L33445: [2026-12-04 10:34:28.715] [bootstrap] [INFO] [preflight] runtime entry file name=SharpGen.Runtime.dll size=79872
+L33446: [2026-12-04 10:34:28.715] [bootstrap] [INFO] [preflight] runtime entry file name=ShimSkiaSharp.dll size=218624
+L33447: [2026-12-04 10:34:28.715] [bootstrap] [INFO] [preflight] runtime entry file name=SkiaSharp.dll size=489824
+L33448: [2026-12-04 10:34:28.715] [bootstrap] [INFO] [preflight] runtime entry file name=sol_parser.dll size=225280
+L33449: [2026-12-04 10:34:28.715] [bootstrap] [INFO] [preflight] runtime entry file name=Svg.Animation.dll size=124416
+L33450: [2026-12-04 10:34:28.715] [bootstrap] [INFO] [preflight] runtime entry file name=Svg.Custom.dll size=1020416
+L33451: [2026-12-04 10:34:28.715] [bootstrap] [INFO] [preflight] runtime entry file name=Svg.Model.dll size=160768
+L33452: [2026-12-04 10:34:28.715] [bootstrap] [INFO] [preflight] runtime entry file name=Svg.SceneGraph.dll size=1186816
+L33453: [2026-12-04 10:34:28.715] [bootstrap] [INFO] [preflight] runtime entry file name=Svg.Skia.dll size=292864
+L33454: [2026-12-04 10:34:28.715] [bootstrap] [INFO] [preflight] runtime entry file name=THIRD-PARTY-NOTICES.txt size=152954
+L33455: [2026-12-04 10:34:28.715] [bootstrap] [INFO] [preflight] runtime entry file name=Vortice.DirectX.dll size=274944
+L33456: [2026-12-04 10:34:28.715] [bootstrap] [INFO] [preflight] runtime entry file name=Vortice.DXGI.dll size=91136
+L33457: [2026-12-04 10:34:28.715] [bootstrap] [INFO] [preflight] runtime entry file name=Vortice.Mathematics.dll size=125440
+L33458: [2026-12-04 10:34:28.715] [bootstrap] [INFO] [preflight] runtime entry dir name=webview2
+L33459: [2026-12-04 10:34:28.715] [bootstrap] [INFO] [preflight] runtime entry file name=WebView2Loader.dll size=161864
+L33460: [2026-12-04 10:34:28.715] [bootstrap] [INFO] [preflight] runtime inventory complete count=37
+L33461: [2026-12-04 10:34:31.081] [bootstrap] [INFO] [manifest] verification OK files=43 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\runtime\cf7-runtime-manifest.tsv
+L33462: [2026-12-04 10:34:31.081] [bootstrap] [INFO] [preflight] runtime payload check OK
+L33463: [2026-12-04 10:34:31.081] [bootstrap] [INFO] [preflight] Flash Player file ok size=16408296 mtime=2025-11-22 12:23:28 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\Adobe Flash Player 20.exe
+L33464: [2026-12-04 10:34:31.081] [bootstrap] [INFO] [preflight] Game SWF file ok size=207768 mtime=2026-11-22 08:10:05 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\CRAZYFLASHER7MercenaryEmpire.swf
+L33465: [2026-12-04 10:34:31.081] [bootstrap] [INFO] [preflight] bootstrap HTML file ok size=20576 mtime=2026-11-26 00:07:58 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\launcher\web\bootstrap.html
+L33466: [2026-12-04 10:34:31.081] [bootstrap] [INFO] [preflight] crossdomain policy file ok size=82 mtime=2026-08-30 23:01:51 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\crossdomain.xml
+L33467: [2026-12-04 10:34:31.081] [bootstrap] [INFO] [preflight] config.toml file ok size=7345 mtime=2026-11-22 08:09:58 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\config.toml
+L33468: [2026-12-04 10:34:31.081] [bootstrap] [INFO] [preflight] hotkey guard file ok size=7168 mtime=2026-03-27 23:31:04 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\hotkey_guard.exe
+L33469: [2026-12-04 10:34:31.081] [bootstrap] [INFO] [preflight] critical file check OK
+L33470: [2026-12-04 10:34:31.081] [bootstrap] [INFO] verify-only succeeded
+L33471: [2026-12-04 10:34:31.851] [core-startup] [INFO] core.environment pid=1604 exe=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\runtime\CRAZYFLASHER7MercenaryEmpire.Core.exe baseDir=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\runtime\ cwd=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources clr=.NET 10.0.8 os=Microsoft Windows 10.0.19045 process64=True os64=True busOnly=False forceWebViewFail=False args=0
+L33472: [2026-12-04 10:34:32.021] [core-startup] [INFO] flash.storage_environment {"processTemp":"C:\\Users\\<USER_REDACTED>\\AppData\\Local\\Temp","processTmp":"C:\\Users\\<USER_REDACTED>\\AppData\\Local\\Temp","effectiveHostTemp":"C:\\Users\\<USER_REDACTED>\\AppData\\Local\\Temp\\","roamingAppData":"C:\\Users\\<USER_REDACTED>\\AppData\\Roaming","sharedObjectsRoot":"C:\\Users\\<USER_REDACTED>\\AppData\\Roaming\\Macromedia\\Flash Player\\#SharedObjects","plannedFlashTemp":"C:\\Users\\<USER_REDACTED>\\AppData\\Roaming\\CF7FlashNight\\flash-temp","storagePathRoot":"C:\\","networkPath":false,"storageAvailableBytes":125272350720,"localStorageQuota":{"ok":true,"limitKb":-2.0,"unlimited":true,"limitBytes":null,"usedBytes":1685777,"usedFiles":114,"source":"local_settings","status":"ok","needsAttention":false,"settingsPath":"C:\\Users\\<USER_REDACTED>\\AppData\\Roaming\\Macromedia\\Flash Player\\macromedia.com\\support\\flashplayer\\sys\\#local\\settings.sol","sharedObjectsRoot":"C:\\Users\\<USER_REDACTED>\\AppData\\Roaming\\Macromedia\\Flash Player\\#SharedObjects"},"preparedFlashTemp":null}
+L33473: [2026-12-04 10:34:32.052] [core-startup] [INFO] file_probe:Core.dll ok size=7764480 mtime=2026-12-04 10:04:34 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\runtime\CRAZYFLASHER7MercenaryEmpire.Core.dll
+L33474: [2026-12-04 10:34:32.056] [core-startup] [INFO] file_probe:Core.deps ok size=15866 mtime=2026-08-30 23:03:44 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\runtime\CRAZYFLASHER7MercenaryEmpire.Core.deps.json
+L33475: [2026-12-04 10:34:32.060] [core-startup] [INFO] file_probe:Core.runtimeconfig ok size=554 mtime=2026-08-30 23:03:44 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\runtime\CRAZYFLASHER7MercenaryEmpire.Core.runtimeconfig.json
+L33476: [2026-12-04 10:34:32.063] [core-startup] [INFO] file_probe:WebView2Loader ok size=161864 mtime=2026-08-30 23:03:44 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\runtime\WebView2Loader.dll
+L33477: [2026-12-04 10:34:32.067] [core-startup] [INFO] file_probe:WebView2.Core ok size=649800 mtime=2026-08-30 23:03:44 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\runtime\Microsoft.Web.WebView2.Core.dll
+L33478: [2026-12-04 10:34:32.070] [core-startup] [INFO] file_probe:ClearScriptV8.native ok size=22564752 mtime=2026-08-30 23:03:44 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\runtime\ClearScriptV8.win-x64.dll
+L33479: [2026-12-04 10:34:32.074] [core-startup] [INFO] file_probe:miniaudio ok size=1122816 mtime=2026-08-30 23:03:44 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\runtime\miniaudio.dll
+L33480: [2026-12-04 10:34:32.077] [core-startup] [INFO] file_probe:sol_parser ok size=225280 mtime=2026-08-30 23:03:44 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\runtime\sol_parser.dll
+L33481: [2026-12-04 10:34:32.081] [core-startup] [INFO] core.run_start busOnly=False controlPlane=agent_runtime
+L33482: [2026-12-04 10:34:32.240] [core-startup] [INFO] launcher_log.early_ready path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\logs\launcher.log
+L33483: [2026-12-04 10:34:32.311] [core-startup] [INFO] font_catalog.configure ready
+L33484: [2026-12-04 10:34:32.953] [bootstrap] [INFO] Core still running after 5000 ms; bootstrap handoff considered alive
+L33485: [2026-12-04 10:34:32.953] [bootstrap] [INFO] ==== bootstrap exit OK ====
+L33486: [2026-12-04 10:34:34.640] [core-startup] [INFO] webview2.precheck_ok version=154.0.4258.53
+L33487: [2026-12-04 10:34:34.644] [core-startup] [INFO] config.load_start
+L33488: [2026-12-04 10:34:34.666] [core-startup] [INFO] config.load_ok preparationNavigationV1=True webView2DisableGpu=False webView2DeveloperMode=False gpuPreference=off
+L33489: [2026-12-04 10:34:34.670] [core-startup] [INFO] dir_probe:projectRoot ok path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources
+L33490: [2026-12-04 10:34:34.674] [core-startup] [INFO] file_probe:config.toml ok size=7345 mtime=2026-11-22 08:09:58 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\config.toml
+L33491: [2026-12-04 10:34:34.678] [core-startup] [INFO] file_probe:crossdomain.xml ok size=82 mtime=2026-08-30 23:01:51 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\crossdomain.xml
+L33492: [2026-12-04 10:34:34.681] [core-startup] [INFO] dir_probe:launcher.web ok path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\launcher\web
+L33493: [2026-12-04 10:34:34.685] [core-startup] [INFO] file_probe:bootstrap.html ok size=20576 mtime=2026-11-26 00:07:58 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\launcher\web\bootstrap.html
+L33494: [2026-12-04 10:34:34.689] [core-startup] [INFO] file_probe:overlay.html ok size=4307 mtime=2026-11-25 00:32:16 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\launcher\web\overlay.html
+L33495: [2026-12-04 10:34:34.693] [core-startup] [INFO] file_probe:map_definition ok size=237550 mtime=2026-11-14 08:13:14 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\data\map\map_definition.json
+L33496: [2026-12-04 10:34:34.696] [core-startup] [INFO] file_probe:save_schema ok size=31527 mtime=2026-08-30 23:03:14 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\launcher\data\save_schema.json
+L33497: [2026-12-04 10:34:34.701] [core-startup] [INFO] file_probe:FlashPlayer ok size=16408296 mtime=2025-11-22 12:23:28 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\Adobe Flash Player 20.exe
+L33498: [2026-12-04 10:34:34.704] [core-startup] [INFO] file_probe:GameSWF ok size=207768 mtime=2026-11-22 08:10:05 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\CRAZYFLASHER7MercenaryEmpire.swf
+L33499: [2026-12-04 10:34:34.708] [core-startup] [INFO] guardian.form_construct_start bootstrapWebDir=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\launcher\web
+L33500: [2026-12-04 10:34:35.290] [core-startup] [INFO] guardian.form_construct_ok
+L33501: [2026-12-04 10:34:35.293] [core-startup] [INFO] launcher_log.ready path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\logs\launcher.log
+L33502: [2026-12-04 10:34:35.341] [core-startup] [INFO] steam.check_start
+L33503: [2026-12-04 10:34:35.348] [core-startup] [INFO] steam.check_ok
+L33504: [2026-12-04 10:34:35.353] [core-startup] [INFO] flash_trust.start
+L33505: [2026-12-04 10:34:35.369] [core-startup] [INFO] flash_trust.ok
+L33506: [2026-12-04 10:34:35.457] [core-startup] [INFO] audio.init_start
+L33507: [2026-12-04 10:34:35.463] [core-startup] [INFO] audio.init_scheduled
+L33508: [2026-12-04 10:34:35.701] [core-startup] [INFO] task.audio_v2_routes_registered
+L33509: [2026-12-04 10:34:35.723] [core-startup] [INFO] socket.start_ok port=1924
+L33510: [2026-12-04 10:34:35.728] [core-startup] [INFO] http.legacy_privileged_disabled controlPlane=agent_runtime
+L33511: [2026-12-04 10:34:35.907] [core-startup] [INFO] http.start_ok port=1192
+L33512: [2026-12-04 10:34:36.757] [core-startup] [INFO] webview2.runtime_check_ok version=154.0.4258.53
+L33513: [2026-12-04 10:34:36.905] [core-startup] [INFO] web_overlay.construct_start
+L33514: [2026-12-04 10:34:37.296] [core-startup] [INFO] web_overlay.construct_ok
+L33515: [2026-12-04 10:34:40.018] [core-startup] [INFO] task.registry_register_all_ok
+L33516: [2026-12-04 10:34:40.044] [core-startup] [INFO] ports.write_ok {"httpPort":1192,"socketPort":1924,"pid":1604,"legacyHttpAuthFile":null}
+L33517: [2026-12-04 10:34:40.048] [core-startup] [INFO] bus.ready http=1192 socket=1924
+L33518: [2026-12-04 10:34:40.586] [core-startup] [INFO] agent_runtime.started controlPlane=agent_runtime
+L33519: [2026-12-04 10:34:40.592] [core-startup] [INFO] bootstrap.ready
+L33520: [2026-12-04 10:34:40.611] [core-startup] [INFO] bootstrap.webview2.init_start webDir=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\launcher\web
+L33521: [2026-12-04 10:34:40.625] [core-startup] [INFO] bootstrap.webview2.user_data_writable path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\launcher\webview2_userdata
+L33522: [2026-12-04 10:34:40.631] [core-startup] [INFO] bootstrap.webview2.create_environment_start userDataDir=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\launcher\webview2_userdata
+L33523: [2026-12-04 10:34:40.646] [core-startup] [INFO] bootstrap.webview2.create_environment_ok
+L33524: [2026-12-04 10:34:40.651] [core-startup] [INFO] bootstrap.webview2.ensure_core_start
+L33525: [2026-12-04 10:34:44.445] [core-startup] [INFO] bootstrap.webview2.ensure_core_ok
+L33526: [2026-12-04 10:34:44.451] [core-startup] [INFO] bootstrap.webview2.navigate_start https://bootstrap.local/bootstrap.html
+L33527: [2026-12-04 10:34:44.457] [core-startup] [INFO] bootstrap.webview2.init_ok
+L33528: [2026-12-04 10:34:48.364] [core-startup] [INFO] launch.state Spawning silent=True
+L33529: [2026-12-04 10:34:48.559] [core-startup] [INFO] launch.state WaitingConnect silent=True
+L33530: [2026-12-04 10:34:48.585] [core-startup] [INFO] bootstrap.webview2.navigation_completed success=True status=Unknown
+L33531: [2026-12-04 10:34:54.170] [core-startup] [INFO] launch.state WaitingHandshake silent=True
+L33532: [2026-12-04 10:34:54.190] [core-startup] [INFO] launch.state PrewarmHandshakeHeld silent=True
+L33533: [2026-12-04 10:34:55.475] [core-startup] [INFO] launch.state Embedding silent=False
+L33534: [2026-12-04 10:34:57.849] [core-startup] [INFO] launch.state WaitingGameReady silent=False
+L33535: [2026-12-04 10:34:57.915] [core-startup] [INFO] launch.state Ready silent=False
+L33536: [2026-12-04 11:39:48.285] [core-startup] [INFO] application.run_returned
+L33537: [2026-12-04 11:39:48.313] [core-startup] [INFO] guardian.shutdown_start
+L33538: [2026-12-04 11:39:48.459] [core-startup] [INFO] guardian.shutdown_complete
+L33539: [2026-12-04 11:39:48.471] [core-startup] [INFO] core.run_finally_complete
+L33540: [2026-12-04 11:39:48.477] [core-startup] [INFO] core.main_exit
+L33541: [2026-12-04 23:24:25.186] [bootstrap] [INFO] ==== bootstrap start ====
+L33542: [2026-12-04 23:24:25.187] [bootstrap] [INFO] exeDir = E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources
+L33543: [2026-12-04 23:24:25.187] [bootstrap] [INFO] cmdLine = (empty)
+L33544: [2026-12-04 23:24:25.187] [bootstrap] [INFO] bootstrap pid=20124
+L33545: [2026-12-04 23:24:25.195] [bootstrap] [INFO] scanning runtime: C:\Program Files\dotnet\shared\Microsoft.WindowsDesktop.App\10.*
+L33546: [2026-12-04 23:24:25.195] [bootstrap] [INFO] runtime detected: 10.0.8 @ C:\Program Files\dotnet (system default)
+L33547: [2026-12-04 23:24:25.195] [bootstrap] [INFO] runtime already present (version=10.0.8 @ C:\Program Files\dotnet)
+L33548: [2026-12-04 23:24:25.195] [bootstrap] [INFO] [preflight] Core apphost file ok size=261120 mtime=2026-09-27 22:56:07 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\runtime\CRAZYFLASHER7MercenaryEmpire.Core.exe
+L33549: [2026-12-04 23:24:25.195] [bootstrap] [INFO] [preflight] Core assembly file ok size=7779840 mtime=2026-12-04 22:52:59 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\runtime\CRAZYFLASHER7MercenaryEmpire.Core.dll
+L33550: [2026-12-04 23:24:25.196] [bootstrap] [INFO] [preflight] Core deps file ok size=15866 mtime=2026-08-30 23:03:44 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\runtime\CRAZYFLASHER7MercenaryEmpire.Core.deps.json
+L33551: [2026-12-04 23:24:25.196] [bootstrap] [INFO] [preflight] Core runtimeconfig file ok size=554 mtime=2026-08-30 23:03:44 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\runtime\CRAZYFLASHER7MercenaryEmpire.Core.runtimeconfig.json
+L33552: [2026-12-04 23:24:25.196] [bootstrap] [INFO] [preflight] Runtime manifest file ok size=5167 mtime=2026-12-04 22:52:59 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\runtime\cf7-runtime-manifest.tsv
+L33553: [2026-12-04 23:24:25.196] [bootstrap] [INFO] [preflight] WebView2 loader file ok size=161864 mtime=2026-08-30 23:03:44 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\runtime\WebView2Loader.dll
+L33554: [2026-12-04 23:24:25.196] [bootstrap] [INFO] [preflight] WebView2 managed file ok size=649800 mtime=2026-08-30 23:03:44 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\runtime\Microsoft.Web.WebView2.Core.dll
+L33555: [2026-12-04 23:24:25.196] [bootstrap] [INFO] [preflight] ClearScript V8 native file ok size=22564752 mtime=2026-08-30 23:03:44 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\runtime\ClearScriptV8.win-x64.dll
+L33556: [2026-12-04 23:24:25.196] [bootstrap] [INFO] [preflight] miniaudio sidecar file ok size=1122816 mtime=2026-08-30 23:03:44 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\runtime\miniaudio.dll
+L33557: [2026-12-04 23:24:25.196] [bootstrap] [INFO] [preflight] sol_parser sidecar file ok size=225280 mtime=2026-08-30 23:03:44 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\runtime\sol_parser.dll
+L33558: [2026-12-04 23:24:25.196] [bootstrap] [INFO] [preflight] runtime entry file name=cf7-runtime-manifest.tsv size=5167
+L33559: [2026-12-04 23:24:25.196] [bootstrap] [INFO] [preflight] runtime entry file name=ClearScript.Core.dll size=479680
+L33560: [2026-12-04 23:24:25.196] [bootstrap] [INFO] [preflight] runtime entry file name=ClearScript.V8.dll size=332720
+L33561: [2026-12-04 23:24:25.196] [bootstrap] [INFO] [preflight] runtime entry file name=ClearScript.V8.ICUData.dll size=10742920
+L33562: [2026-12-04 23:24:25.196] [bootstrap] [INFO] [preflight] runtime entry file name=ClearScriptV8.win-x64.dll size=22564752
+L33563: [2026-12-04 23:24:25.196] [bootstrap] [INFO] [preflight] runtime entry file name=CRAZYFLASHER7MercenaryEmpire.Core.deps.json size=15866
+L33564: [2026-12-04 23:24:25.196] [bootstrap] [INFO] [preflight] runtime entry file name=CRAZYFLASHER7MercenaryEmpire.Core.dll size=7779840
+L33565: [2026-12-04 23:24:25.196] [bootstrap] [INFO] [preflight] runtime entry file name=CRAZYFLASHER7MercenaryEmpire.Core.exe size=261120
+L33566: [2026-12-04 23:24:25.196] [bootstrap] [INFO] [preflight] runtime entry file name=CRAZYFLASHER7MercenaryEmpire.Core.runtimeconfig.json size=554
+L33567: [2026-12-04 23:24:25.196] [bootstrap] [INFO] [preflight] runtime entry file name=ExCSS.dll size=347136
+L33568: [2026-12-04 23:24:25.196] [bootstrap] [INFO] [preflight] runtime entry file name=FlashCompositorNative.dll size=805888
+L33569: [2026-12-04 23:24:25.196] [bootstrap] [INFO] [preflight] runtime entry file name=FlashInputBridge.dll size=136192
+L33570: [2026-12-04 23:24:25.196] [bootstrap] [INFO] [preflight] runtime entry file name=FlashInputBroker.exe size=178176
+L33571: [2026-12-04 23:24:25.196] [bootstrap] [INFO] [preflight] runtime entry file name=HarfBuzzSharp.dll size=122400
+L33572: [2026-12-04 23:24:25.196] [bootstrap] [INFO] [preflight] runtime entry file name=libHarfBuzzSharp.dll size=1816088
+L33573: [2026-12-04 23:24:25.196] [bootstrap] [INFO] [preflight] runtime entry file name=libSkiaSharp.dll size=11628896
+L33574: [2026-12-04 23:24:25.196] [bootstrap] [INFO] [preflight] runtime entry file name=Microsoft.Web.WebView2.Core.dll size=649800
+L33575: [2026-12-04 23:24:25.196] [bootstrap] [INFO] [preflight] runtime entry file name=Microsoft.Web.WebView2.WinForms.dll size=39496
+L33576: [2026-12-04 23:24:25.196] [bootstrap] [INFO] [preflight] runtime entry file name=Microsoft.Web.WebView2.Wpf.dll size=83016
+L33577: [2026-12-04 23:24:25.196] [bootstrap] [INFO] [preflight] runtime entry file name=miniaudio.dll size=1122816
+L33578: [2026-12-04 23:24:25.196] [bootstrap] [INFO] [preflight] runtime entry file name=Newtonsoft.Json.dll size=712464
+L33579: [2026-12-04 23:24:25.196] [bootstrap] [INFO] [preflight] runtime entry file name=SharpGen.Runtime.COM.dll size=168960
+L33580: [2026-12-04 23:24:25.196] [bootstrap] [INFO] [preflight] runtime entry file name=SharpGen.Runtime.dll size=79872
+L33581: [2026-12-04 23:24:25.196] [bootstrap] [INFO] [preflight] runtime entry file name=ShimSkiaSharp.dll size=218624
+L33582: [2026-12-04 23:24:25.196] [bootstrap] [INFO] [preflight] runtime entry file name=SkiaSharp.dll size=489824
+L33583: [2026-12-04 23:24:25.196] [bootstrap] [INFO] [preflight] runtime entry file name=sol_parser.dll size=225280
+L33584: [2026-12-04 23:24:25.196] [bootstrap] [INFO] [preflight] runtime entry file name=Svg.Animation.dll size=124416
+L33585: [2026-12-04 23:24:25.196] [bootstrap] [INFO] [preflight] runtime entry file name=Svg.Custom.dll size=1020416
+L33586: [2026-12-04 23:24:25.196] [bootstrap] [INFO] [preflight] runtime entry file name=Svg.Model.dll size=160768
+L33587: [2026-12-04 23:24:25.196] [bootstrap] [INFO] [preflight] runtime entry file name=Svg.SceneGraph.dll size=1186816
+L33588: [2026-12-04 23:24:25.196] [bootstrap] [INFO] [preflight] runtime entry file name=Svg.Skia.dll size=292864
+L33589: [2026-12-04 23:24:25.196] [bootstrap] [INFO] [preflight] runtime entry file name=THIRD-PARTY-NOTICES.txt size=152954
+L33590: [2026-12-04 23:24:25.196] [bootstrap] [INFO] [preflight] runtime entry file name=Vortice.DirectX.dll size=274944
+L33591: [2026-12-04 23:24:25.196] [bootstrap] [INFO] [preflight] runtime entry file name=Vortice.DXGI.dll size=91136
+L33592: [2026-12-04 23:24:25.196] [bootstrap] [INFO] [preflight] runtime entry file name=Vortice.Mathematics.dll size=125440
+L33593: [2026-12-04 23:24:25.196] [bootstrap] [INFO] [preflight] runtime entry dir name=webview2
+L33594: [2026-12-04 23:24:25.196] [bootstrap] [INFO] [preflight] runtime entry file name=WebView2Loader.dll size=161864
+L33595: [2026-12-04 23:24:25.196] [bootstrap] [INFO] [preflight] runtime inventory complete count=37
+L33596: [2026-12-04 23:24:28.110] [bootstrap] [INFO] [manifest] verification OK files=43 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\runtime\cf7-runtime-manifest.tsv
+L33597: [2026-12-04 23:24:28.110] [bootstrap] [INFO] [preflight] runtime payload check OK
+L33598: [2026-12-04 23:24:28.110] [bootstrap] [INFO] [preflight] Flash Player file ok size=16408296 mtime=2025-11-22 12:23:28 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\Adobe Flash Player 20.exe
+L33599: [2026-12-04 23:24:28.110] [bootstrap] [INFO] [preflight] Game SWF file ok size=207768 mtime=2026-11-22 08:10:05 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\CRAZYFLASHER7MercenaryEmpire.swf
+L33600: [2026-12-04 23:24:28.110] [bootstrap] [INFO] [preflight] bootstrap HTML file ok size=20576 mtime=2026-11-26 00:07:58 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\launcher\web\bootstrap.html
+L33601: [2026-12-04 23:24:28.110] [bootstrap] [INFO] [preflight] crossdomain policy file ok size=82 mtime=2026-08-30 23:01:51 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\crossdomain.xml
+L33602: [2026-12-04 23:24:28.110] [bootstrap] [INFO] [preflight] config.toml file ok size=7345 mtime=2026-11-22 08:09:58 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\config.toml
+L33603: [2026-12-04 23:24:28.110] [bootstrap] [INFO] [preflight] hotkey guard file ok size=7168 mtime=2026-03-27 23:31:04 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\hotkey_guard.exe
+L33604: [2026-12-04 23:24:28.110] [bootstrap] [INFO] [preflight] critical file check OK
+L33605: [2026-12-04 23:24:28.110] [bootstrap] [INFO] [dump] Core crash dump capture enabled: E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\logs\dumps\Core-%p-%t.dmp
+L33606: [2026-12-04 23:24:28.110] [bootstrap] [INFO] launching Core: E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\runtime\CRAZYFLASHER7MercenaryEmpire.Core.exe
+L33607: [2026-12-04 23:24:28.110] [bootstrap] [INFO]   args: --project-root "E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources"
+L33608: [2026-12-04 23:24:28.110] [bootstrap] [INFO]   cwd : E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources
+L33609: [2026-12-04 23:24:28.173] [bootstrap] [INFO] Core launch issued OK
+L33610: [2026-12-04 23:24:28.687] [core-startup] [INFO] core.main_enter projectRoot=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources
+L33611: [2026-12-04 23:24:28.825] [core-startup] [INFO] runtime_bundle_self_check_start mode=formal_runtime
+L33612: [2026-12-04 23:24:28.987] [bootstrap] [INFO] ==== bootstrap start ====
+L33613: [2026-12-04 23:24:28.987] [bootstrap] [INFO] exeDir = E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources
+L33614: [2026-12-04 23:24:28.987] [bootstrap] [INFO] cmdLine = --verify-only
+L33615: [2026-12-04 23:24:28.987] [bootstrap] [INFO] bootstrap pid=19700
+L33616: [2026-12-04 23:24:28.987] [bootstrap] [INFO] [preflight] Core apphost file ok size=261120 mtime=2026-09-27 22:56:07 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\runtime\CRAZYFLASHER7MercenaryEmpire.Core.exe
+L33617: [2026-12-04 23:24:28.987] [bootstrap] [INFO] [preflight] Core assembly file ok size=7779840 mtime=2026-12-04 22:52:59 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\runtime\CRAZYFLASHER7MercenaryEmpire.Core.dll
+L33618: [2026-12-04 23:24:28.987] [bootstrap] [INFO] [preflight] Core deps file ok size=15866 mtime=2026-08-30 23:03:44 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\runtime\CRAZYFLASHER7MercenaryEmpire.Core.deps.json
+L33619: [2026-12-04 23:24:28.987] [bootstrap] [INFO] [preflight] Core runtimeconfig file ok size=554 mtime=2026-08-30 23:03:44 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\runtime\CRAZYFLASHER7MercenaryEmpire.Core.runtimeconfig.json
+L33620: [2026-12-04 23:24:28.987] [bootstrap] [INFO] [preflight] Runtime manifest file ok size=5167 mtime=2026-12-04 22:52:59 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\runtime\cf7-runtime-manifest.tsv
+L33621: [2026-12-04 23:24:28.987] [bootstrap] [INFO] [preflight] WebView2 loader file ok size=161864 mtime=2026-08-30 23:03:44 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\runtime\WebView2Loader.dll
+L33622: [2026-12-04 23:24:28.987] [bootstrap] [INFO] [preflight] WebView2 managed file ok size=649800 mtime=2026-08-30 23:03:44 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\runtime\Microsoft.Web.WebView2.Core.dll
+L33623: [2026-12-04 23:24:28.987] [bootstrap] [INFO] [preflight] ClearScript V8 native file ok size=22564752 mtime=2026-08-30 23:03:44 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\runtime\ClearScriptV8.win-x64.dll
+L33624: [2026-12-04 23:24:28.987] [bootstrap] [INFO] [preflight] miniaudio sidecar file ok size=1122816 mtime=2026-08-30 23:03:44 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\runtime\miniaudio.dll
+L33625: [2026-12-04 23:24:28.987] [bootstrap] [INFO] [preflight] sol_parser sidecar file ok size=225280 mtime=2026-08-30 23:03:44 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\runtime\sol_parser.dll
+L33626: [2026-12-04 23:24:28.987] [bootstrap] [INFO] [preflight] runtime entry file name=cf7-runtime-manifest.tsv size=5167
+L33627: [2026-12-04 23:24:28.987] [bootstrap] [INFO] [preflight] runtime entry file name=ClearScript.Core.dll size=479680
+L33628: [2026-12-04 23:24:28.987] [bootstrap] [INFO] [preflight] runtime entry file name=ClearScript.V8.dll size=332720
+L33629: [2026-12-04 23:24:28.987] [bootstrap] [INFO] [preflight] runtime entry file name=ClearScript.V8.ICUData.dll size=10742920
+L33630: [2026-12-04 23:24:28.987] [bootstrap] [INFO] [preflight] runtime entry file name=ClearScriptV8.win-x64.dll size=22564752
+L33631: [2026-12-04 23:24:28.987] [bootstrap] [INFO] [preflight] runtime entry file name=CRAZYFLASHER7MercenaryEmpire.Core.deps.json size=15866
+L33632: [2026-12-04 23:24:28.987] [bootstrap] [INFO] [preflight] runtime entry file name=CRAZYFLASHER7MercenaryEmpire.Core.dll size=7779840
+L33633: [2026-12-04 23:24:28.987] [bootstrap] [INFO] [preflight] runtime entry file name=CRAZYFLASHER7MercenaryEmpire.Core.exe size=261120
+L33634: [2026-12-04 23:24:28.987] [bootstrap] [INFO] [preflight] runtime entry file name=CRAZYFLASHER7MercenaryEmpire.Core.runtimeconfig.json size=554
+L33635: [2026-12-04 23:24:28.987] [bootstrap] [INFO] [preflight] runtime entry file name=ExCSS.dll size=347136
+L33636: [2026-12-04 23:24:28.987] [bootstrap] [INFO] [preflight] runtime entry file name=FlashCompositorNative.dll size=805888
+L33637: [2026-12-04 23:24:28.987] [bootstrap] [INFO] [preflight] runtime entry file name=FlashInputBridge.dll size=136192
+L33638: [2026-12-04 23:24:28.987] [bootstrap] [INFO] [preflight] runtime entry file name=FlashInputBroker.exe size=178176
+L33639: [2026-12-04 23:24:28.987] [bootstrap] [INFO] [preflight] runtime entry file name=HarfBuzzSharp.dll size=122400
+L33640: [2026-12-04 23:24:28.987] [bootstrap] [INFO] [preflight] runtime entry file name=libHarfBuzzSharp.dll size=1816088
+L33641: [2026-12-04 23:24:28.987] [bootstrap] [INFO] [preflight] runtime entry file name=libSkiaSharp.dll size=11628896
+L33642: [2026-12-04 23:24:28.987] [bootstrap] [INFO] [preflight] runtime entry file name=Microsoft.Web.WebView2.Core.dll size=649800
+L33643: [2026-12-04 23:24:28.987] [bootstrap] [INFO] [preflight] runtime entry file name=Microsoft.Web.WebView2.WinForms.dll size=39496
+L33644: [2026-12-04 23:24:28.987] [bootstrap] [INFO] [preflight] runtime entry file name=Microsoft.Web.WebView2.Wpf.dll size=83016
+L33645: [2026-12-04 23:24:28.987] [bootstrap] [INFO] [preflight] runtime entry file name=miniaudio.dll size=1122816
+L33646: [2026-12-04 23:24:28.987] [bootstrap] [INFO] [preflight] runtime entry file name=Newtonsoft.Json.dll size=712464
+L33647: [2026-12-04 23:24:28.987] [bootstrap] [INFO] [preflight] runtime entry file name=SharpGen.Runtime.COM.dll size=168960
+L33648: [2026-12-04 23:24:28.987] [bootstrap] [INFO] [preflight] runtime entry file name=SharpGen.Runtime.dll size=79872
+L33649: [2026-12-04 23:24:28.987] [bootstrap] [INFO] [preflight] runtime entry file name=ShimSkiaSharp.dll size=218624
+L33650: [2026-12-04 23:24:28.987] [bootstrap] [INFO] [preflight] runtime entry file name=SkiaSharp.dll size=489824
+L33651: [2026-12-04 23:24:28.987] [bootstrap] [INFO] [preflight] runtime entry file name=sol_parser.dll size=225280
+L33652: [2026-12-04 23:24:28.987] [bootstrap] [INFO] [preflight] runtime entry file name=Svg.Animation.dll size=124416
+L33653: [2026-12-04 23:24:28.987] [bootstrap] [INFO] [preflight] runtime entry file name=Svg.Custom.dll size=1020416
+L33654: [2026-12-04 23:24:28.987] [bootstrap] [INFO] [preflight] runtime entry file name=Svg.Model.dll size=160768
+L33655: [2026-12-04 23:24:28.987] [bootstrap] [INFO] [preflight] runtime entry file name=Svg.SceneGraph.dll size=1186816
+L33656: [2026-12-04 23:24:28.987] [bootstrap] [INFO] [preflight] runtime entry file name=Svg.Skia.dll size=292864
+L33657: [2026-12-04 23:24:28.987] [bootstrap] [INFO] [preflight] runtime entry file name=THIRD-PARTY-NOTICES.txt size=152954
+L33658: [2026-12-04 23:24:28.987] [bootstrap] [INFO] [preflight] runtime entry file name=Vortice.DirectX.dll size=274944
+L33659: [2026-12-04 23:24:28.987] [bootstrap] [INFO] [preflight] runtime entry file name=Vortice.DXGI.dll size=91136
+L33660: [2026-12-04 23:24:28.987] [bootstrap] [INFO] [preflight] runtime entry file name=Vortice.Mathematics.dll size=125440
+L33661: [2026-12-04 23:24:28.987] [bootstrap] [INFO] [preflight] runtime entry dir name=webview2
+L33662: [2026-12-04 23:24:28.987] [bootstrap] [INFO] [preflight] runtime entry file name=WebView2Loader.dll size=161864
+L33663: [2026-12-04 23:24:28.987] [bootstrap] [INFO] [preflight] runtime inventory complete count=37
+L33664: [2026-12-04 23:24:31.464] [bootstrap] [INFO] [manifest] verification OK files=43 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\runtime\cf7-runtime-manifest.tsv
+L33665: [2026-12-04 23:24:31.464] [bootstrap] [INFO] [preflight] runtime payload check OK
+L33666: [2026-12-04 23:24:31.464] [bootstrap] [INFO] [preflight] Flash Player file ok size=16408296 mtime=2025-11-22 12:23:28 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\Adobe Flash Player 20.exe
+L33667: [2026-12-04 23:24:31.464] [bootstrap] [INFO] [preflight] Game SWF file ok size=207768 mtime=2026-11-22 08:10:05 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\CRAZYFLASHER7MercenaryEmpire.swf
+L33668: [2026-12-04 23:24:31.464] [bootstrap] [INFO] [preflight] bootstrap HTML file ok size=20576 mtime=2026-11-26 00:07:58 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\launcher\web\bootstrap.html
+L33669: [2026-12-04 23:24:31.464] [bootstrap] [INFO] [preflight] crossdomain policy file ok size=82 mtime=2026-08-30 23:01:51 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\crossdomain.xml
+L33670: [2026-12-04 23:24:31.464] [bootstrap] [INFO] [preflight] config.toml file ok size=7345 mtime=2026-11-22 08:09:58 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\config.toml
+L33671: [2026-12-04 23:24:31.464] [bootstrap] [INFO] [preflight] hotkey guard file ok size=7168 mtime=2026-03-27 23:31:04 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\hotkey_guard.exe
+L33672: [2026-12-04 23:24:31.464] [bootstrap] [INFO] [preflight] critical file check OK
+L33673: [2026-12-04 23:24:31.464] [bootstrap] [INFO] verify-only succeeded
+L33674: [2026-12-04 23:24:32.114] [core-startup] [INFO] core.environment pid=18160 exe=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\runtime\CRAZYFLASHER7MercenaryEmpire.Core.exe baseDir=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\runtime\ cwd=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources clr=.NET 10.0.8 os=Microsoft Windows 10.0.19045 process64=True os64=True busOnly=False forceWebViewFail=False args=0
+L33675: [2026-12-04 23:24:32.282] [core-startup] [INFO] flash.storage_environment {"processTemp":"C:\\Users\\<USER_REDACTED>\\AppData\\Local\\Temp","processTmp":"C:\\Users\\<USER_REDACTED>\\AppData\\Local\\Temp","effectiveHostTemp":"C:\\Users\\<USER_REDACTED>\\AppData\\Local\\Temp\\","roamingAppData":"C:\\Users\\<USER_REDACTED>\\AppData\\Roaming","sharedObjectsRoot":"C:\\Users\\<USER_REDACTED>\\AppData\\Roaming\\Macromedia\\Flash Player\\#SharedObjects","plannedFlashTemp":"C:\\Users\\<USER_REDACTED>\\AppData\\Roaming\\CF7FlashNight\\flash-temp","storagePathRoot":"C:\\","networkPath":false,"storageAvailableBytes":125202849792,"localStorageQuota":{"ok":true,"limitKb":-2.0,"unlimited":true,"limitBytes":null,"usedBytes":1687821,"usedFiles":114,"source":"local_settings","status":"ok","needsAttention":false,"settingsPath":"C:\\Users\\<USER_REDACTED>\\AppData\\Roaming\\Macromedia\\Flash Player\\macromedia.com\\support\\flashplayer\\sys\\#local\\settings.sol","sharedObjectsRoot":"C:\\Users\\<USER_REDACTED>\\AppData\\Roaming\\Macromedia\\Flash Player\\#SharedObjects"},"preparedFlashTemp":null}
+L33676: [2026-12-04 23:24:32.315] [core-startup] [INFO] file_probe:Core.dll ok size=7779840 mtime=2026-12-04 22:52:59 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\runtime\CRAZYFLASHER7MercenaryEmpire.Core.dll
+L33677: [2026-12-04 23:24:32.319] [core-startup] [INFO] file_probe:Core.deps ok size=15866 mtime=2026-08-30 23:03:44 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\runtime\CRAZYFLASHER7MercenaryEmpire.Core.deps.json
+L33678: [2026-12-04 23:24:32.323] [core-startup] [INFO] file_probe:Core.runtimeconfig ok size=554 mtime=2026-08-30 23:03:44 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\runtime\CRAZYFLASHER7MercenaryEmpire.Core.runtimeconfig.json
+L33679: [2026-12-04 23:24:32.327] [core-startup] [INFO] file_probe:WebView2Loader ok size=161864 mtime=2026-08-30 23:03:44 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\runtime\WebView2Loader.dll
+L33680: [2026-12-04 23:24:32.331] [core-startup] [INFO] file_probe:WebView2.Core ok size=649800 mtime=2026-08-30 23:03:44 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\runtime\Microsoft.Web.WebView2.Core.dll
+L33681: [2026-12-04 23:24:32.335] [core-startup] [INFO] file_probe:ClearScriptV8.native ok size=22564752 mtime=2026-08-30 23:03:44 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\runtime\ClearScriptV8.win-x64.dll
+L33682: [2026-12-04 23:24:32.339] [core-startup] [INFO] file_probe:miniaudio ok size=1122816 mtime=2026-08-30 23:03:44 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\runtime\miniaudio.dll
+L33683: [2026-12-04 23:24:32.342] [core-startup] [INFO] file_probe:sol_parser ok size=225280 mtime=2026-08-30 23:03:44 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\runtime\sol_parser.dll
+L33684: [2026-12-04 23:24:32.346] [core-startup] [INFO] core.run_start busOnly=False controlPlane=agent_runtime
+L33685: [2026-12-04 23:24:32.482] [core-startup] [INFO] launcher_log.early_ready path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\logs\launcher.log
+L33686: [2026-12-04 23:24:32.529] [core-startup] [INFO] font_catalog.configure ready
+L33687: [2026-12-04 23:24:33.177] [bootstrap] [INFO] Core still running after 5000 ms; bootstrap handoff considered alive
+L33688: [2026-12-04 23:24:33.177] [bootstrap] [INFO] ==== bootstrap exit OK ====
+L33689: [2026-12-04 23:24:34.814] [core-startup] [INFO] webview2.precheck_ok version=154.0.4258.53
+L33690: [2026-12-04 23:24:34.818] [core-startup] [INFO] config.load_start
+L33691: [2026-12-04 23:24:34.829] [core-startup] [INFO] config.load_ok preparationNavigationV1=True webView2DisableGpu=False webView2DeveloperMode=False gpuPreference=off
+L33692: [2026-12-04 23:24:34.834] [core-startup] [INFO] dir_probe:projectRoot ok path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources
+L33693: [2026-12-04 23:24:34.838] [core-startup] [INFO] file_probe:config.toml ok size=7345 mtime=2026-11-22 08:09:58 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\config.toml
+L33694: [2026-12-04 23:24:34.842] [core-startup] [INFO] file_probe:crossdomain.xml ok size=82 mtime=2026-08-30 23:01:51 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\crossdomain.xml
+L33695: [2026-12-04 23:24:34.845] [core-startup] [INFO] dir_probe:launcher.web ok path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\launcher\web
+L33696: [2026-12-04 23:24:34.849] [core-startup] [INFO] file_probe:bootstrap.html ok size=20576 mtime=2026-11-26 00:07:58 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\launcher\web\bootstrap.html
+L33697: [2026-12-04 23:24:34.853] [core-startup] [INFO] file_probe:overlay.html ok size=4307 mtime=2026-11-25 00:32:16 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\launcher\web\overlay.html
+L33698: [2026-12-04 23:24:34.856] [core-startup] [INFO] file_probe:map_definition ok size=237550 mtime=2026-11-14 08:13:14 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\data\map\map_definition.json
+L33699: [2026-12-04 23:24:34.861] [core-startup] [INFO] file_probe:save_schema ok size=31527 mtime=2026-08-30 23:03:14 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\launcher\data\save_schema.json
+L33700: [2026-12-04 23:24:34.864] [core-startup] [INFO] file_probe:FlashPlayer ok size=16408296 mtime=2025-11-22 12:23:28 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\Adobe Flash Player 20.exe
+L33701: [2026-12-04 23:24:34.869] [core-startup] [INFO] file_probe:GameSWF ok size=207768 mtime=2026-11-22 08:10:05 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\CRAZYFLASHER7MercenaryEmpire.swf
+L33702: [2026-12-04 23:24:34.872] [core-startup] [INFO] guardian.form_construct_start bootstrapWebDir=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\launcher\web
+L33703: [2026-12-04 23:24:35.389] [core-startup] [INFO] guardian.form_construct_ok
+L33704: [2026-12-04 23:24:35.392] [core-startup] [INFO] launcher_log.ready path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\logs\launcher.log
+L33705: [2026-12-04 23:24:35.440] [core-startup] [INFO] steam.check_start
+L33706: [2026-12-04 23:24:35.446] [core-startup] [INFO] steam.check_ok
+L33707: [2026-12-04 23:24:35.450] [core-startup] [INFO] flash_trust.start
+L33708: [2026-12-04 23:24:35.463] [core-startup] [INFO] flash_trust.ok
+L33709: [2026-12-04 23:24:35.525] [core-startup] [INFO] audio.init_start
+L33710: [2026-12-04 23:24:35.531] [core-startup] [INFO] audio.init_scheduled
+L33711: [2026-12-04 23:24:35.767] [core-startup] [INFO] task.audio_v2_routes_registered
+L33712: [2026-12-04 23:24:35.793] [core-startup] [INFO] socket.start_ok port=1924
+L33713: [2026-12-04 23:24:35.798] [core-startup] [INFO] http.legacy_privileged_disabled controlPlane=agent_runtime
+L33714: [2026-12-04 23:24:35.989] [core-startup] [INFO] http.start_ok port=1192
+L33715: [2026-12-04 23:24:36.841] [core-startup] [INFO] webview2.runtime_check_ok version=154.0.4258.53
+L33716: [2026-12-04 23:24:36.968] [core-startup] [INFO] web_overlay.construct_start
+L33717: [2026-12-04 23:24:37.331] [core-startup] [INFO] web_overlay.construct_ok
+L33718: [2026-12-04 23:24:40.181] [core-startup] [INFO] task.registry_register_all_ok
+L33719: [2026-12-04 23:24:40.206] [core-startup] [INFO] ports.write_ok {"httpPort":1192,"socketPort":1924,"pid":18160,"legacyHttpAuthFile":null}
+L33720: [2026-12-04 23:24:40.211] [core-startup] [INFO] bus.ready http=1192 socket=1924
+L33721: [2026-12-04 23:24:40.755] [core-startup] [INFO] agent_runtime.started controlPlane=agent_runtime
+L33722: [2026-12-04 23:24:40.761] [core-startup] [INFO] bootstrap.ready
+L33723: [2026-12-04 23:24:40.779] [core-startup] [INFO] bootstrap.webview2.init_start webDir=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\launcher\web
+L33724: [2026-12-04 23:24:40.795] [core-startup] [INFO] bootstrap.webview2.user_data_writable path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\launcher\webview2_userdata
+L33725: [2026-12-04 23:24:40.802] [core-startup] [INFO] bootstrap.webview2.create_environment_start userDataDir=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\launcher\webview2_userdata
+L33726: [2026-12-04 23:24:40.824] [core-startup] [INFO] bootstrap.webview2.create_environment_ok
+L33727: [2026-12-04 23:24:40.830] [core-startup] [INFO] bootstrap.webview2.ensure_core_start
+L33728: [2026-12-04 23:24:44.540] [core-startup] [INFO] bootstrap.webview2.ensure_core_ok
+L33729: [2026-12-04 23:24:44.547] [core-startup] [INFO] bootstrap.webview2.navigate_start https://bootstrap.local/bootstrap.html
+L33730: [2026-12-04 23:24:44.553] [core-startup] [INFO] bootstrap.webview2.init_ok
+L33731: [2026-12-04 23:24:48.429] [core-startup] [INFO] launch.state Spawning silent=True
+L33732: [2026-12-04 23:24:48.657] [core-startup] [INFO] launch.state WaitingConnect silent=True
+L33733: [2026-12-04 23:24:49.549] [core-startup] [INFO] bootstrap.webview2.navigation_completed success=True status=Unknown
+L33734: [2026-12-04 23:24:54.805] [core-startup] [INFO] launch.state WaitingHandshake silent=True
+L33735: [2026-12-04 23:24:54.814] [core-startup] [INFO] launch.state PrewarmHandshakeHeld silent=True
+L33736: [2026-12-04 23:24:55.044] [core-startup] [INFO] launch.state Embedding silent=False
+L33737: [2026-12-04 23:24:58.843] [core-startup] [INFO] launch.state WaitingGameReady silent=False
+L33738: [2026-12-04 23:24:59.229] [core-startup] [INFO] launch.state Ready silent=False
+L33739: [2026-12-05 00:13:58.429] [core-startup] [INFO] application.run_returned
+L33740: [2026-12-05 00:13:58.451] [core-startup] [INFO] guardian.shutdown_start
+L33741: [2026-12-05 00:13:58.763] [core-startup] [INFO] guardian.shutdown_complete
+L33742: [2026-12-05 00:13:58.775] [core-startup] [INFO] core.run_finally_complete
+L33743: [2026-12-05 00:13:58.780] [core-startup] [INFO] core.main_exit
+
+## [3] 文件末尾最后 60 行逐行未折叠原文 (L33684..L33743)
+L33684: [2026-12-04 23:24:32.346] [core-startup] [INFO] core.run_start busOnly=False controlPlane=agent_runtime
+L33685: [2026-12-04 23:24:32.482] [core-startup] [INFO] launcher_log.early_ready path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\logs\launcher.log
+L33686: [2026-12-04 23:24:32.529] [core-startup] [INFO] font_catalog.configure ready
+L33687: [2026-12-04 23:24:33.177] [bootstrap] [INFO] Core still running after 5000 ms; bootstrap handoff considered alive
+L33688: [2026-12-04 23:24:33.177] [bootstrap] [INFO] ==== bootstrap exit OK ====
+L33689: [2026-12-04 23:24:34.814] [core-startup] [INFO] webview2.precheck_ok version=154.0.4258.53
+L33690: [2026-12-04 23:24:34.818] [core-startup] [INFO] config.load_start
+L33691: [2026-12-04 23:24:34.829] [core-startup] [INFO] config.load_ok preparationNavigationV1=True webView2DisableGpu=False webView2DeveloperMode=False gpuPreference=off
+L33692: [2026-12-04 23:24:34.834] [core-startup] [INFO] dir_probe:projectRoot ok path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources
+L33693: [2026-12-04 23:24:34.838] [core-startup] [INFO] file_probe:config.toml ok size=7345 mtime=2026-11-22 08:09:58 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\config.toml
+L33694: [2026-12-04 23:24:34.842] [core-startup] [INFO] file_probe:crossdomain.xml ok size=82 mtime=2026-08-30 23:01:51 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\crossdomain.xml
+L33695: [2026-12-04 23:24:34.845] [core-startup] [INFO] dir_probe:launcher.web ok path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\launcher\web
+L33696: [2026-12-04 23:24:34.849] [core-startup] [INFO] file_probe:bootstrap.html ok size=20576 mtime=2026-11-26 00:07:58 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\launcher\web\bootstrap.html
+L33697: [2026-12-04 23:24:34.853] [core-startup] [INFO] file_probe:overlay.html ok size=4307 mtime=2026-11-25 00:32:16 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\launcher\web\overlay.html
+L33698: [2026-12-04 23:24:34.856] [core-startup] [INFO] file_probe:map_definition ok size=237550 mtime=2026-11-14 08:13:14 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\data\map\map_definition.json
+L33699: [2026-12-04 23:24:34.861] [core-startup] [INFO] file_probe:save_schema ok size=31527 mtime=2026-08-30 23:03:14 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\launcher\data\save_schema.json
+L33700: [2026-12-04 23:24:34.864] [core-startup] [INFO] file_probe:FlashPlayer ok size=16408296 mtime=2025-11-22 12:23:28 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\Adobe Flash Player 20.exe
+L33701: [2026-12-04 23:24:34.869] [core-startup] [INFO] file_probe:GameSWF ok size=207768 mtime=2026-11-22 08:10:05 path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\CRAZYFLASHER7MercenaryEmpire.swf
+L33702: [2026-12-04 23:24:34.872] [core-startup] [INFO] guardian.form_construct_start bootstrapWebDir=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\launcher\web
+L33703: [2026-12-04 23:24:35.389] [core-startup] [INFO] guardian.form_construct_ok
+L33704: [2026-12-04 23:24:35.392] [core-startup] [INFO] launcher_log.ready path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\logs\launcher.log
+L33705: [2026-12-04 23:24:35.440] [core-startup] [INFO] steam.check_start
+L33706: [2026-12-04 23:24:35.446] [core-startup] [INFO] steam.check_ok
+L33707: [2026-12-04 23:24:35.450] [core-startup] [INFO] flash_trust.start
+L33708: [2026-12-04 23:24:35.463] [core-startup] [INFO] flash_trust.ok
+L33709: [2026-12-04 23:24:35.525] [core-startup] [INFO] audio.init_start
+L33710: [2026-12-04 23:24:35.531] [core-startup] [INFO] audio.init_scheduled
+L33711: [2026-12-04 23:24:35.767] [core-startup] [INFO] task.audio_v2_routes_registered
+L33712: [2026-12-04 23:24:35.793] [core-startup] [INFO] socket.start_ok port=1924
+L33713: [2026-12-04 23:24:35.798] [core-startup] [INFO] http.legacy_privileged_disabled controlPlane=agent_runtime
+L33714: [2026-12-04 23:24:35.989] [core-startup] [INFO] http.start_ok port=1192
+L33715: [2026-12-04 23:24:36.841] [core-startup] [INFO] webview2.runtime_check_ok version=154.0.4258.53
+L33716: [2026-12-04 23:24:36.968] [core-startup] [INFO] web_overlay.construct_start
+L33717: [2026-12-04 23:24:37.331] [core-startup] [INFO] web_overlay.construct_ok
+L33718: [2026-12-04 23:24:40.181] [core-startup] [INFO] task.registry_register_all_ok
+L33719: [2026-12-04 23:24:40.206] [core-startup] [INFO] ports.write_ok {"httpPort":1192,"socketPort":1924,"pid":18160,"legacyHttpAuthFile":null}
+L33720: [2026-12-04 23:24:40.211] [core-startup] [INFO] bus.ready http=1192 socket=1924
+L33721: [2026-12-04 23:24:40.755] [core-startup] [INFO] agent_runtime.started controlPlane=agent_runtime
+L33722: [2026-12-04 23:24:40.761] [core-startup] [INFO] bootstrap.ready
+L33723: [2026-12-04 23:24:40.779] [core-startup] [INFO] bootstrap.webview2.init_start webDir=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\launcher\web
+L33724: [2026-12-04 23:24:40.795] [core-startup] [INFO] bootstrap.webview2.user_data_writable path=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\launcher\webview2_userdata
+L33725: [2026-12-04 23:24:40.802] [core-startup] [INFO] bootstrap.webview2.create_environment_start userDataDir=E:\steam\steamapps\common\CRAZYFLASHER7StandAloneStarter\resources\launcher\webview2_userdata
+L33726: [2026-12-04 23:24:40.824] [core-startup] [INFO] bootstrap.webview2.create_environment_ok
+L33727: [2026-12-04 23:24:40.830] [core-startup] [INFO] bootstrap.webview2.ensure_core_start
+L33728: [2026-12-04 23:24:44.540] [core-startup] [INFO] bootstrap.webview2.ensure_core_ok
+L33729: [2026-12-04 23:24:44.547] [core-startup] [INFO] bootstrap.webview2.navigate_start https://bootstrap.local/bootstrap.html
+L33730: [2026-12-04 23:24:44.553] [core-startup] [INFO] bootstrap.webview2.init_ok
+L33731: [2026-12-04 23:24:48.429] [core-startup] [INFO] launch.state Spawning silent=True
+L33732: [2026-12-04 23:24:48.657] [core-startup] [INFO] launch.state WaitingConnect silent=True
+L33733: [2026-12-04 23:24:49.549] [core-startup] [INFO] bootstrap.webview2.navigation_completed success=True status=Unknown
+L33734: [2026-12-04 23:24:54.805] [core-startup] [INFO] launch.state WaitingHandshake silent=True
+L33735: [2026-12-04 23:24:54.814] [core-startup] [INFO] launch.state PrewarmHandshakeHeld silent=True
+L33736: [2026-12-04 23:24:55.044] [core-startup] [INFO] launch.state Embedding silent=False
+L33737: [2026-12-04 23:24:58.843] [core-startup] [INFO] launch.state WaitingGameReady silent=False
+L33738: [2026-12-04 23:24:59.229] [core-startup] [INFO] launch.state Ready silent=False
+L33739: [2026-12-05 00:13:58.429] [core-startup] [INFO] application.run_returned
+L33740: [2026-12-05 00:13:58.451] [core-startup] [INFO] guardian.shutdown_start
+L33741: [2026-12-05 00:13:58.763] [core-startup] [INFO] guardian.shutdown_complete
+L33742: [2026-12-05 00:13:58.775] [core-startup] [INFO] core.run_finally_complete
+L33743: [2026-12-05 00:13:58.780] [core-startup] [INFO] core.main_exit
