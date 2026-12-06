@@ -1,0 +1,19 @@
+{
+  "schema": "cf7-test-evidence-manifest-v1",
+  "issue_number": 418,
+  "file_id": 5757,
+  "original_filename": "终结者T800.fla",
+  "sender_nick": "fs",
+  "generated_at_utc": "2026-12-06T04:02:14Z",
+  "files": [
+    {
+      "role": "binary_attachment",
+      "name": "终结者T800.fla",
+      "asset_name": "issue418-file5757-T800.fla",
+      "size_bytes": 239761,
+      "sha256": "7fb3983ca381691a8fcd20ba3d15c1e3a2b9d987ef286f1160531f716a6cddd3",
+      "release_download_url": "https://github.com/FlashNightModReborn/cf7-evidence/releases/download/test-evidence-assets/issue418-file5757-T800.fla",
+      "repo_raw_url": "https://raw.githubusercontent.com/FlashNightModReborn/cf7-evidence/main/test-evidence/issue-418/file-5757-T800.fla/issue418-file5757-T800.fla"
+    }
+  ]
+}
