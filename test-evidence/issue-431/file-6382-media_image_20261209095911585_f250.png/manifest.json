@@ -1,0 +1,19 @@
+{
+  "schema": "cf7-test-evidence-manifest-v1",
+  "issue_number": 431,
+  "file_id": 6382,
+  "original_filename": "media_image_20261209095911585_f250.png",
+  "sender_nick": "Greatly anti-cloud",
+  "generated_at_utc": "2026-12-09T10:04:15Z",
+  "files": [
+    {
+      "role": "binary_attachment",
+      "name": "media_image_20261209095911585_f250.png",
+      "asset_name": "issue431-file6382-media_image_20261209095911585_f250.png",
+      "size_bytes": 375474,
+      "sha256": "657e6565d9597d6eb4b39ccc8b10b9a002327acb7683a154be45a9797c8b47d4",
+      "release_download_url": "",
+      "repo_raw_url": "https://raw.githubusercontent.com/FlashNightModReborn/cf7-evidence/main/test-evidence/issue-431/file-6382-media_image_20261209095911585_f250.png/issue431-file6382-media_image_20261209095911585_f250.png"
+    }
+  ]
+}
