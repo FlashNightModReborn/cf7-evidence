@@ -1,0 +1,19 @@
+{
+  "schema": "cf7-test-evidence-manifest-v1",
+  "issue_number": 442,
+  "file_id": 6860,
+  "original_filename": "QQ20261212-132507.mp4",
+  "sender_nick": "废土",
+  "generated_at_utc": "2026-12-12T05:35:18Z",
+  "files": [
+    {
+      "role": "binary_attachment",
+      "name": "QQ20261212-132507.mp4",
+      "asset_name": "issue442-file6860-QQ20261212-132507.mp4",
+      "size_bytes": 3353178,
+      "sha256": "99760ca69b0ded961ead2a59f798e85eae1fea19395860c8f656bb09cb8d7620",
+      "release_download_url": "https://github.com/FlashNightModReborn/cf7-evidence/releases/download/test-evidence-assets/issue442-file6860-QQ20261212-132507.mp4",
+      "repo_raw_url": "https://raw.githubusercontent.com/FlashNightModReborn/cf7-evidence/main/test-evidence/issue-442/file-6860-QQ20261212-132507.mp4/issue442-file6860-QQ20261212-132507.mp4"
+    }
+  ]
+}
