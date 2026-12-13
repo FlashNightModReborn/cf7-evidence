@@ -1,0 +1,19 @@
+{
+  "schema": "cf7-test-evidence-manifest-v1",
+  "issue_number": 456,
+  "file_id": 7178,
+  "original_filename": "电梯战.mp4",
+  "sender_nick": "布鲁.谍沃齐格",
+  "generated_at_utc": "2026-12-13T16:04:13Z",
+  "files": [
+    {
+      "role": "binary_attachment",
+      "name": "电梯战.mp4",
+      "asset_name": "issue456-file7178-evidence.mp4",
+      "size_bytes": 10267568,
+      "sha256": "27b926bf286cb3a8c36a3980954f6b088c8460a7b8a770c15d0d0cd25a548831",
+      "release_download_url": "https://github.com/FlashNightModReborn/cf7-evidence/releases/download/test-evidence-assets/issue456-file7178-evidence.mp4",
+      "repo_raw_url": "https://raw.githubusercontent.com/FlashNightModReborn/cf7-evidence/main/test-evidence/issue-456/file-7178-evidence.mp4/issue456-file7178-evidence.mp4"
+    }
+  ]
+}
