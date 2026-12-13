@@ -1,0 +1,9 @@
+{
+  "schema": "cf7-game-save-evidence-v1",
+  "issue_number": 455,
+  "file": "game-save.json",
+  "sha256": "8a78b78d8d2d324ad0e9869d85fb7e2a12e5951808b2e75ac48c6e2c865e7295",
+  "size_bytes": 35013,
+  "source_sha256": "87101f486f507e0e5207ada00d16a4e37746d1faef6eae639cd03f93c7307a87",
+  "role_name_hidden": true
+}
