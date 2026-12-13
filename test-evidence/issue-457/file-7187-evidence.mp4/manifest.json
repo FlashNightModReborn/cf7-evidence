@@ -1,0 +1,19 @@
+{
+  "schema": "cf7-test-evidence-manifest-v1",
+  "issue_number": 457,
+  "file_id": 7187,
+  "original_filename": "猜猜我在哪.mp4",
+  "sender_nick": "布鲁.谍沃齐格",
+  "generated_at_utc": "2026-12-13T16:23:02Z",
+  "files": [
+    {
+      "role": "binary_attachment",
+      "name": "猜猜我在哪.mp4",
+      "asset_name": "issue457-file7187-evidence.mp4",
+      "size_bytes": 37830701,
+      "sha256": "545e502d5994de0a119474328ff2fd66e8ac583fb4a57efe984dfff57422716f",
+      "release_download_url": "https://github.com/FlashNightModReborn/cf7-evidence/releases/download/test-evidence-assets/issue457-file7187-evidence.mp4",
+      "repo_raw_url": ""
+    }
+  ]
+}
