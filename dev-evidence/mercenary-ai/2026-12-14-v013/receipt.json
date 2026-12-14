@@ -1,0 +1,35 @@
+{
+  "assets": {
+    "SHA256SUMS.txt": {
+      "bytes": 416,
+      "sha256": "a343da272af04842690398098c935f469a6294e03ebe265ea33fe0da5306a79c"
+    },
+    "combos.html": {
+      "bytes": 55847,
+      "sha256": "c26b2cd22b09274cf65df550588c5bc8381441c27a22530642edee77089d61d6"
+    },
+    "integration.json": {
+      "bytes": 1918,
+      "sha256": "1a7813d43477d63570d9c9612238bc124812c17224e026a4f4475e1d1dae3458"
+    },
+    "manifest.json": {
+      "bytes": 72194,
+      "sha256": "4cd07b81271571d7a76740bf95172a38b6a90d114f10b5ad92adbfaaa13db0bb"
+    },
+    "mercenary-ai-0.13-evidence.zip": {
+      "bytes": 1971210,
+      "sha256": "dc81ea1420edd96a966882323c8b40590f85d663a2be33d43cf67fbe18aa7c2f"
+    },
+    "stages.html": {
+      "bytes": 359109,
+      "sha256": "8060176c0c61486677317481c59c7bb2234df78ca56bb3c872a3cac11947fe3d"
+    }
+  },
+  "commit": "b3f180f434e1414a76543e07ff19793026f03e51",
+  "historicalEvidence": true,
+  "integratedRuntimePromoted": false,
+  "manifestEntries": 293,
+  "release": "https://github.com/FlashNightModReborn/cf7-evidence/releases/tag/mercenary-ai-20261214-v013",
+  "topic": "mercenary-ai",
+  "version": "0.13"
+}
