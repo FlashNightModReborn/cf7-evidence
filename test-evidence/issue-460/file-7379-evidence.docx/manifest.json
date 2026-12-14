@@ -1,0 +1,19 @@
+{
+  "schema": "cf7-test-evidence-manifest-v1",
+  "issue_number": 460,
+  "file_id": 7379,
+  "original_filename": "诺亚后四关情节设计.docx",
+  "sender_nick": "不存在",
+  "generated_at_utc": "2026-12-14T13:55:47Z",
+  "files": [
+    {
+      "role": "binary_attachment",
+      "name": "诺亚后四关情节设计.docx",
+      "asset_name": "issue460-file7379-evidence.docx",
+      "size_bytes": 16572,
+      "sha256": "dd0cd6286ae7d1a757a6f2d14d638884d8bb0039b66f0e097f28c04b0b048a67",
+      "release_download_url": "https://github.com/FlashNightModReborn/cf7-evidence/releases/download/test-evidence-assets/issue460-file7379-evidence.docx",
+      "repo_raw_url": "https://raw.githubusercontent.com/FlashNightModReborn/cf7-evidence/main/test-evidence/issue-460/file-7379-evidence.docx/issue460-file7379-evidence.docx"
+    }
+  ]
+}
