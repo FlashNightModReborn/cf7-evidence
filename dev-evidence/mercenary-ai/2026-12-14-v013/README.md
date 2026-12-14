@@ -16,3 +16,7 @@
 |[SHA256SUMS.txt](https://github.com/FlashNightModReborn/cf7-evidence/releases/download/mercenary-ai-20261214-v013/SHA256SUMS.txt)|Release 附件摘要|
 
 下载 HTML 后可直接离线查看。解压证据包，在解压得到的 mercenary-ai-0.13 目录下运行 python -B -X utf8 verify.py。命令只读审核归档，不连接游戏或主机。
+
+## 推送后复核
+
+首次原生审计发现技能目录工作流缺少策略登记。[后续提交 b143b4ec98b](https://github.com/FlashNightModReborn/CrazyFlashNight/commit/b143b4ec98b447326601dc71d7e4be3cae6ef5d6) 仅更新 config/build/runtime-inputs.v2.json，三包及本页附件摘要均未变化。合并前上游 275fa48ad79 到最终提交的本机审计结果为 source-ahead，部署字节未变化。最终提交的 [Runtime native audit](https://github.com/FlashNightModReborn/CrazyFlashNight/actions/runs/49306059338) 和 [Path budget](https://github.com/FlashNightModReborn/CrazyFlashNight/actions/runs/49306058887) 通过。6 个发布附件均重新下载并核对 SHA-256。

@@ -29,6 +29,20 @@
   "historicalEvidence": true,
   "integratedRuntimePromoted": false,
   "manifestEntries": 293,
+  "postPushAudit": {
+    "checks": {
+      "pathBudget": 49306058887,
+      "runtimeNativeAudit": 49306059338
+    },
+    "deploymentChanged": false,
+    "downloadSha256Verified": 6,
+    "finalMain": "b143b4ec98b447326601dc71d7e4be3cae6ef5d6",
+    "fullIntervalBase": "275fa48ad79b0faec53fd017ee5cd7e4a1861f82",
+    "fullIntervalStatus": "source-ahead",
+    "policyOnlyPaths": [
+      "config/build/runtime-inputs.v2.json"
+    ]
+  },
   "release": "https://github.com/FlashNightModReborn/cf7-evidence/releases/tag/mercenary-ai-20261214-v013",
   "topic": "mercenary-ai",
   "version": "0.13"
