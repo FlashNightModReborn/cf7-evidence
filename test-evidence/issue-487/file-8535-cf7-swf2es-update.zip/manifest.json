@@ -1,0 +1,19 @@
+{
+  "schema": "cf7-test-evidence-manifest-v1",
+  "issue_number": 487,
+  "file_id": 8535,
+  "original_filename": "cf7-swf2es-update.zip",
+  "sender_nick": "凉粉",
+  "generated_at_utc": "2026-12-18T19:11:01Z",
+  "files": [
+    {
+      "role": "binary_attachment",
+      "name": "cf7-swf2es-update.zip",
+      "asset_name": "issue487-file8535-cf7-swf2es-update.zip",
+      "size_bytes": 2400659,
+      "sha256": "e4ec9a9c94ecf22c0604f3651270324161185b28aab6784d3d204ea0103acd4f",
+      "release_download_url": "https://github.com/FlashNightModReborn/cf7-evidence/releases/download/test-evidence-assets/issue487-file8535-cf7-swf2es-update.zip",
+      "repo_raw_url": "https://raw.githubusercontent.com/FlashNightModReborn/cf7-evidence/main/test-evidence/issue-487/file-8535-cf7-swf2es-update.zip/issue487-file8535-cf7-swf2es-update.zip"
+    }
+  ]
+}
