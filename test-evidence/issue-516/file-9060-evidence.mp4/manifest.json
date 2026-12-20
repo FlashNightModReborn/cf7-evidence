@@ -1,0 +1,19 @@
+{
+  "schema": "cf7-test-evidence-manifest-v1",
+  "issue_number": 516,
+  "file_id": 9060,
+  "original_filename": "起泡训练.mp4",
+  "sender_nick": "布鲁.谍沃齐格",
+  "generated_at_utc": "2026-12-20T08:37:33Z",
+  "files": [
+    {
+      "role": "binary_attachment",
+      "name": "起泡训练.mp4",
+      "asset_name": "issue516-file9060-evidence.mp4",
+      "size_bytes": 1176338,
+      "sha256": "672389de00785b9d4842235664c20ca38fea5e8f17abb175cb89d1fc3c0bbc58",
+      "release_download_url": "https://github.com/FlashNightModReborn/cf7-evidence/releases/download/test-evidence-assets/issue516-file9060-evidence.mp4",
+      "repo_raw_url": "https://raw.githubusercontent.com/FlashNightModReborn/cf7-evidence/main/test-evidence/issue-516/file-9060-evidence.mp4/issue516-file9060-evidence.mp4"
+    }
+  ]
+}
