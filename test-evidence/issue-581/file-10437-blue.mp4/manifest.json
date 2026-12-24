@@ -1,0 +1,19 @@
+{
+  "schema": "cf7-test-evidence-manifest-v1",
+  "issue_number": 581,
+  "file_id": 10437,
+  "original_filename": "狙击blue.mp4",
+  "sender_nick": "清水結衣",
+  "generated_at_utc": "2026-12-24T22:55:58Z",
+  "files": [
+    {
+      "role": "binary_attachment",
+      "name": "狙击blue.mp4",
+      "asset_name": "issue581-file10437-blue.mp4",
+      "size_bytes": 67108864,
+      "sha256": "65538fc879601fa47f07faec567b8327ac391e4ab8ca0a82ca5f8f2c3d3032db",
+      "release_download_url": "https://github.com/FlashNightModReborn/cf7-evidence/releases/download/test-evidence-assets/issue581-file10437-blue.mp4",
+      "repo_raw_url": ""
+    }
+  ]
+}
