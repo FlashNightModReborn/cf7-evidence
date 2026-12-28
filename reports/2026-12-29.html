@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>《闪客快打7重置版》工程进展日报 (2026-12-29) — Wings Sol (high) 参谋台</title>
+<style>
+:root {
+  --bg: #0b0f17;
+  --panel: #131a27;
+  --panel-alt: #182132;
+  --border: #26334d;
+  --text: #e6edf3;
+  --muted: #8b9bb4;
+  --accent: #38bdf8;
+  --accent-soft: rgba(56, 189, 248, 0.14);
+  --green: #22c55e;
+  --yellow: #eab308;
+  --red: #ef4444;
+  --purple: #a855f7;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.68;
+}
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(11, 15, 23, 0.92);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--border);
+  padding: 10px 20px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 700;
+  font-size: 16px;
+}
+.model-tag {
+  font-size: 12px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  border: 1px solid rgba(56, 189, 248, 0.35);
+}
+.nav-tabs {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.tab-btn {
+  background: var(--panel);
+  color: var(--muted);
+  border: 1px solid var(--border);
+  padding: 6px 13px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+}
+.tab-btn.active, .tab-btn:hover {
+  color: var(--text);
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.date-select, .search-input {
+  background: var(--panel);
+  color: var(--text);
+  border: 1px solid var(--border);
+  padding: 6px 10px;
+  border-radius: 8px;
+  font-size: 13px;
+}
+.search-input { width: 210px; }
+.ext-btn {
+  font-size: 12px;
+  padding: 5px 10px;
+  border-radius: 7px;
+  background: var(--panel-alt);
+  border: 1px solid var(--border);
+  color: var(--text);
+}
+.layout {
+  max-width: 1420px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 280px minmax(0, 1fr);
+  gap: 24px;
+  padding: 20px;
+}
+@media (max-width: 960px) {
+  .layout { grid-template-columns: 1fr; padding: 12px; }
+  .sidebar { position: static !important; max-height: none !important; }
+}
+.sidebar {
+  position: sticky;
+  top: 68px;
+  align-self: start;
+  max-height: calc(100vh - 88px);
+  overflow-y: auto;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 14px;
+}
+.sidebar-title {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--muted);
+  margin: 0 0 10px 0;
+  font-weight: 700;
+}
+.quick-jumps {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 12px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border);
+}
+.jump-chip {
+  font-size: 12px;
+  padding: 4px 8px;
+  border-radius: 6px;
+  background: var(--panel-alt);
+  border: 1px solid var(--border);
+  color: var(--text);
+  cursor: pointer;
+}
+.jump-chip:hover { border-color: var(--accent); color: var(--accent); }
+.toc-link {
+  display: block;
+  padding: 5px 8px;
+  border-radius: 6px;
+  font-size: 13px;
+  color: var(--muted);
+  margin-bottom: 2px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.toc-link:hover { background: var(--panel-alt); color: var(--text); text-decoration: none; }
+.toc-h2 { font-weight: 700; color: var(--text); margin-top: 6px; }
+.toc-h3 { padding-left: 18px; font-size: 12.5px; }
+.main-card {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 28px 34px;
+  min-width: 0;
+}
+@media (max-width: 640px) {
+  .main-card { padding: 16px; }
+}
+.report-h1 { font-size: 24px; margin-top: 0; padding-bottom: 14px; border-bottom: 1px solid var(--border); }
+.report-h2 {
+  font-size: 19px;
+  margin-top: 32px;
+  padding: 8px 12px;
+  background: var(--panel-alt);
+  border-left: 4px solid var(--accent);
+  border-radius: 6px;
+}
+.report-h3 { font-size: 16px; margin-top: 24px; color: #f8fafc; }
+.report-h4 { font-size: 14.5px; margin-top: 18px; color: var(--accent); }
+.report-p { margin: 10px 0; }
+.report-list { margin: 8px 0 14px 0; padding-left: 22px; }
+.report-list li { margin-bottom: 6px; }
+.report-list li.sub-li { margin-left: 18px; list-style-type: circle; color: #cbd5e1; }
+.sec-divider { border: none; border-top: 1px solid var(--border); margin: 26px 0; }
+.report-quote {
+  margin: 12px 0;
+  padding: 10px 14px;
+  background: rgba(56, 189, 248, 0.08);
+  border-left: 3px solid var(--accent);
+  border-radius: 6px;
+  color: #cbd5e1;
+}
+.table-wrap { overflow-x: auto; margin: 14px 0; }
+.report-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13.5px;
+}
+.report-table th, .report-table td {
+  border: 1px solid var(--border);
+  padding: 8px 12px;
+  text-align: left;
+  vertical-align: top;
+}
+.report-table th { background: var(--panel-alt); font-weight: 700; }
+.report-table tr:nth-child(even) td { background: rgba(255,255,255,0.015); }
+code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  background: rgba(148, 163, 184, 0.15);
+  padding: 2px 5px;
+  border-radius: 4px;
+  font-size: 12.5px;
+}
+.code-card {
+  margin: 12px 0;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  overflow: hidden;
+  background: #090d14;
+}
+.code-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 12px;
+  background: var(--panel-alt);
+  border-bottom: 1px solid var(--border);
+  font-size: 12px;
+  color: var(--muted);
+}
+.copy-btn {
+  background: transparent;
+  color: var(--accent);
+  border: 1px solid rgba(56, 189, 248, 0.4);
+  border-radius: 5px;
+  padding: 2px 8px;
+  cursor: pointer;
+  font-size: 11.5px;
+}
+.code-card pre { margin: 0; padding: 12px 14px; overflow-x: auto; }
+.code-card pre code { background: none; padding: 0; font-size: 12.5px; line-height: 1.55; }
+.issue-pill {
+  display: inline-block;
+  padding: 0 6px;
+  border-radius: 5px;
+  background: rgba(56, 189, 248, 0.15);
+  color: #7dd3fc;
+  font-weight: 600;
+}
+.commit-pill code {
+  background: rgba(168, 85, 247, 0.18);
+  color: #d8b4fe;
+  border: 1px solid rgba(168, 85, 247, 0.35);
+}
+.tester-pill {
+  display: inline-block;
+  padding: 0 6px;
+  border-radius: 5px;
+  background: rgba(234, 179, 8, 0.18);
+  color: #fde047;
+  font-weight: 600;
+}
+.status-badge {
+  display: inline-block;
+  padding: 1px 8px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+}
+.badge-red { background: rgba(239, 68, 68, 0.18); color: #fca5a5; border: 1px solid rgba(239, 68, 68, 0.4); }
+.badge-yellow { background: rgba(234, 179, 8, 0.18); color: #fde047; border: 1px solid rgba(234, 179, 8, 0.4); }
+.badge-green { background: rgba(34, 197, 94, 0.18); color: #86efac; border: 1px solid rgba(34, 197, 94, 0.4); }
+.badge-done { background: rgba(56, 189, 248, 0.18); color: #7dd3fc; border: 1px solid rgba(56, 189, 248, 0.4); }
+.topic-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(380px, 1fr)); gap: 16px; }
+.topic-card { background: var(--panel-alt); border: 1px solid var(--border); border-radius: 10px; padding: 16px; }
+.topic-meta { font-size: 11.5px; color: var(--accent); margin-bottom: 6px; font-family: monospace; }
+.hidden { display: none !important; }
+mark.hl { background: rgba(234, 179, 8, 0.35); color: #fff; padding: 0 2px; border-radius: 3px; }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span>🐉 《闪客快打7重置版》工程与测试情报中心</span>
+    <span class="model-tag">gpt-6.2-sol · high</span>
+  </div>
+  <div class="nav-tabs">
+    <button class="tab-btn active" onclick="switchTab('report', this)">📄 每日进展完整报告 (2026-12-29)</button>
+    <button class="tab-btn" onclick="switchTab('radar', this)">🎯 实时待验收雷达</button>
+    
+  </div>
+  <div class="controls">
+    <input type="text" id="searchBox" class="search-input" placeholder="🔍 搜测试员昵称 / #Issue / 文件..." oninput="filterReport(this.value)" />
+    <select class="date-select" onchange="if(this.value) window.location.href=this.value">
+      <option value="2026-12-29.html" selected>📅 2026-12-29 日报</option><option value="2026-12-28.html">📅 2026-12-28 日报</option><option value="2026-12-27.html">📅 2026-12-27 日报</option><option value="2026-12-26.html">📅 2026-12-26 日报</option><option value="2026-12-25.html">📅 2026-12-25 日报</option><option value="2026-12-24.html">📅 2026-12-24 日报</option><option value="2026-12-23.html">📅 2026-12-23 日报</option><option value="2026-12-22.html">📅 2026-12-22 日报</option><option value="2026-12-21.html">📅 2026-12-21 日报</option><option value="2026-12-20.html">📅 2026-12-20 日报</option><option value="2026-12-19.html">📅 2026-12-19 日报</option><option value="2026-12-18.html">📅 2026-12-18 日报</option><option value="2026-12-17.html">📅 2026-12-17 日报</option><option value="2026-12-16.html">📅 2026-12-16 日报</option><option value="2026-12-15.html">📅 2026-12-15 日报</option><option value="2026-12-14.html">📅 2026-12-14 日报</option><option value="2026-12-13.html">📅 2026-12-13 日报</option><option value="2026-12-12.html">📅 2026-12-12 日报</option><option value="2026-12-11.html">📅 2026-12-11 日报</option><option value="2026-12-10.html">📅 2026-12-10 日报</option><option value="2026-12-09.html">📅 2026-12-09 日报</option><option value="2026-12-08.html">📅 2026-12-08 日报</option><option value="2026-12-07.html">📅 2026-12-07 日报</option><option value="2026-12-06.html">📅 2026-12-06 日报</option><option value="2026-12-05.html">📅 2026-12-05 日报</option><option value="2026-12-04.html">📅 2026-12-04 日报</option><option value="2026-12-03.html">📅 2026-12-03 日报</option><option value="2026-12-02.html">📅 2026-12-02 日报</option><option value="2026-12-01.html">📅 2026-12-01 日报</option><option value="2026-11-30.html">📅 2026-11-30 日报</option><option value="2026-11-29.html">📅 2026-11-29 日报</option><option value="2026-11-28.html">📅 2026-11-28 日报</option><option value="2026-11-27.html">📅 2026-11-27 日报</option><option value="2026-11-26.html">📅 2026-11-26 日报</option><option value="2026-11-25.html">📅 2026-11-25 日报</option><option value="2026-11-24.html">📅 2026-11-24 日报</option><option value="2026-11-23.html">📅 2026-11-23 日报</option><option value="2026-11-22.html">📅 2026-11-22 日报</option><option value="2026-11-21.html">📅 2026-11-21 日报</option><option value="2026-11-20.html">📅 2026-11-20 日报</option><option value="2026-11-19.html">📅 2026-11-19 日报</option><option value="2026-11-18.html">📅 2026-11-18 日报</option><option value="2026-11-17.html">📅 2026-11-17 日报</option><option value="2026-11-16.html">📅 2026-11-16 日报</option><option value="2026-11-15.html">📅 2026-11-15 日报</option><option value="2026-11-14.html">📅 2026-11-14 日报</option><option value="2026-11-13.html">📅 2026-11-13 日报</option><option value="2026-11-12.html">📅 2026-11-12 日报</option><option value="2026-11-11.html">📅 2026-11-11 日报</option><option value="2026-11-10.html">📅 2026-11-10 日报</option>
+    </select>
+    <a class="ext-btn" href="https://github.com/FlashNightModReborn/cf7-evidence/blob/main/reports/2026-12-29.md" target="_blank" rel="noopener">GitHub Markdown 原文</a>
+    <a class="ext-btn" href="http://148.135.106.202:18080/reports/2026-12-29.html" target="_blank" rel="noopener">⚡ 国内直连镜像</a>
+  </div>
+</header>
+
+<div class="layout">
+  <aside class="sidebar" id="tocSidebar">
+    <div class="sidebar-title">⚡ 快速定位章节</div>
+    <div class="quick-jumps">
+      <button class="jump-chip" onclick="jumpByKeyword('总览')">📊 总览</button>
+      <button class="jump-chip" onclick="jumpByKeyword('新增玩家反馈')">🔥 活跃工单</button>
+      <button class="jump-chip" onclick="jumpByKeyword('提交模块聚类')">🧱 提交聚类</button>
+      <button class="jump-chip" onclick="jumpByKeyword('今日测试员求测指南')">🎯 求测指南</button>
+      <button class="jump-chip" onclick="jumpByKeyword('开发者关注重点')">🧭 排期参谋</button>
+      <button class="jump-chip" onclick="jumpByKeyword('顺手消灭')">🍬 顺手修</button>
+      <button class="jump-chip" onclick="jumpByKeyword('今日结论')">📌 结论</button>
+    </div>
+    <div class="sidebar-title">📑 章节目录 (28)</div>
+    <nav id="tocNav">
+      <a href="#sec-2" class="toc-link toc-h2">一、新增玩家反馈与活跃工单进展</a><a href="#sec-3" class="toc-link toc-h3">1. Issue #607：53式步骑枪满血首发见「暴」但伤害偏低（🟡 部分进展·待</a><a href="#sec-4" class="toc-link toc-h3">2. Issue #605：大厅强化 MG3 后 JK 两次播死亡（🟢 代码已提交·</a><a href="#sec-5" class="toc-link toc-h3">3. Issue #596：活动关卡身份、子图与波次 HUD（🟢 已闭环）</a><a href="#sec-6" class="toc-link toc-h3">4. Issue #593：无移动射击时长按切长枪与射击锁死（🟢 代码已提交·待实机</a><a href="#sec-7" class="toc-link toc-h3">5. Issue #592：进图过场被加载画面遮挡（🟢 已闭环）</a><a href="#sec-8" class="toc-link toc-h3">6. Issue #591：蛮斧刽子手姿势错位及 CF6 动作真源（🟡 部分进展·待</a><a href="#sec-9" class="toc-link toc-h3">7. Issue #588：前期狙击步枪分类与弹种（🟢 已闭环）</a><a href="#sec-10" class="toc-link toc-h3">8. Issue #586：三枪共用形态反馈 API（🟢 已闭环）</a><a href="#sec-11" class="toc-link toc-h3">9. Issue #581：总伤与平衡模式独立 MISS（🟢 已闭环）</a><a href="#sec-12" class="toc-link toc-h3">10. Issue #574：「刀剑攻击」20级进阶独立关闭（🟢 代码已提交·待实机</a><a href="#sec-13" class="toc-link toc-h3">11. Issue #573：缺技能页一级入口（🟢 代码已提交·待实机复验）</a><a href="#sec-14" class="toc-link toc-h3">12. Issue #572：基地待雇佣佣兵间歇踏步（🟡 部分进展·待跟进）</a><a href="#sec-15" class="toc-link toc-h3">13. Issue #569：手动点地穿刺弹落地后还能扣血（🟢 已闭环）</a><a href="#sec-16" class="toc-link toc-h3">14. Issue #559：圣骸涂料 19 枪＋2 刀（🟢 已闭环）</a><a href="#sec-17" class="toc-link toc-h3">15. Issue #549：彩蛋图缺 `gameworld.背景`（🟢 代码已提交</a><a href="#sec-18" class="toc-link toc-h3">16. Issue #442：手枪搓招锁朝向、受击强转开关（🟡 部分进展·待跟进）</a><a href="#sec-19" class="toc-link toc-h3">17. Issue #438：地铁 pig 挡住掉落物（🟢 代码已提交·待实机复验）</a><a href="#sec-20" class="toc-link toc-h3">18. Issue #420：直剑前三段低位和纵深覆盖不足（🟢 已闭环）</a><a href="#sec-21" class="toc-link toc-h3">19. Issue #392：部分搓招脱离说明连续释放（🟡 部分进展·待跟进）</a><a href="#sec-22" class="toc-link toc-h2">二、昨日遗留问题追踪与主要工程开发进展</a><a href="#sec-23" class="toc-link toc-h3">2.1 近期重点遗留问题状态追踪</a><a href="#sec-24" class="toc-link toc-h3">2.2 主分支（main）开发提交模块聚类</a><a href="#sec-25" class="toc-link toc-h2">三、🎯 今日测试员求测指南（To 测试群）</a><a href="#sec-26" class="toc-link toc-h2">四、🧭 开发者关注重点与排期参谋（To 开发者）</a><a href="#sec-27" class="toc-link toc-h3">4.1 🚨 严重性拔高</a><a href="#sec-28" class="toc-link toc-h3">4.2 🍬 高性价比顺手消灭</a><a href="#sec-29" class="toc-link toc-h3">4.3 ⚖️ 待设计裁决与架构关注</a>
+    </nav>
+  </aside>
+
+  <main class="main-card">
+    <section id="tab-report">
+      <h1 id="sec-1" class="report-h1">《闪客快打7重置版》GitHub Issues 每日进展报告（2026-12-29）</h1>
+<p class="report-p"><strong>统计窗口：</strong> 2026-12-28 08:00 至 2026-12-29 08:00（北京时间）。活跃 <strong>20</strong> 单、新增 <strong>1</strong> 单、关闭 <strong>13</strong> 单，期末 Open <strong>20</strong> 单。证据包可辨认 <strong>19</strong> 单，末条 <a class="issue-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/issues/392" target="_blank" rel="noopener">#392</a> 的回执不完整；不推测缺失工单。 <strong><code>main</code>：</strong> 窗口内 <strong>27</strong> 个提交，HEAD <a href="https://github.com/FlashNightModReborn/CrazyFlashNight/commit/3e09d372c01cfc2c144ab3c20d3f230f83438414" target="_blank" rel="noopener"><a class="commit-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/commit/3e09d372c0" target="_blank" rel="noopener"><code>3e09d372c</code></a></a>，修复 XL2 移动射击时合束起点不跟枪口。 <strong>整体判断：功能集中合入后的收敛复验期。</strong> 关卡 HUD、过场与穿刺弹遗留问题已有实机证据；Wolf2 和跨端存档扩大了回归面。窗口内有四笔 Runtime 晋升提交，但不覆盖其后所有 <code>main</code> 改动。今天优先保住换端存档，再验最新战斗修正是否已进入标准入口。</p>
+<h2 id="sec-2" class="report-h2">一、新增玩家反馈与活跃工单进展</h2>
+<h3 id="sec-3" class="report-h3">1. Issue <a class="issue-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/issues/607" target="_blank" rel="noopener">#607</a>：53式步骑枪满血首发见「暴」但伤害偏低（<span class="status-badge badge-yellow">🟡 部分进展·待跟进</span>）</h3>
+<p class="report-p">时光流淌在心间，群 <code>#5000666–#5000688</code>。<a class="commit-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/commit/f40a35a3" target="_blank" rel="noopener"><code>f40a35a3</code></a> 是核查快照，不是运行包。狙击枪表配置满血暴击，<code>CritDamageHandle.as</code> 施加 1.5 倍并置 <code>EF_CRIT</code>；过穿减伤可与暴击同发叠加，现有「暴」字不解释减伤。源码能解释现象，<strong>原争议发没有逐发账本，不能认定必为过穿</strong>。无修复提交，先取同发证据，不改倍率。</p>
+<h3 id="sec-4" class="report-h3">2. Issue <a class="issue-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/issues/605" target="_blank" rel="noopener">#605</a>：大厅强化 MG3 后 JK 两次播死亡（<span class="status-badge badge-green">🟢 代码已提交·待实机复验</span>）</h3>
+<p class="report-p">交流3群饼干反馈，布鲁.谍沃齐格整理。维护者在 r7 仅开关构筑面板即复现；暂停清方向后，恢复续播外层时间轴，逻辑仍站立却未重选帧，误播受击、死亡，不是强化造成扣血的证据。<a class="commit-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/commit/c1d121d85" target="_blank" rel="noopener"><code>c1d121d85</code></a> 已修敌人与战宠的恢复路径；GitHub 已关，待核标准包并复跑。</p>
+<h3 id="sec-5" class="report-h3">3. Issue <a class="issue-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/issues/596" target="_blank" rel="noopener">#596</a>：活动关卡身份、子图与波次 HUD（<span class="status-badge badge-done">🟢 已闭环</span>）</h3>
+<p class="report-p">清水結衣提出截图定位需求。旧 <code>W隐藏</code> 不能区分非末图清场和离场；<a class="commit-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/commit/b5a2a571f" target="_blank" rel="noopener"><code>b5a2a571f</code></a> 改 <code>StageHubWidget</code>／<code>StageObjectiveModel</code>，保留清场定位。发布后实跑水厂、黑铁会；已验证三波、已通过、离场隐藏及次图重建，不等于全尺寸全关卡覆盖。</p>
+<h3 id="sec-6" class="report-h3">4. Issue <a class="issue-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/issues/593" target="_blank" rel="noopener">#593</a>：无移动射击时长按切长枪与射击锁死（<span class="status-badge badge-green">🟢 代码已提交·待实机复验</span>）</h3>
+<p class="report-p">以清水結衣更正为准，不是所有后摇都不能取消。<code>单位函数_lsy_主角行走状态机.as</code> 四套行走状态机切入「攻击模式切换」后同帧继续处理换弹／射击，覆盖切枪状态。<a class="commit-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/commit/0df5b3330" target="_blank" rel="noopener"><code>0df5b3330</code></a> 加返回保护并重发 asLoader 三包；已关单，待标准入口组合键复验。</p>
+<h3 id="sec-7" class="report-h3">5. Issue <a class="issue-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/issues/592" target="_blank" rel="noopener">#592</a>：进图过场被加载画面遮挡（<span class="status-badge badge-done">🟢 已闭环</span>）</h3>
+<p class="report-p">清水結衣反馈。<code>StageManager</code>／<code>CutsceneService</code> 旧时序让普通 <code>Load=1</code> 影片在加载遮罩撤下前起播。<a class="commit-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/commit/58738f8c7" target="_blank" rel="noopener"><code>58738f8c7</code></a> 延后起播、连续持有暂停，并以 Host 首个非透明帧接续对白及波次。维护者已验正式 FP20；范围不含所有特殊影片，亦不同于 <a class="issue-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/issues/595" target="_blank" rel="noopener">#595</a> 的播后恢复。</p>
+<h3 id="sec-8" class="report-h3">6. Issue <a class="issue-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/issues/591" target="_blank" rel="noopener">#591</a>：蛮斧刽子手姿势错位及 CF6 动作真源（<span class="status-badge badge-yellow">🟡 部分进展·待跟进</span>）</h3>
+<p class="report-p"><code>fs</code> 建单，布鲁.谍沃齐格供图。<a class="commit-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/commit/7f4f4ba9e" target="_blank" rel="noopener"><code>7f4f4ba9e</code></a> 核查八类单位，确认 <code>兵种463 → 敌人-CF6蛮蛮 → Codex蛮蛮素材</code>；未找到独立人工动作被覆盖的历史，不能据此断言具体坏帧根因。无资产修复；先由美术确认骨架、持斧挂点和动作参考。</p>
+<h3 id="sec-9" class="report-h3">7. Issue <a class="issue-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/issues/588" target="_blank" rel="noopener">#588</a>：前期狙击步枪分类与弹种（<span class="status-badge badge-done">🟢 已闭环</span>）</h3>
+<p class="report-p">清水結衣反馈前期分类断档。<a class="commit-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/commit/bbea941f8e" target="_blank" rel="noopener"><code>bbea941f8</code></a> 改 <code>data/items/武器_长枪_狙击步枪.xml</code>，四枪归狙击、换弹惩罚 <code>17→33</code>，53式和98k统一为反器材普通子弹，Scout 两款保留各自弹种。正式运行态四枪均过工作台、实弹与换弹；<a class="issue-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/issues/607" target="_blank" rel="noopener">#607</a> 单独追踪。</p>
+<h3 id="sec-10" class="report-h3">8. Issue <a class="issue-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/issues/586" target="_blank" rel="noopener">#586</a>：三枪共用形态反馈 API（<span class="status-badge badge-done">🟢 已闭环</span>）</h3>
+<p class="report-p">清水結衣提出切换确认。<a class="commit-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/commit/b5a2a571f" target="_blank" rel="noopener"><code>b5a2a571f</code></a> 由 <code>WeaponFormIntent</code> 在形态实际生效时通知头顶和弹药 HUD，覆盖双态870、XL2死亡激光款、G1111；同批修870独头弹开火挂件错位。首批范围已发布结案；普通 XL2 不受影响，HEAD 的移动光束另验。</p>
+<h3 id="sec-11" class="report-h3">9. Issue <a class="issue-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/issues/581" target="_blank" rel="noopener">#581</a>：总伤与平衡模式独立 MISS（<span class="status-badge badge-done">🟢 已闭环</span>）</h3>
+<p class="report-p">清水結衣录屏引出问题。<a class="commit-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/commit/b5a2a571f" target="_blank" rel="noopener"><code>b5a2a571f</code></a> 修 C# 飘字聚合对独立 MISS 的抑制；两组受影响输入的可见采样均由 0 恢复至 44。正式跑测观测到玩家端 MISS；关闭的是显示缺口，不判定录像争议发是撤弹、闪避还是未接触。</p>
+<h3 id="sec-12" class="report-h3">10. Issue <a class="issue-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/issues/574" target="_blank" rel="noopener">#574</a>：「刀剑攻击」20级进阶独立关闭（<span class="status-badge badge-green">🟢 代码已提交·待实机复验</span>）</h3>
+<p class="report-p">废土反馈。<a class="commit-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/commit/9cda255ddf" target="_blank" rel="noopener"><code>9cda255dd</code></a>／<a class="commit-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/commit/5464e5d95a" target="_blank" rel="noopener"><code>5464e5d95</code></a> 在 <code>data/skills/skills.xml</code> 和 <code>ComboExecution.isAdvancedBasicAttackEnabled</code> 将六类进阶普攻拆为「武器进阶精通」。运行产物已同步、工单已关；待原反馈人确认停用后普通攻击恢复、基础被动保留。</p>
+<h3 id="sec-13" class="report-h3">11. Issue <a class="issue-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/issues/573" target="_blank" rel="noopener">#573</a>：缺技能页一级入口（<span class="status-badge badge-green">🟢 代码已提交·待实机复验</span>）</h3>
+<p class="report-p">aa 反馈。<a class="commit-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/commit/400ab077f8" target="_blank" rel="noopener"><code>400ab077f</code></a> 在 <code>RightHudLayout.cs</code>／<code>RightContextWidget.cs</code> 新增直达 <code>SKILLS</code> 的一级按钮、去重二级入口。正式 Runtime <a class="commit-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/commit/4923bd7e50e6" target="_blank" rel="noopener"><code>4923bd7e5</code></a> 已截图确认渲染；<strong>原生点击未验</strong>，保持 Open。</p>
+<h3 id="sec-14" class="report-h3">12. Issue <a class="issue-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/issues/572" target="_blank" rel="noopener">#572</a>：基地待雇佣佣兵间歇踏步（<span class="status-badge badge-yellow">🟡 部分进展·待跟进</span>）</h3>
+<p class="report-p">aa 反馈。<a class="commit-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/commit/724ec0f148" target="_blank" rel="noopener"><code>724ec0f14</code></a> 是 <a class="issue-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/issues/516" target="_blank" rel="noopener">#516</a> 旧修，非本次新增修复；<code>MecenaryBehavior</code>／<code>GroundPathFollower</code> 正式短采样未见踏步，大厅样本无待雇佣佣兵，不能排除低频卡门。补房间、佣兵名、走向和连续录像再定位。</p>
+<h3 id="sec-15" class="report-h3">13. Issue <a class="issue-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/issues/569" target="_blank" rel="noopener">#569</a>：手动点地穿刺弹落地后还能扣血（<span class="status-badge badge-done">🟢 已闭环</span>）</h3>
+<p class="report-p">黑铁会地狱双持钛合金 P90 实证，非纯残影。<a class="commit-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/commit/b5a2a571f" target="_blank" rel="noopener"><code>b5a2a571f</code></a> 在 <code>LinearBulletMovement.updateWithAimDepth</code> 写入 <code>STATE_AIM_LANDED</code>，不再靠受 twip 量化影响的坐标读回判终点。已做同条件实机 A/B；闭环限已证实的普通穿刺弹。</p>
+<h3 id="sec-16" class="report-h3">14. Issue <a class="issue-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/issues/559" target="_blank" rel="noopener">#559</a>：圣骸涂料 19 枪＋2 刀（<span class="status-badge badge-done">🟢 已闭环</span>）</h3>
+<p class="report-p"><code>fs</code> 按美术资产与装配验收。枪械演出 R4 主线 <a class="commit-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/commit/ca3f000b43" target="_blank" rel="noopener"><code>ca3f000b4</code></a> 的 <code>data/items/asset_source_map.xml</code> 记录来源；21 件装备接入，含涂料罐共 22 组双帧图标，保留旧涂装。资产范围已签收，不外推为全枪型战斗回归。</p>
+<h3 id="sec-17" class="report-h3">15. Issue <a class="issue-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/issues/549" target="_blank" rel="noopener">#549</a>：彩蛋图缺 <code>gameworld.背景</code>（<span class="status-badge badge-green">🟢 代码已提交·待实机复验</span>）</h3>
+<p class="report-p">小黑猫猫发现告警，<code>fs</code> 建单。<code>flashswf/levels/地图-彩蛋地图/LIBRARY/地图-彩蛋地图.xml</code> 裸位图不能挂实例名；<a class="commit-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/commit/f4a608f8a" target="_blank" rel="noopener"><code>f4a608f8a</code></a> 补具名背景元件并独立重发地图 SWF。GitHub 已关，待标准入口验证无告警且画面无错层。</p>
+<h3 id="sec-18" class="report-h3">16. Issue <a class="issue-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/issues/442" target="_blank" rel="noopener">#442</a>：手枪搓招锁朝向、受击强转开关（<span class="status-badge badge-yellow">🟡 部分进展·待跟进</span>）</h3>
+<p class="report-p">废土反馈。<a class="commit-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/commit/6d92191314" target="_blank" rel="noopener"><code>6d9219131</code></a>／<a class="commit-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/commit/79983ee51b" target="_blank" rel="noopener"><code>79983ee51</code></a> 修方向守卫释放；<code>RoutingIntent.as:29</code> 是替换旧动作容器的入口。正式运行态鲁格 MK3 五组收招均可左右转向。A 已验；B 是机制提案，尚未实施。</p>
+<h3 id="sec-19" class="report-h3">17. Issue <a class="issue-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/issues/438" target="_blank" rel="noopener">#438</a>：地铁 pig 挡住掉落物（<span class="status-badge badge-green">🟢 代码已提交·待实机复验</span>）</h3>
+<p class="report-p">清水結衣反馈。根因是旧鼠标热区抢命中，不是拾取距离。<a class="commit-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/commit/e491f8b624" target="_blank" rel="noopener"><code>e491f8b62</code></a> 已合入并发布 40 个资产 SWF 与 asLoader 三包，<a class="commit-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/commit/7f4f4ba9e" target="_blank" rel="noopener"><code>7f4f4ba9e</code></a> 复核源码 73 项、帧行为 49 项通过。待标准入口重叠点击及维护者签收。</p>
+<h3 id="sec-20" class="report-h3">18. Issue <a class="issue-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/issues/420" target="_blank" rel="noopener">#420</a>：直剑前三段低位和纵深覆盖不足（<span class="status-badge badge-done">🟢 已闭环</span>）</h3>
+<p class="report-p">清水結衣反馈。<a class="commit-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/commit/97c7f30070" target="_blank" rel="noopener"><code>97c7f3007</code></a> 修改 <code>兵器攻击容器-直剑1连招.xml</code> 的刀口采样、判定及特效；旧普通第三段缺近战盒，旧纵深阈值为 30。正式运行态白金剑刃普通／进阶前三段已做纵深验收，普通段观察到超过旧阈值的真实命中。</p>
+<h3 id="sec-21" class="report-h3">19. Issue <a class="issue-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/issues/392" target="_blank" rel="noopener">#392</a>：部分搓招脱离说明连续释放（<span class="status-badge badge-yellow">🟡 部分进展·待跟进</span>）</h3>
+<p class="report-p">清水結衣以次元斩为例，对照十六月夜华的连发限制。GitHub 已关，但所给摘录未包含根因定位、文件行、修复 SHA 或验收回执；不能认定次数限制已改。补关闭依据，再决定是动作契约还是说明差异。</p>
+<h2 id="sec-22" class="report-h2">二、昨日遗留问题追踪与主要工程开发进展</h2>
+<h3 id="sec-23" class="report-h3">2.1 近期重点遗留问题状态追踪</h3>
+<p class="report-p"><strong>待真人验收：</strong> <a class="issue-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/issues/573" target="_blank" rel="noopener">#573</a> 只差实际点击，<a class="issue-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/issues/438" target="_blank" rel="noopener">#438</a> 差重叠拾取与签收；<a class="issue-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/issues/605" target="_blank" rel="noopener">#605</a>、<a class="issue-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/issues/593" target="_blank" rel="noopener">#593</a>、<a class="issue-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/issues/549" target="_blank" rel="noopener">#549</a> 先确认标准入口产物再测。<strong>待现场证据：</strong> <a class="issue-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/issues/607" target="_blank" rel="noopener">#607</a> 要同发结算，<a class="issue-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/issues/572" target="_blank" rel="noopener">#572</a> 要具体房间和路线；昨日 <a class="issue-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/issues/595" target="_blank" rel="noopener">#595</a> 仍缺原反馈人重走 AVP 第三段的回执。<strong>待专项验证：</strong> <a class="issue-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/issues/604" target="_blank" rel="noopener">#604</a> 隔离档最后一次写入与异常恢复不能由本轮换端续玩代销；<a class="issue-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/issues/602" target="_blank" rel="noopener">#602</a> 新帧调度、<a class="issue-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/issues/603" target="_blank" rel="noopener">#603</a> 零 WGC 创建仍分别取证。<strong>待裁决：</strong> <a class="issue-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/issues/591" target="_blank" rel="noopener">#591</a> 动作真源、<a class="issue-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/issues/442" target="_blank" rel="noopener">#442</a>-B 受击转向。</p>
+<h3 id="sec-24" class="report-h3">2.2 主分支（main）开发提交模块聚类</h3>
+<ul class="report-list"><li><strong>运行时与存档（8）：</strong> <a class="commit-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/commit/f4926137b" target="_blank" rel="noopener"><code>f4926137b</code></a> 开放换端和双向交接，<a class="commit-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/commit/abc16bcfa" target="_blank" rel="noopener"><code>abc16bcfa</code></a> 加宿主发布校验，<a class="commit-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/commit/4923bd7e5" target="_blank" rel="noopener"><code>4923bd7e5</code></a> 修预热超时与分级恢复，<a class="commit-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/commit/58738f8c7" target="_blank" rel="noopener"><code>58738f8c7</code></a> 修过场并忽略本地交接文件；四次晋升 <a class="commit-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/commit/883b3c82f" target="_blank" rel="noopener"><code>883b3c82f</code></a>、<a class="commit-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/commit/571271065" target="_blank" rel="noopener"><code>571271065</code></a>、<a class="commit-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/commit/76b8e912f" target="_blank" rel="noopener"><code>76b8e912f</code></a>、<a class="commit-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/commit/776af6b69" target="_blank" rel="noopener"><code>776af6b69</code></a>。回归双向冷启、输入归属和失败恢复。</li><li><strong>Wolf2 与资源（5）：</strong> <a class="commit-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/commit/bcc2ffaca" target="_blank" rel="noopener"><code>bcc2ffaca</code></a> 接入十二枪；<a class="commit-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/commit/15713fdc8" target="_blank" rel="noopener"><code>15713fdc8</code></a> 修 tooltip 产物及炮塔启动钩，<a class="commit-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/commit/27c54bebb" target="_blank" rel="noopener"><code>27c54bebb</code></a> 补子弹库 End tag、等待 V8 worker 退出；<a class="commit-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/commit/d3b7a6b87" target="_blank" rel="noopener"><code>d3b7a6b87</code></a> 补存档修复字典，<a class="commit-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/commit/0bd8b31ca" target="_blank" rel="noopener"><code>0bd8b31ca</code></a> 同步子弹库与三家商店来源。盯旧档物品识别、商店展示、炮塔结束和退出。</li><li><strong>战斗、HUD 与地图（10）：</strong> <a class="commit-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/commit/c1d121d85" target="_blank" rel="noopener"><code>c1d121d85</code></a> 修暂停恢复；<a class="commit-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/commit/b5a2a571f" target="_blank" rel="noopener"><code>b5a2a571f</code></a> 收束 HUD、MISS 与点地弹；<a class="commit-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/commit/f40a35a3f" target="_blank" rel="noopener"><code>f40a35a3f</code></a> 补 Sam4 形态测试；<a class="commit-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/commit/0df5b3330" target="_blank" rel="noopener"><code>0df5b3330</code></a> 修输入状态；<a class="commit-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/commit/34c306089" target="_blank" rel="noopener"><code>34c306089</code></a> 更新 Lady 招式；<a class="commit-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/commit/8e49cd88e" target="_blank" rel="noopener"><code>8e49cd88e</code></a> 修雷电圈、炮塔期间短枪、后坐蓄力；<a class="commit-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/commit/f4a608f8a" target="_blank" rel="noopener"><code>f4a608f8a</code></a> 补彩蛋背景；<a class="commit-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/commit/83b448799" target="_blank" rel="noopener"><code>83b448799</code></a>、<a class="commit-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/commit/7f4f4ba9e" target="_blank" rel="noopener"><code>7f4f4ba9e</code></a> 恢复 Sam4／SBC 149px 炮弹及 XL2 本地表现，<a class="commit-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/commit/3e09d372c0" target="_blank" rel="noopener"><code>3e09d372c</code></a> 让合束追最新枪口而保留最远终点。重点验反向移动、炮塔切回和前后景。</li><li><strong>工程记录及合并（4）：</strong> <a class="commit-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/commit/0eb5d3fde" target="_blank" rel="noopener"><code>0eb5d3fde</code></a> 固化枪械演出四层验收与盲测；<a class="commit-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/commit/b21b5a907" target="_blank" rel="noopener"><code>b21b5a907</code></a>、<a class="commit-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/commit/0abef63c6" target="_blank" rel="noopener"><code>0abef63c6</code></a>、<a class="commit-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/commit/f57b35e8d" target="_blank" rel="noopener"><code>f57b35e8d</code></a> 为同步合并，不另计功能交付。</li></ul>
+<h2 id="sec-25" class="report-h2">三、🎯 今日测试员求测指南（To 测试群）</h2>
+<p class="report-p">先报<strong>启动器标准入口、运行版本和关卡</strong>；仅用克隆档试存档或强化。没有包含目标提交的包，不记该项通过。</p>
+<ol class="report-list"><li><strong>【求测项 1】<a class="issue-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/issues/573" target="_blank" rel="noopener">#573</a> <span class="tester-pill">@aa</span>｜<a class="commit-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/commit/400ab077f8" target="_blank" rel="noopener"><code>400ab077f</code></a></strong>：不展开刘海屏，点右上「技能」，关闭后再点；两次均一级直达、邻钮不误触、关闭后游戏输入恢复即过。</li><li><strong>【求测项 2】<a class="issue-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/issues/593" target="_blank" rel="noopener">#593</a> <span class="tester-pill">@清水結衣</span>｜<a class="commit-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/commit/0df5b3330" target="_blank" rel="noopener"><code>0df5b3330</code></a></strong>：卸移动射击，先长按切长枪再按住射击，松键后单发、换弹；做一次装备技能的对照。切枪／前踢按输入正常完成，无反复重挂或持枪锁死即过。</li><li><strong>【求测项 3】<a class="issue-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/issues/605" target="_blank" rel="noopener">#605</a> <span class="tester-pill">@饼干</span>、<span class="tester-pill">@布鲁.谍沃齐格</span>｜<a class="commit-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/commit/c1d121d85" target="_blank" rel="noopener"><code>c1d121d85</code></a></strong>：大厅让 JK 刚开始跟随即开关构筑面板，先不强化，再做 MG3 强化对照；连续观察动作和血条，无假受击、假死亡或异常扣血即过。</li><li><strong>【求测项 4】<a class="issue-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/issues/438" target="_blank" rel="noopener">#438</a> <span class="tester-pill">@清水結衣</span>｜<a class="commit-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/commit/e491f8b624" target="_blank" rel="noopener"><code>e491f8b62</code></a></strong>：地铁隧道让 pig 压住掉落物，直接点重叠区；物品进入背包，别处正常交互不受影响即过。</li><li><strong>【求测项 5】<a class="issue-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/issues/586" target="_blank" rel="noopener">#586</a> <span class="tester-pill">@清水結衣</span>｜<a class="commit-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/commit/3e09d372c0" target="_blank" rel="noopener"><code>3e09d372c</code></a></strong>：确认包已含 HEAD 修正后，用死亡激光款边走边射、折返再切回慢光；束起点跟枪口、最远终点不被短段截短、形态提示不重播即过。未到账先不验收。</li><li><strong>【求测项 6】<a class="issue-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/issues/607" target="_blank" rel="noopener">#607</a> <span class="tester-pill">@时光流淌在心间</span>｜无修复提交</strong>：5级53式仅装枪械内构强化套件，用普通伤害模式分别打满血狂暴／狂躁丧尸；录首发、次发和血条，能导出则附同发暴击／过穿记录。只报取证，不报修复通过。</li></ol>
+<p class="report-p">实测后在群内发 <code>/验收 #编号 通过（或未修复原因）</code>，自动登记到 GitHub。</p>
+<h2 id="sec-26" class="report-h2">四、🧭 开发者关注重点与排期参谋（To 开发者）</h2>
+<h3 id="sec-27" class="report-h3">4.1 🚨 严重性拔高</h3>
+<p class="report-p"><strong><a class="issue-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/issues/604" target="_blank" rel="noopener">#604</a> 优先于下一轮换端扩量。</strong> 末写可能已落盘但未回执，盲目重放会让旧档覆盖新档。用克隆档覆盖写入失败、强退、冷启重读和同秒冲突；以最终落盘内容判定，不只看退出码。<strong><a class="issue-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/issues/593" target="_blank" rel="noopener">#593</a> 列标准包放行项</strong>：常见长按组合会锁住输出；若标准包复现，先核三份 asLoader 是否成套到账，再重新打开工单。</p>
+<h3 id="sec-28" class="report-h3">4.2 🍬 高性价比顺手消灭</h3>
+<ul class="report-list"><li><strong><a class="issue-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/issues/573" target="_blank" rel="noopener">#573</a>：几分钟关单，无需改码。</strong> <code>RightHudLayout.cs</code>／<code>RightContextWidget.cs</code> 已有 <code>SKILLS</code> 入口；真人验证点击和关闭回焦即可，不重排 HUD。</li><li><strong><a class="issue-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/issues/438" target="_blank" rel="noopener">#438</a>：低成本签收，不补第二套拾取逻辑。</strong> <a class="commit-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/commit/e491f8b624" target="_blank" rel="noopener"><code>e491f8b62</code></a> 已退役旧覆盖按钮和鼠标分支；先验 pig 重叠与现有门点交互，失败再核实际加载的资产闭包。</li><li><strong><a class="issue-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/issues/607" target="_blank" rel="noopener">#607</a>：小改候选，未证实是几行补丁。</strong> <code>launcher/tests/Guardian/HitNumberLayoutEngineTests.cs:1137–1138</code> 已有过穿色样，<code>HitNumberBalancedAccumulator.cs:504</code> 涉及色彩权重。若账本证实同发双标记已到 Host，先在 <code>HitNumberLayoutEngine.cs</code> 的普通逐发后缀加双标记测试，再考虑显示「暴／过穿」；不改伤害或聚合。若 Host 未收到过穿标记，退出快修队列。</li></ul>
+<h3 id="sec-29" class="report-h3">4.3 ⚖️ 待设计裁决与架构关注</h3>
+<p class="report-p"><code>fs</code> 先定 <a class="issue-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/issues/442" target="_blank" rel="noopener">#442</a>-B 的受击朝向是否可选、是否影响防御判定；<a class="issue-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/issues/392" target="_blank" rel="noopener">#392</a> 先确认连发契约，别把另一招的三次上限照搬。<a class="issue-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/issues/591" target="_blank" rel="noopener">#591</a> 先锁动作真源和美术参考，再修坏帧并巡检八类单位。<a class="issue-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/issues/516" target="_blank" rel="noopener">#516</a> 的整帧性能与战斗 AI 对照独立于 <a class="issue-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/issues/572" target="_blank" rel="noopener">#572</a> 的基地偶发踏步，不为一个低频现象贸然全量切寻路。</p>
+<p class="report-p"><strong>今日结论：</strong> 先验存档末写安全，再收 <a class="issue-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/issues/573" target="_blank" rel="noopener">#573</a>、<a class="issue-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/issues/438" target="_blank" rel="noopener">#438</a> 的低成本签收，并补 <a class="issue-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/issues/593" target="_blank" rel="noopener">#593</a>、<a class="issue-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/issues/605" target="_blank" rel="noopener">#605</a> 的标准入口回执。XL2 最新跟枪口修正以包身份和实机表现判定，不能用 <code>main</code> 的 HEAD 代替发布与验收。</p>
+<blockquote class="report-quote">🧪 <strong>待审进化项提醒</strong>：当前知识池有 <code>1</code> 条候选 FAQ（发 <code>/候选知识</code> 审阅采纳）、<code>2</code> 项影子技能（发 <code>/工具箱</code> 查看） 待管理员确认转正。</blockquote>
+    </section>
+    <section id="tab-radar" class="hidden">
+      <h2 class="report-h2">🎯 实时待测试群实机复验雷达（支持群内发 `/验收 #编号 通过` 一键回写）</h2>
+      <p class="report-p">【Wings 实机复验雷达 &amp; 求测看板】（当前基线：<a class="commit-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/commit/3e09d372" target="_blank" rel="noopener"><code>3e09d372</code></a>）</p>
+<p class="report-p">🤝 <strong>协作者认领 / 报修待测 / 阻塞与现场保留状态</strong> • <strong><a class="issue-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/issues/526" target="_blank" rel="noopener">#526</a></strong> [🧪 待实机复验 (<code>ready_for_verify</code>)] [云端 Pro｜消费者适配] swf2es 版本升级、旧作迁移、兼容性回归与主运行时前置研究（关联 <a class="issue-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/issues/487" target="_blank" rel="noopener">#487</a>） ↳ 备注：同步 SBC 与死亡激光层级调整后的过场模块编译记录 • <strong><a class="issue-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/issues/602" target="_blank" rel="noopener">#602</a></strong> [🧪 待实机复验 (<code>ready_for_verify</code>)] [Epic <a class="issue-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/issues/28" target="_blank" rel="noopener">#28</a>] 主片呈现调度归因与新帧提前唤醒对照 ↳ 备注：开放主片运行时切换和存档双向交接，回归换端续玩与过场播放 • <strong><a class="issue-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/issues/603" target="_blank" rel="noopener">#603</a></strong> [🧪 待实机复验 (<code>ready_for_verify</code>)] [Epic <a class="issue-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/issues/28" target="_blank" rel="noopener">#28</a>] swf2es 0.1.72 主片复用 WebView2 纹理通道验证无 WGC ↳ 备注：开放主片运行时切换和存档双向交接，回归换端续玩与过场播放 • <strong><a class="issue-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/issues/604" target="_blank" rel="noopener">#604</a></strong> [🧪 待实机复验 (<code>ready_for_verify</code>)] Issue <a class="issue-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/issues/604" target="_blank" rel="noopener">#604</a> ↳ 备注：开放主片运行时切换和存档双向交接，回归换端续玩与过场播放 • <strong><a class="issue-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/issues/605" target="_blank" rel="noopener">#605</a></strong> [🧪 待实机复验 (<code>ready_for_verify</code>) | 反馈：<code>饼干</code>] Issue <a class="issue-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/issues/605" target="_blank" rel="noopener">#605</a> • <strong><a class="issue-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/issues/79" target="_blank" rel="noopener">#79</a></strong> [🧪 待实机复验 (<code>ready_for_verify</code>)] Issue <a class="issue-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/issues/79" target="_blank" rel="noopener">#79</a> ↳ 备注：修复任务接续存档与空数组，补齐剧情过场打包校验和离线抽帧工具</p>
+<p class="report-p">🎯 <strong>一、已提交修复代码、等待群友实机复验的开放工单 (OPEN)</strong> • <strong><a class="issue-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/issues/604" target="_blank" rel="noopener">#604</a></strong> [OPEN] [Epic <a class="issue-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/issues/28" target="_blank" rel="noopener">#28</a>] swf2es 隔离档末写确认、退出与故障恢复验证 ↳ 👤 原反馈人：<code>群测试员</code> | ⏳ <strong>待实机复验 (<code>candidate -&gt; standard_entry_verified</code>)</strong> ↳ 🛠️ 关联修复提交：<a class="commit-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/commit/f492613" target="_blank" rel="noopener"><code>f492613</code></a> [12-28 12:10] 开放主片运行时切换和存档双向交接，回归换端续玩与过场播放 • <strong><a class="issue-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/issues/603" target="_blank" rel="noopener">#603</a></strong> [OPEN] [Epic <a class="issue-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/issues/28" target="_blank" rel="noopener">#28</a>] swf2es 0.1.72 主片复用 WebView2 纹理通道验证无 WGC ↳ 👤 原反馈人：<code>群测试员</code> | ⏳ <strong>待实机复验 (<code>candidate -&gt; standard_entry_verified</code>)</strong> ↳ 🛠️ 关联修复提交：<a class="commit-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/commit/f492613" target="_blank" rel="noopener"><code>f492613</code></a> [12-28 12:10] 开放主片运行时切换和存档双向交接，回归换端续玩与过场播放 • <strong><a class="issue-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/issues/602" target="_blank" rel="noopener">#602</a></strong> [OPEN] [Epic <a class="issue-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/issues/28" target="_blank" rel="noopener">#28</a>] 主片呈现调度归因与新帧提前唤醒对照 ↳ 👤 原反馈人：<code>群测试员</code> | ⏳ <strong>待实机复验 (<code>candidate -&gt; standard_entry_verified</code>)</strong> ↳ 🛠️ 关联修复提交：<a class="commit-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/commit/f492613" target="_blank" rel="noopener"><code>f492613</code></a> [12-28 12:10] 开放主片运行时切换和存档双向交接，回归换端续玩与过场播放 • <strong><a class="issue-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/issues/526" target="_blank" rel="noopener">#526</a></strong> [OPEN] [云端 Pro｜消费者适配] swf2es 版本升级、旧作迁移、兼容性回归与主运行时前置研究（关联 <a class="issue-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/issues/487" target="_blank" rel="noopener">#487</a>） ↳ 👤 原反馈人：<code>群测试员</code> | ⏳ <strong>待实机复验 (<code>candidate -&gt; standard_entry_verified</code>)</strong> ↳ 🛠️ 关联修复提交：<a class="commit-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/commit/f492613" target="_blank" rel="noopener"><code>f492613</code></a> [12-28 12:10] 开放主片运行时切换和存档双向交接，回归换端续玩与过场播放</p>
+<p class="report-p">📌 <strong>附：近期已结案关闭单据（CLOSED，已关单无需列入待测阻塞，仅备查）</strong> • <strong><a class="issue-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/issues/569" target="_blank" rel="noopener">#569</a></strong> [CLOSED·已关单备查·待实机补验 | 原反馈：<code>群测试员</code>] [P1][战斗] 战术目镜手动点地后穿刺弹停在落点，换刀后仍能反复扣血 ↳ 🔍 待补验场景：补齐关卡 HUD 与三枪形态反馈，保留独立 MISS 并修复点地穿刺弹残留 • <strong><a class="issue-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/issues/606" target="_blank" rel="noopener">#606</a></strong> [CLOSED·已关单备查 | 原反馈：<code>小黑猫猫</code>] [测试群反馈] 装备调制「一键卸下全部插件」功能失效（反馈人：小黑猫猫）（最近关联提交：<a class="commit-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/commit/f8bbfd3" target="_blank" rel="noopener"><code>f8bbfd3</code></a> 恢复装备调制一键卸下全部配件，修复卸下后仍选中旧替换槽的问题（<a class="issue-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/issues/606" target="_blank" rel="noopener">#606</a>）） • <strong><a class="issue-pill" href="https://github.com/FlashNightModReborn/CrazyFlashNight/issues/605" target="_blank" rel="noopener">#605</a></strong> [CLOSED·已关单备查 | 原反馈：<code>**：</code>] [交流3群反馈] 12-18每日包在大厅强化MG3后战宠JK异常受击死</p>
+    </section>
+    
+  </main>
+</div>
+
+<script>
+function switchTab(name, btn) {
+  document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  ['report', 'radar'].forEach(t => {
+    const el = document.getElementById('tab-' + t);
+    if (el) el.classList.toggle('hidden', t !== name);
+  });
+}
+function copyCode(btn) {
+  const code = btn.closest('.code-card').querySelector('code').innerText;
+  navigator.clipboard.writeText(code).then(() => {
+    const old = btn.innerText;
+    btn.innerText = '✅ 已复制';
+    setTimeout(() => btn.innerText = old, 1500);
+  });
+}
+function jumpByKeyword(kw) {
+  switchTab('report', document.querySelector('.tab-btn'));
+  const headings = document.querySelectorAll('#tab-report h2, #tab-report h3');
+  for (const h of headings) {
+    if (h.innerText.includes(kw)) {
+      h.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      return;
+    }
+  }
+}
+function filterReport(q) {
+  const kw = (q || '').trim().toLowerCase();
+  const links = document.querySelectorAll('#tocNav .toc-link');
+  links.forEach(a => {
+    a.style.display = (!kw || a.innerText.toLowerCase().includes(kw)) ? 'block' : 'none';
+  });
+  if (kw.length >= 2) {
+    const allEls = document.querySelectorAll('#tab-report h3, #tab-report li, #tab-report p, #tab-report td');
+    for (const el of allEls) {
+      if (el.innerText.toLowerCase().includes(kw)) {
+        el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        break;
+      }
+    }
+  }
+}
+</script>
+</body>
+</html>
