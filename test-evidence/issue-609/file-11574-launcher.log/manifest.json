@@ -1,0 +1,32 @@
+{
+  "schema": "cf7-test-evidence-manifest-v1",
+  "issue_number": 609,
+  "file_id": 11574,
+  "original_filename": "launcher.log",
+  "sender_nick": "小黑猫猫",
+  "generated_at_utc": "2026-12-29T14:07:21Z",
+  "redaction_policy": "Windows user profile folder replaced with <USER_REDACTED>; line numbers 100% preserved.",
+  "files": [
+    {
+      "role": "original_raw_log",
+      "name": "launcher.log",
+      "size_bytes": 13134044,
+      "line_count": 61744,
+      "sha256": "51ee3679d6807e1bf8aa86aa48b526d014a13c8c1f561378aeaa97b9004d1b1d"
+    },
+    {
+      "role": "redacted_full_log",
+      "name": "launcher.redacted.log",
+      "size_bytes": 13134365,
+      "line_count": 61744,
+      "sha256": "995aaff4c473dcfdd839522175ed7d3c9d5c6cf7c4fa49ff9c25be772d61effc"
+    },
+    {
+      "role": "fault_window_verbatim",
+      "name": "fault_window_verbatim.txt",
+      "size_bytes": 218026,
+      "line_count": 1025,
+      "sha256": "a55a13c12d736a6c27e6232c624da63ee1e4130789521ea95a5a9acdbc4eb4d6"
+    }
+  ]
+}
