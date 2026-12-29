@@ -1,0 +1,32 @@
+{
+  "schema": "cf7-test-evidence-manifest-v1",
+  "issue_number": 609,
+  "file_id": 11573,
+  "original_filename": "perf-latest.jsonl",
+  "sender_nick": "小黑猫猫",
+  "generated_at_utc": "2026-12-29T14:07:05Z",
+  "redaction_policy": "Windows user profile folder replaced with <USER_REDACTED>; line numbers 100% preserved.",
+  "files": [
+    {
+      "role": "original_raw_log",
+      "name": "perf-latest.jsonl",
+      "size_bytes": 928409,
+      "line_count": 2323,
+      "sha256": "7a7acd680f61e3b043959f8acaea998f0305320cd45747ac34b4623f6a60e3a9"
+    },
+    {
+      "role": "redacted_full_log",
+      "name": "perf-latest.jsonl.redacted.log",
+      "size_bytes": 928409,
+      "line_count": 2323,
+      "sha256": "7a7acd680f61e3b043959f8acaea998f0305320cd45747ac34b4623f6a60e3a9"
+    },
+    {
+      "role": "fault_window_verbatim",
+      "name": "fault_window_verbatim.txt",
+      "size_bytes": 182719,
+      "line_count": 452,
+      "sha256": "f6d781f92edc7b87223ca031da4db2d6f3730570ce2579b3cb1c3a29f0706ed7"
+    }
+  ]
+}
