@@ -1,0 +1,31 @@
+{
+  "schema": "cf7-609-handoff-v1",
+  "archived": "2026-12-29",
+  "issue": "https://github.com/FlashNightModReborn/CrazyFlashNight/issues/609",
+  "status": "plan_and_offline_evidence_only",
+  "pending": [
+    "same_build_in_game_AB",
+    "8GB_original_machine",
+    "storage_control",
+    "DComp_visual_verification"
+  ],
+  "game_commit": "8bc4c46550bad3b121bb931ee46e5c0e139a0d18",
+  "offline_experiment_commit": "04bb0b7a5c29a36392990204b8ba2a0cb372a1bc",
+  "swf2es": "0.1.75",
+  "entry": "CF7-609/START-HERE.md",
+  "zip_files": 48,
+  "zip_inner_checksums": "CF7-609/SHA256SUMS.txt",
+  "publication_note": "公开版已移除聊天分享链接和会话标识。游戏程序、存档和发布凭据不在包内。",
+  "files": [
+    {
+      "path": "CF7-609-Handoff.zip",
+      "bytes": 614082,
+      "sha256": "5068b1b59c733893ee72693250886d23060eff27a58933ff89e1bfab442386de"
+    },
+    {
+      "path": "README.md",
+      "bytes": 15109,
+      "sha256": "afbfed1fc19b46e3d9dec2d7853e92d41980c64562ca8743a127ffda403e7469"
+    }
+  ]
+}
