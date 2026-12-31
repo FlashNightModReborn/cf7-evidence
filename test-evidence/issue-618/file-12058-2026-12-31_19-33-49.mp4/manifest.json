@@ -1,0 +1,19 @@
+{
+  "schema": "cf7-test-evidence-manifest-v1",
+  "issue_number": 618,
+  "file_id": 12058,
+  "original_filename": "2026-12-31+19-33-49.mp4",
+  "sender_nick": "微风轻拂我的脸",
+  "generated_at_utc": "2026-12-31T11:37:40Z",
+  "files": [
+    {
+      "role": "binary_attachment",
+      "name": "2026-12-31+19-33-49.mp4",
+      "asset_name": "issue618-file12058-2026-12-31_19-33-49.mp4",
+      "size_bytes": 2319457,
+      "sha256": "c36da80f85e109a88c89aee48948c49bfe4dcd52ed888ef28f587b7900f3a3aa",
+      "release_download_url": "https://github.com/FlashNightModReborn/cf7-evidence/releases/download/test-evidence-assets/issue618-file12058-2026-12-31_19-33-49.mp4",
+      "repo_raw_url": "https://raw.githubusercontent.com/FlashNightModReborn/cf7-evidence/main/test-evidence/issue-618/file-12058-2026-12-31_19-33-49.mp4/issue618-file12058-2026-12-31_19-33-49.mp4"
+    }
+  ]
+}
