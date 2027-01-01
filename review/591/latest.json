@@ -1,0 +1,7 @@
+{
+  "issue": 591,
+  "revision": "r1",
+  "api": "https://cf7-art-review-receipts.crazyfs.chatgpt.site",
+  "manifest": "r1/manifest.json",
+  "manifestSha256": "0588a11b0af414a7e6abc3b366af0c01a1e8dc2f500ddbe2a833109a979e9a4e"
+}

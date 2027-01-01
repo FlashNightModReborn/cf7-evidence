@@ -1,0 +1,118 @@
+{
+  "issue": 591,
+  "revision": "r1",
+  "githubLogin": true,
+  "moves": {
+    "M01": {
+      "version": "d1b6eddb8960cd9474cb95a107844c5b01371e48927e03befe4130c9d85e4440",
+      "durationMs": 1667,
+      "choices": [
+        "match",
+        "mismatch",
+        "unclear"
+      ]
+    },
+    "M02": {
+      "version": "e08b5e180f46117a0f7a3eed0b748d0cf0e7b98685756157c2b3a4dbf2871405",
+      "durationMs": 1133,
+      "choices": [
+        "match",
+        "mismatch",
+        "unclear"
+      ]
+    },
+    "M03": {
+      "version": "797d50da9855749aab8dd8fe624e8fc0a5cfdf0104d420042b43759ad7985158",
+      "durationMs": 800,
+      "choices": [
+        "yes",
+        "no",
+        "unclear"
+      ]
+    },
+    "M04": {
+      "version": "2172aa4204b69153241e7d7ee4b5633d257a79fdecb478089aeb71fdbebc090d",
+      "durationMs": 1067,
+      "choices": [
+        "match",
+        "mismatch",
+        "unclear"
+      ]
+    },
+    "M05": {
+      "version": "d32630dd16b1fc6e4810bc87f0ed037e5e88a3a10276ca1df1b64d839f2d8738",
+      "durationMs": 4267,
+      "choices": [
+        "yes",
+        "no",
+        "unclear"
+      ]
+    },
+    "M06": {
+      "version": "0e1bf40ab7f10f81edd2ddf0c81faf1b76b207fd8384c105c13dc73542f52432",
+      "durationMs": 1600,
+      "choices": [
+        "yes",
+        "no",
+        "unclear"
+      ]
+    },
+    "M07": {
+      "version": "0133f080e6e0b58d7598ecab0599f1d8a672dccb3a1e40ae325a5bbfc52a56bc",
+      "durationMs": 733,
+      "choices": [
+        "match",
+        "mismatch",
+        "unclear"
+      ]
+    },
+    "M08": {
+      "version": "1b492697d23d366d0ed7c9196f29c308f35e83f7831a522b8eb629c54c528bd0",
+      "durationMs": 600,
+      "choices": [
+        "match",
+        "mismatch",
+        "unclear"
+      ]
+    },
+    "M09": {
+      "version": "27a10eb9859a6d49c907ea6b2d7c070ba46d6e82c316b11f24cabd21d1a8942f",
+      "durationMs": 1000,
+      "choices": [
+        "match",
+        "mismatch",
+        "unclear"
+      ]
+    },
+    "M10": {
+      "version": "1b2c4ad63727f4d3bc1b5cf7bbbaa7c95c791ad175eddf85f953c2a386337aaf",
+      "durationMs": 1000,
+      "choices": [
+        "match",
+        "mismatch",
+        "unclear"
+      ]
+    },
+    "M11": {
+      "version": "5a1a7189d4a8778d60983459657dc49bef7995afa84acb462db8720c0de5e662",
+      "durationMs": 2933,
+      "choices": [
+        "match",
+        "mismatch",
+        "unclear"
+      ]
+    }
+  },
+  "grants": [
+    {
+      "lane": "art",
+      "author": "美术校对",
+      "digest": "9da84422659ae4574f877f19a615b2a3ed874aa3856f0752f1ff6c5fc7665943"
+    },
+    {
+      "lane": "qa",
+      "author": "联通测试",
+      "digest": "b3e491227c8ee6af6273972afb7b9d0c0ccadcfa3f5478495894cec2d98106e2"
+    }
+  ]
+}
