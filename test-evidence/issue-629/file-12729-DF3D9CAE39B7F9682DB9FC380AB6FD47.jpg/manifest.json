@@ -1,0 +1,19 @@
+{
+  "schema": "cf7-test-evidence-manifest-v1",
+  "issue_number": 629,
+  "file_id": 12729,
+  "original_filename": "DF3D9CAE39B7F9682DB9FC380AB6FD47.jpg",
+  "sender_nick": "Greatly anti-cloud",
+  "generated_at_utc": "2027-01-02T09:59:42Z",
+  "files": [
+    {
+      "role": "binary_attachment",
+      "name": "DF3D9CAE39B7F9682DB9FC380AB6FD47.jpg",
+      "asset_name": "issue629-file12729-DF3D9CAE39B7F9682DB9FC380AB6FD47.jpg",
+      "size_bytes": 1105085,
+      "sha256": "2d3eda8f446037312b7427ea655009458bd0954af6d26f024e26a7054d1cf018",
+      "release_download_url": "",
+      "repo_raw_url": "https://raw.githubusercontent.com/FlashNightModReborn/cf7-evidence/main/test-evidence/issue-629/file-12729-DF3D9CAE39B7F9682DB9FC380AB6FD47.jpg/issue629-file12729-DF3D9CAE39B7F9682DB9FC380AB6FD47.jpg"
+    }
+  ]
+}
